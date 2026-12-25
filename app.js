@@ -370,3 +370,21 @@ function observeFallbackReveals() {
 /* Initial render */
 renderTimeline();
 observeFallbackReveals();
+
+import { ODISHA_FIRSTS } from './data.js';
+
+const firstsRibbon = document.getElementById('legend-ribbon');
+if (firstsRibbon) {
+  for (const f of ODISHA_FIRSTS) {
+    const item = document.createElement('div');
+    item.className = 'legend-ribbon-item';
+    item.innerHTML = '<strong></strong><span></span>';
+    item.querySelector('strong').textContent = f.stat;
+    item.querySelector('span').textContent = f.label;
+    firstsRibbon.append(item);
+  }
+}
+
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}

@@ -238,3 +238,74 @@ if (foodCultureHighlights) {
 }
 
 observeReveals();
+
+import { ODISHA_FIRSTS, ODIA_LEGENDS, FESTIVALS_CALENDAR } from './data.js';
+
+/* Firsts ribbon (if present) */
+const firstsRibbon = document.getElementById('legend-ribbon');
+if (firstsRibbon) {
+  for (const f of ODISHA_FIRSTS) {
+    const item = document.createElement('div');
+    item.className = 'legend-ribbon-item';
+    item.innerHTML = '<strong></strong><span></span>';
+    item.querySelector('strong').textContent = f.stat;
+    item.querySelector('span').textContent = f.label;
+    firstsRibbon.append(item);
+  }
+}
+
+/* Legends Grid + Era Filter */
+const legendsGrid = document.getElementById('legends-grid');
+let activeLegendEra = 'all';
+
+function renderLegends() {
+  if (!legendsGrid) return;
+  legendsGrid.innerHTML = '';
+  const list =
+    activeLegendEra === 'all'
+      ? ODIA_LEGENDS
+      : ODIA_LEGENDS.filter((l) => l.era === activeLegendEra);
+  for (const legend of list) {
+    const card = document.createElement('article');
+    card.className = 'feature-card reveal';
+    card.innerHTML = `<span class="card-meta"></span><h3></h3><p></p>`;
+    card.querySelector('.card-meta').textContent = legend.role;
+    card.querySelector('h3').textContent = legend.title;
+    card.querySelector('p').textContent = legend.summary;
+    legendsGrid.append(card);
+  }
+  observeReveals();
+}
+
+document.querySelectorAll('[data-legend-era]').forEach((btn) => {
+  btn.addEventListener('click', () => {
+    activeLegendEra = btn.dataset.legendEra;
+    document.querySelectorAll('[data-legend-era]').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b === btn));
+    });
+    renderLegends();
+  });
+});
+
+renderLegends();
+
+/* Festivals Grid */
+const festivalsGrid = document.getElementById('festivals-grid');
+if (festivalsGrid) {
+  for (const fest of FESTIVALS_CALENDAR) {
+    const card = document.createElement('article');
+    card.className = 'festival-card reveal';
+    card.innerHTML = `<div class="festival-season"></div><h3></h3><p></p>`;
+    card.querySelector('.festival-season').textContent = fest.season;
+    card.querySelector('h3').textContent = fest.name;
+    card.querySelector('p').textContent = fest.desc;
+    festivalsGrid.append(card);
+  }
+}
+
+observeReveals();
+
+/* Offline PWA Service Worker */
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}

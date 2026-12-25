@@ -1341,3 +1341,108 @@ dialog.detail-dialog::backdrop {
 .breadcrumb-row a:hover {
   color: var(--gold-bright);
 }
+
+/* ==========================================================================
+   Legendary Polish: Firsts Ribbon, APK Download Callout & Compact Tablet Nav
+   ========================================================================== */
+
+.legend-ribbon {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 1rem;
+  padding-block: 1.6rem;
+  padding-inline: 1.25rem;
+  background: linear-gradient(135deg, rgba(217, 164, 65, 0.11), rgba(29, 24, 19, 0.92));
+  border-block: 1px solid var(--surface-border-strong);
+}
+
+.legend-ribbon-item {
+  text-align: center;
+  padding: 0.45rem 0.6rem;
+}
+
+.legend-ribbon-item strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  color: var(--gold-bright);
+  letter-spacing: 0.04em;
+}
+
+.legend-ribbon-item span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-block-start: 0.2rem;
+  line-height: 1.35;
+}
+
+.btn-download-apk {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.8rem 1.45rem;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(135deg, #27583a, #1d442d);
+  border: 1px solid rgba(114, 214, 152, 0.55);
+  color: #eafaf0;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-download-apk:hover {
+  transform: translateY(-1px);
+  border-color: #96e9b6;
+  background: linear-gradient(135deg, #2f6c47, #225035);
+}
+
+.festival-card {
+  padding: 1.45rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--surface-border);
+  border-inline-start: 3px solid var(--gold);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.festival-card:hover {
+  border-color: var(--surface-border-strong);
+  transform: translateY(-2px);
+}
+
+.festival-season {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  font-weight: 700;
+  margin-block-end: 0.35rem;
+}
+
+.festival-card h3 {
+  font-size: 1.15rem;
+  color: var(--text);
+  margin-block-end: 0.4rem;
+}
+
+.festival-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Improved compact nav spacing for tablet & smaller screens */
+@media (max-width: 1024px) {
+  .site-nav a {
+    padding: 0.4rem 0.62rem;
+    font-size: 0.78rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-kicker {
+    box-shadow: 0 0 28px rgba(217, 164, 65, 0.18);
+  }
+}

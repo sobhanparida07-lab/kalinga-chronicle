@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Legends &amp; Festivals of Odisha — Kalinga Chronicle</title>
+    <meta
+      name="description"
+      content="Honor the immortal heroes, emperors, poets, astronomers, and reformers of Odisha — plus the sacred festival calendar from Rath Yatra and Bali Jatra to Raja Parba and Nuakhai."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="./index.html" aria-label="Kalinga Chronicle Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Kalinga Chronicle</span>
+            <span class="brand-sub">The True Story of Odisha</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary pages">
+          <a href="./index.html">Home</a>
+          <a href="./wars.html">Wars</a>
+          <a href="./paika.html">Paika</a>
+          <a href="./food-culture.html">Food &amp; Culture</a>
+          <a href="./legends.html" class="is-page-active" aria-current="page">Legends</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="hero-media">
+          <img
+            src="./assets/konark-golden-age.jpg"
+            alt="Colossal carved sandstone chariot wheel of the Konark Sun Temple bathed in golden sunlight"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <div class="breadcrumb-row">
+            <a href="./index.html">Home</a> <span>/</span> <span>Legends &amp; Festivals</span>
+          </div>
+          <h1 class="page-hero-title">Hall of <span>Odia Legends</span></h1>
+          <p class="hero-subtitle">
+            Emperors, astronomers, poets, commanders, and freedom fighters whose courage, intellect, and devotion shaped Odisha — and gave India timeless gifts.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-header reveal">
+            <div class="eyebrow">Immortal Figures</div>
+            <h2 class="section-title">12 Icons Who Forged Odisha’s Destiny</h2>
+            <p class="section-lead">
+              Filter by era to meet the sovereigns, rebels, scholars, and visionaries behind Kalinga’s enduring glory.
+            </p>
+          </header>
+
+          <div class="filter-bar" role="group" aria-label="Filter legends by era">
+            <button type="button" class="filter-btn" data-legend-era="all" aria-pressed="true">All 12 Legends</button>
+            <button type="button" class="filter-btn" data-legend-era="ancient" aria-pressed="false">Ancient</button>
+            <button type="button" class="filter-btn" data-legend-era="golden" aria-pressed="false">Golden Age</button>
+            <button type="button" class="filter-btn" data-legend-era="resistance" aria-pressed="false">Resistance</button>
+            <button type="button" class="filter-btn" data-legend-era="modern" aria-pressed="false">Modern Makers</button>
+          </div>
+
+          <div id="legends-grid" class="grid-3"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <header class="section-header reveal">
+            <div class="eyebrow">Living Calendar</div>
+            <h2 class="section-title">Sacred Festivals Through the Seasons</h2>
+            <p class="section-lead">
+              Every season in Odisha celebrates community, nature, maritime memory, and universal brotherhood.
+            </p>
+          </header>
+
+          <div id="festivals-grid" class="grid-3"></div>
+
+          <div class="app-strip reveal">
+            <div>
+              <h3>Take Kalinga Chronicle Anywhere on Android</h3>
+              <p>
+                Download the offline-ready Android APK directly from GitHub Releases — read all five chapters, battle histories, and custom artwork without needing an internet connection.
+              </p>
+            </div>
+            <a
+              class="btn-download-apk"
+              href="https://github.com/sobhanparida07-lab/kalinga-chronicle/releases/latest/download/KalingaChronicle.apk"
+              target="_blank"
+              rel="noopener"
+            >
+              ⬇ Download Android APK
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong>KALINGA CHRONICLE</strong> — Honoring the eternal legends of Odisha.</div>
+        <div><a href="./index.html">Back to Overview</a></div>
+      </div>
+    </footer>
+
+    <script type="module" src="./pages.js"></script>
+  </body>
+</html>

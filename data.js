@@ -730,3 +730,136 @@ export const FOOD_CULTURE_HIGHLIGHTS = [
       'In Odisha, food is inseparable from art — enjoyed beside Pattachitra stories, Sambalpuri handlooms, Tarakasi silverwork, and the guiding spirit of "Atithi Devo Bhava."'
   }
 ];
+
+/* ==========================================================================
+   Legendary Hall of Heroes, Festivals & Glorious Firsts
+   ========================================================================== */
+
+export const ODISHA_FIRSTS = [
+  { stat: '1st in India', label: 'Linguistic state (1 April 1936 — Utkala Dibasa)' },
+  { stat: '1817 CE', label: 'Paika Bidroha — 40 years before the 1857 revolt' },
+  { stat: '6th Classical', label: 'Odia recognized as one of India’s Classical Languages' },
+  { stat: '56 Bhogs', label: 'Daily sacred offerings cooked in Puri’s clay-pot kitchen' },
+  { stat: '24 Sundials', label: 'Konark stone wheels engineered to measure time precisely' },
+  { stat: '2,000+ Yrs', label: 'Maritime Boita voyages linking Odisha to Southeast Asia' }
+];
+
+export const ODIA_LEGENDS = [
+  {
+    era: 'ancient',
+    title: 'Emperor Kharavela',
+    role: '1st Century BCE · Conqueror of Magadha',
+    summary:
+      'Recorded in the Hathigumpha inscription, he avenged 261 BCE, conquered rival powers from the Deccan to Pataliputra, reclaimed the sacred Kalinga Jina, and rebuilt Kalinganagari with canals and rock-cut caves.'
+  },
+  {
+    era: 'golden',
+    title: 'Anantavarman Chodaganga Deva',
+    role: '1078 – 1147 CE · Empire Builder',
+    summary:
+      'Unified eastern territories from the Ganga to the Godavari and commissioned the towering Shree Jagannath Temple at Puri — forging the eternal spiritual center of eastern India.'
+  },
+  {
+    era: 'golden',
+    title: 'Emperor Narasimhadeva I',
+    role: '1238 – 1264 CE · Shield of Odisha',
+    summary:
+      'Defeated Sultanate forces by counter-attacking directly into Bengal, safeguarded Odisha for centuries, and immortalized his victory by constructing the awe-inspiring Konark Sun Temple.'
+  },
+  {
+    era: 'golden',
+    title: 'Gajapati Kapilendra Deva',
+    role: '1434 – 1467 CE · Peak Sovereign',
+    summary:
+      'Led Odisha to its largest territorial empire stretching from the River Ganga to the River Kaveri while ushering in a great renaissance of Odia vernacular literature.'
+  },
+  {
+    era: 'golden',
+    title: 'Mahakavi Sarala Das',
+    role: '15th Century · Father of Odia Literature',
+    summary:
+      'Composed the Odia Mahabharata, Vilanka Ramayana, and Chandi Purana in vivid, living Odia — giving everyday farmers, warriors, and poets their own epic voice.'
+  },
+  {
+    era: 'golden',
+    title: 'Saint-Poet Jayadeva',
+    role: '12th Century · Author of Gita Govinda',
+    summary:
+      'His luminous lyrical poem Gita Govinda became one of the most influential works in Indian classical music, Odissi dance, and nightly worship at Shree Jagannath Temple.'
+  },
+  {
+    era: 'resistance',
+    title: 'Buxi Jagabandhu Bidyadhar',
+    role: '1817 CE · Commander of Paika Bidroha',
+    summary:
+      'Hereditary commander of Khurda who sacrificed his estate and rallied Paikas and Kandha tribals against British monopolies, igniting one of India’s earliest armed freedom uprisings.'
+  },
+  {
+    era: 'resistance',
+    title: 'Veer Surendra Sai',
+    role: '1809 – 1884 · Sambalpur Revolutionary',
+    summary:
+      'Challenged British rule in western Odisha before and after 1857, rallying tribal communities and spending 37 extraordinary years in colonial prisons without yielding his honor.'
+  },
+  {
+    era: 'modern',
+    title: 'Pathani Samanta (Chandrasekhar)',
+    role: '1835 – 1904 · Master Astronomer',
+    summary:
+      'Without a single telescope, he used handcrafted bamboo instruments (Mana Yantra) to calculate planetary positions and eclipses with astonishing accuracy — immortalized in Siddhanta Darpana.'
+  },
+  {
+    era: 'modern',
+    title: 'Utkal Gourab Madhusudan Das',
+    role: '1848 – 1934 · Architect of Modern Odisha',
+    summary:
+      'Lawyer, industrialist, poet, and founder of the Utkal Sammilani who led the peaceful movement uniting Odia-speaking lands into India’s first linguistic province.'
+  },
+  {
+    era: 'modern',
+    title: 'Utkalamani Gopabandhu Das',
+    role: '1877 – 1928 · Jewel of Utkal',
+    summary:
+      'Social reformer, poet, and freedom fighter who founded Satyabadi Vana Vidyalaya and the newspaper Samaja — dedicating his life to education, famine relief, and unity.'
+  },
+  {
+    era: 'modern',
+    title: 'Fakir Mohan Senapati',
+    role: '1843 – 1918 · Father of Odia Prose',
+    summary:
+      'Defended the Odia language against erasure and authored Chha Mana Atha Guntha — one of India’s pioneering realist novels exposing colonial injustice with sharp wit.'
+  }
+];
+
+export const FESTIVALS_CALENDAR = [
+  {
+    season: 'Summer · June/July',
+    name: 'Rath Yatra (Chariot Festival)',
+    desc: 'Millions gather on Puri’s Grand Road (Bada Danda) to pull the colossal wooden chariots of Jagannath, Balabhadra, and Subhadra — bringing the divine out to every human being equally.'
+  },
+  {
+    season: 'Monsoon · June',
+    name: 'Raja Parba',
+    desc: 'A joyous three-day festival celebrating Mother Earth and womanhood with swinging ropes, fresh attire, folk songs, and baked Poda Pitha across every home.'
+  },
+  {
+    season: 'Autumn · Aug/Sept',
+    name: 'Nuakhai',
+    desc: 'Western Odisha’s grand harvest festival celebrating the first freshly harvested rice — uniting families with music, folk dance, and gratitude.'
+  },
+  {
+    season: 'Late Autumn · Nov',
+    name: 'Bali Jatra & Boita Bandana',
+    desc: 'Marking Kartik Purnima, families float glowing miniature boats at dawn and Cuttack hosts one of Asia’s largest cultural fairs remembering Kalinga’s sea voyages.'
+  },
+  {
+    season: 'Winter · Jan',
+    name: 'Makar Sankranti',
+    desc: 'Celebrates the sun’s northern journey with sweet Makara Chaula, sesame treats, kites, and lively temple fairs from coastal Puri to Mayurbhanj.'
+  },
+  {
+    season: 'Spring · March/April',
+    name: 'Dola Purnima & Utkala Dibasa',
+    desc: 'Spring arrives with playful colors and flower-adorned palanquins, followed on 1 April by Utkala Dibasa honoring the 1936 birth of modern Odisha.'
+  }
+];
