@@ -12,6 +12,8 @@ This `docs/` directory houses the **advanced scholarly layer** of the **Kalinga 
    *Shilpa Prakasha* geometry, *Rekha / Pidha / Khakhara Deula* grammar, Konark’s sundials, dry-stone locking, and corrosion-resistant iron beams.
 4. [**04 — Maritime Engineering, Indo-Pacific Networks & Bibliography**](./04-maritime-trade-and-bibliography.md)
    Sewn-plank *Boita* vessels, archaeological port evidence, Indian Ocean / East African relay commerce, and peer-recognized academic bibliography.
+5. [**05 — Prehistory, Early Texts & the Missing Ancient Dynasties**](./05-prehistory-to-ancient-kalinga.md)
+   *Gudahandi & Vikramkhol* rock art, *Kuchai* Neolithic farming, *Golabai Sasan & Asurgarh*, *Tapussa & Bhallika*, and the *Mathara, Nala & Sailodbhava* dynasties.
 
 ## Methodological Note
 

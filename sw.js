@@ -1,7 +1,8 @@
-const CACHE_NAME = 'kalinga-chronicle-v8';
+const CACHE_NAME = 'kalinga-chronicle-v9';
 const PRECACHE_URLS = [
   './',
   './index.html',
+  './origins.html',
   './landmarks.html',
   './atlas.html',
   './wars.html',
@@ -19,12 +20,14 @@ const PRECACHE_URLS = [
   './stories-data.js',
   './atlas-data.js',
   './landmarks-data.js',
+  './origins-data.js',
   './app.js',
   './pages.js',
   './research.js',
   './stories.js',
   './atlas.js',
   './landmarks.js',
+  './origins.js',
   './manifest.webmanifest',
   './assets/hero-kalinga.jpg',
   './assets/jagannath-temple.jpg',
