@@ -87,3 +87,57 @@ export const FOUR_ANCIENT_REGIONS = [
   { name: 'Odra (Odradesha)', span: 'Central River Heartland', note: 'Gave modern Odisha its very name — blending agrarian wealth, temple guilds, and Paika communities.' },
   { name: 'Kosala (Dakshina Kosala)', span: 'Western Highlands', note: 'Rich in Sambalpuri culture, Asurgarh, forest ecology, Nala & Somavanshi roots, and Nuakhai heritage.' }
 ];
+
+export const DEEP_TIME_ADDITIONS = [
+  {
+    id: 'orig-kuliana',
+    era: 'deeptime',
+    period: 'c. 500,000 – 100,000 Years Ago · Lower Paleolithic',
+    title: 'Kuliana & Kamata: Odisha’s Earliest Stone Toolmakers',
+    site: 'Burhabalanga Valley, Mayurbhanj',
+    summary:
+      'Excavated in 1939–42 by N.K. Bose and D. Sen, Kuliana is one of India’s landmark Lower Paleolithic discoveries — yielding hundreds of Acheulean hand-axes, cleavers, and choppers.',
+    details: [
+      'Embedded in ancient laterite gravels along the Burhabalanga river terraces, Kuliana demonstrated that early hominin toolmakers inhabited Odisha’s forested hills hundreds of thousands of years before any written empire.',
+      'Parallel Middle and Upper Paleolithic blade and scraper industries across Pallahara, Angul, Keonjhar, and the Brahmani–Baitarani valleys trace continuous human adaptation across changing Ice-Age monsoons.'
+    ]
+  },
+  {
+    id: 'orig-tribal-roots',
+    era: 'deeptime',
+    period: 'Millennia of Living Continuity',
+    title: '62 Tribal Communities: The Living Roots of Odisha',
+    site: 'Eastern Ghats, Koraput, Mayurbhanj & Rayagada',
+    summary:
+      'Odisha preserves one of the richest unbroken tapestries of indigenous cultures on Earth — spanning ancient Austroasiatic, Dravidian, and Indo-Aryan traditions living side by side.',
+    details: [
+      'Communities such as the Bonda, Juang, Saura, Dongria Kandha, Santal, Munda, and Ho maintained sacred grove ecology, terrace farming, lost-wax Dhokra brass casting, geometric Idital murals, and oral epics millennia before royal courts arose.',
+      'Crucially, Lord Jagannath’s own origin tradition honors the Sabara (Saura) community — proving Odisha’s highest civilization grew from inclusive synthesis rather than erasure.'
+    ]
+  },
+  {
+    id: 'orig-radhanagar',
+    era: 'dynasties',
+    period: 'c. 3rd c. BCE – 4th c. CE · Early Historic',
+    title: 'Radhanagar: Lost Fortified Buddhist Metropolis',
+    site: 'Kelua River, Jajpur District',
+    summary:
+      'Often overshadowed by Sisupalgarh, Radhanagar was a sprawling fortified urban hub guarding northern Kalinga’s riverine routes with brick walls, stupas, and international trade ceramics.',
+    details: [
+      'Archaeological excavations revealed massive defensive ramparts, rouletted Mediterranean-style pottery, Kushana-period copper coins, and terracotta pendants — confirming a dense urban corridor linking northern Odisha to the Bay of Bengal.'
+    ]
+  },
+  {
+    id: 'orig-khiching-sonepur',
+    era: 'dynasties',
+    period: 'c. 9th – 11th Century CE · Regional Powers',
+    title: 'Khiching (Bhanjas) & Star-Shaped Shrines of Boudh',
+    site: 'Mayurbhanj, Boudh & Sonepur (Tel–Mahanadi)',
+    summary:
+      'Beyond Bhubaneswar and Puri, Odisha’s Bhanja kings of Khiching carved masterworks in glossy dark chlorite, while Boudh’s rare star-shaped brick-and-stone temples testify to western Odisha’s architectural brilliance.',
+    details: [
+      'The Bhanja dynasty ranks among eastern India’s longest-enduring royal houses, blending indigenous and classical motifs into the celebrated Kichakeswari temple tradition.',
+      'Along the Mahanadi–Tel confluence at Boudh and Sonepur (Suvarnapura), unique star-plan shrines show how western Odisha pioneered bold experimental geometry alongside coastal Kalinga.'
+    ]
+  }
+];

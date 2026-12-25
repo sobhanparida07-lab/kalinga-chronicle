@@ -1,5 +1,6 @@
-import { DEEP_ORIGINS, FOUR_ANCIENT_REGIONS } from './origins-data.js';
+import { DEEP_ORIGINS, DEEP_TIME_ADDITIONS, FOUR_ANCIENT_REGIONS } from './origins-data.js';
 
+const ALL_ORIGINS = [...DEEP_TIME_ADDITIONS, ...DEEP_ORIGINS];
 const grid = document.getElementById('origins-grid');
 const regionsGrid = document.getElementById('regions-grid');
 let activeEra = 'all';
@@ -9,8 +10,8 @@ function renderOrigins() {
   grid.innerHTML = '';
   const list =
     activeEra === 'all'
-      ? DEEP_ORIGINS
-      : DEEP_ORIGINS.filter((item) => item.era === activeEra);
+      ? ALL_ORIGINS
+      : ALL_ORIGINS.filter((item) => item.era === activeEra);
 
   for (const item of list) {
     const card = document.createElement('article');

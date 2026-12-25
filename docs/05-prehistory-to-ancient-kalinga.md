@@ -21,3 +21,15 @@ Between Emperor Kharavela’s *Mahameghavahana* zenith and the *Somavanshi* temp
 ## 4. Integration of the Four Historical Regions
 
 Modern Odisha coalesced from four ancient geographic-cultural identities: **Kalinga** (coastal maritime south/center), **Utkala** (north-central plains), **Odra** (agrarian river heartland giving Odisha its name), and **Dakshina Kosala** (western highlands).
+
+## 5. Deep Time: Lower Paleolithic & Indigenous Foundations
+
+- **Kuliana & Kamata (*Burhabalanga Valley, Mayurbhanj*):** Excavated by N.K. Bose and D. Sen (1939–42), Kuliana ranks among South Asia’s landmark Lower Paleolithic Acheulean sites, producing hundreds of bifacial hand-axes, cleavers, and choppers dating back hundreds of thousands of years.
+- **Middle & Upper Paleolithic Horizons:** Flake-tool and blade industries across Pallahara, Angul, Keonjhar, and the Brahmani–Baitarani river terraces attest to unbroken human adaptation across Pleistocene and Holocene climates.
+- **Indigenous Continuity (62 Communities):** Odisha’s living Austroasiatic (*Juang, Bonda, Saura, Munda, Santal, Ho*) and Dravidian (*Kandha, Oraon*) traditions preserve metallurgy, terrace agriculture, ritual mural art, and ecological stewardship directly informing classical Odia identity (including the *Sabara* origins of Lord Jagannath).
+
+## 6. Additional Overlooked Urban & Regional Centers
+
+- **Radhanagar (*Kelua River, Jajpur*):** Major early-historic fortified Buddhist urban site yielding Kushana coins, terracotta pendants, and rouletted trade ware.
+- **Khiching (*Bhanja Dynasty, Mayurbhanj*):** Glossy dark-chlorite *Kichakeswari* sculpture tradition maintained by one of eastern India’s longest-lived royal houses.
+- **Boudh & Sonepur (*Mahanadi–Tel Confluence*):** Rare early star-plan brick-and-stone shrines reflecting bold architectural experimentation in western Odisha.
