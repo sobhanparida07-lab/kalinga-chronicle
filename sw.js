@@ -1,9 +1,12 @@
-const CACHE_NAME = 'kalinga-chronicle-v2';
+const CACHE_NAME = 'kalinga-chronicle-v3';
 const PRECACHE_URLS = [
   './',
   './index.html',
   './wars.html',
   './paika.html',
+  './maritime.html',
+  './temples.html',
+  './arts-heritage.html',
   './food-culture.html',
   './legends.html',
   './styles.css',
@@ -16,7 +19,9 @@ const PRECACHE_URLS = [
   './assets/konark-golden-age.jpg',
   './assets/paika-defense.jpg',
   './assets/paika-akhada.jpg',
-  './assets/odisha-cuisine.jpg'
+  './assets/odisha-cuisine.jpg',
+  './assets/maritime-ports.jpg',
+  './assets/odissi-arts.jpg'
 ];
 
 self.addEventListener('install', (event) => {

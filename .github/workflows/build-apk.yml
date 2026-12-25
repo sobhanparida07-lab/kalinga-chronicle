@@ -76,8 +76,8 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: Kalinga Chronicle Android App v1.0.0
+          tag_name: v1.1.0
+          name: Kalinga Chronicle Android App v1.1.0
           body: |
-            Install **KalingaChronicle.apk** on any Android 7.0+ phone for full offline access to Odisha's history, 10 war accounts, Paika legacy, food & culture, and Hall of Legends.
+            Install **KalingaChronicle.apk** on any Android 7.0+ phone for full offline access to all **8 heritage pages**, 10 war accounts, Paika legacy, Maritime Empire, Sacred Architecture, Living Arts, Food & Culture, and Hall of Legends.
           files: KalingaChronicle.apk

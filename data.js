@@ -863,3 +863,183 @@ export const FESTIVALS_CALENDAR = [
     desc: 'Spring arrives with playful colors and flower-adorned palanquins, followed on 1 April by Utkala Dibasa honoring the 1936 birth of modern Odisha.'
   }
 ];
+
+/* ==========================================================================
+   Expanded Encyclopedia Datasets: Maritime, Temples & Living Arts
+   ========================================================================== */
+
+export const ANCIENT_PORTS = [
+  {
+    name: 'Tamralipti',
+    era: 'Northern Gateway',
+    desc: 'Major riverine-oceanic port linking the Ganges plains to Kalinga’s sea lanes, bustling with scholars, Buddhist pilgrims, and ocean merchants.'
+  },
+  {
+    name: 'Palur (Paloura)',
+    era: 'Southern Coast · Ganjam',
+    desc: 'Cited by the Greek geographer Ptolemy as a premier point of departure from which ships sailed directly across the open Bay of Bengal toward Southeast Asia.'
+  },
+  {
+    name: 'Manikapatna',
+    era: 'Chilika Lagoon Channel',
+    desc: 'Excavated archaeological jewel yielding Roman rouletted ware, Chinese celadon porcelain, and ancient anchors — proving Odisha’s global trade reach.'
+  },
+  {
+    name: 'Kalingapatnam',
+    era: 'Ancient Capital Harbor',
+    desc: 'Historic fortified port at the mouth of the Vamsadhara River connecting royal inland roads to Sri Lanka and the Indonesian archipelago.'
+  }
+];
+
+export const MARITIME_DESTINATIONS = [
+  {
+    region: 'Bali & Java (Suvarnadvipa)',
+    exchange: 'Cultural & Ritual Bridge',
+    detail: 'Shared architectural motifs, textile patterns, sacred literature, and living festivals echo centuries of Odia voyages celebrated annually at Bali Jatra.'
+  },
+  {
+    region: 'Sumatra & Malaysia',
+    exchange: 'Spice & Gold Networks',
+    detail: 'Odia merchants exchanged fine cotton, ironware, and diamonds for camphor, cloves, tin, and gold — leaving the historic regional name "Keling" rooted in Kalinga.'
+  },
+  {
+    region: 'Sri Lanka (Simhala)',
+    exchange: 'Buddhist & Naval Ties',
+    detail: 'Sea routes carried Buddhist relics, monastic lineages, and trade caravans between ancient Kalinga harbors and the island kingdom.'
+  },
+  {
+    region: 'Myanmar, Thailand & Cambodia',
+    exchange: 'Art & Script Influence',
+    detail: 'Maritime corridors helped transmit eastern Indian temple forms, bronze casting, and Sanskrit-Pali learning across mainland Southeast Asia.'
+  }
+];
+
+export const MARITIME_TRADE_CARGO = [
+  {
+    type: 'Exported from Kalinga',
+    items: 'Fine muslins & Sambalpuri-ancestor textiles, diamonds, ivory carvings, iron tools, spices, pepper, rice, and betel nuts.'
+  },
+  {
+    type: 'Brought Back Home',
+    items: 'Camphor, sandalwood, cloves, nutmeg, gold, silver, horses, pearls, silk, and Chinese celadon porcelain.'
+  }
+];
+
+export const TEMPLE_ARCHITECTURE_PARTS = [
+  {
+    term: 'Rekha Deula',
+    role: 'Curvilinear Sanctum Spire',
+    detail: 'Soars upward like a stone mountain (e.g. Lingaraj & Jagannath), symbolizing the cosmic axis linking earth and sky.'
+  },
+  {
+    term: 'Pidha Deula (Jagamohana)',
+    role: 'Tiered Pyramid Assembly Hall',
+    detail: 'Horizontal receding sandstone roofs sheltering devotees before the inner sanctum — famous for Konark’s colossal Jagamohana.'
+  },
+  {
+    term: 'Khakhara Deula',
+    role: 'Vaulted Shakti Shrine',
+    detail: 'Distinctive rectangular barrel-vaulted roof architecture dedicated to Goddess traditions, exemplified by Vaital Deula in Bhubaneswar.'
+  },
+  {
+    term: 'Amalaka, Kalasa & Nilachakra',
+    role: 'Sacred Crown Elements',
+    detail: 'A ribbed stone disc (Amalaka), sacred vessel (Kalasa), and divine metal wheel (Nilachakra) locking the spire structurally and spiritually.'
+  }
+];
+
+export const MONUMENTAL_WONDERS = [
+  {
+    name: 'Konark Sun Temple',
+    period: 'c. 1250 CE · Eastern Ganga',
+    location: 'Konark, Puri District',
+    highlight: '24 Sundial Stone Wheels & Iron Beams',
+    desc: 'Conceived as Surya’s giant chariot pulled by seven carved horses. Dry-stone masonry reinforced with corrosion-resistant iron beams defied coastal salt winds for centuries.'
+  },
+  {
+    name: 'Shree Jagannath Temple',
+    period: '12th Century CE · Eastern Ganga',
+    location: 'Puri',
+    highlight: '214 ft Rekha Spire · Char Dham Pillar',
+    desc: 'Monumental complex with four sacred gates, the world-famous clay-pot Rosaghara kitchen, and the Nilachakra wheel towering above the sea.'
+  },
+  {
+    name: 'Lingaraj Temple',
+    period: '11th Century CE · Somavanshi',
+    location: 'Bhubaneswar',
+    highlight: '180 ft Spire · Harihara Synthesis',
+    desc: 'The crowning jewel of Ekamra Kshetra, harmoniously uniting Shaiva and Vaishnava devotion inside a carved sandstone citadel of over 50 shrines.'
+  },
+  {
+    name: 'Mukteshwar Temple',
+    period: '10th Century CE · Somavanshi',
+    location: 'Bhubaneswar',
+    highlight: 'Iconic Carved Torana Archway',
+    desc: 'Often called the "Gem of Odisha Architecture" for its intimate proportions, Panchatantra stone carvings, and exquisite semicircular gateway.'
+  },
+  {
+    name: 'Rajarani Temple',
+    period: '11th Century CE · Somavanshi',
+    location: 'Bhubaneswar',
+    highlight: 'Golden-Red Sandstone & Graceful Sculptures',
+    desc: 'Built from warm iron-rich sandstone without a presiding deity, celebrated for lyrical carvings of musicians, dancers, and celestial guardians.'
+  },
+  {
+    name: 'Udayagiri & Khandagiri Caves',
+    period: 'c. 1st Century BCE · Mahameghavahana',
+    location: 'Near Bhubaneswar',
+    highlight: 'Hathigumpha Royal Inscription',
+    desc: 'Ancient rock-cut Jain monastic retreats carved for meditation, preserving Emperor Kharavela’s historic chronicle etched directly in living stone.'
+  }
+];
+
+export const LIVING_ARTS_LIST = [
+  {
+    category: 'Classical Dance',
+    name: 'Odissi',
+    origin: 'Temple Traditions & Natya Shastra',
+    desc: 'Built on the sculptural Tribhanga (three-bend) and grounded Chauka postures — bringing stone temple reliefs into fluid, expressive motion.'
+  },
+  {
+    category: 'Martial Folk Dance',
+    name: 'Mayurbhanj Chhau',
+    origin: 'Mayurbhanj · UNESCO Heritage',
+    desc: 'Dynamic, maskless martial dance blending Paika sword-and-shield footwork, acrobatics, nature motifs, and thunderous percussion.'
+  },
+  {
+    category: 'Acrobatic Tradition',
+    name: 'Gotipua',
+    origin: 'Raghurajpur & Puri Belt',
+    desc: 'Youth dancers performing intricate yoga-inspired pyramids and devotional songs in honor of Lord Jagannath — precursor to modern Odissi.'
+  },
+  {
+    category: 'Scroll Painting',
+    name: 'Pattachitra',
+    origin: 'Raghurajpur Heritage Village',
+    desc: 'Detailed storytelling on tamarind-treated cloth using pure natural mineral pigments, bold outlines, and rhythmic floral borders.'
+  },
+  {
+    category: 'Mathematical Textile',
+    name: 'Sambalpuri Ikat (Bandha)',
+    origin: 'Western Odisha',
+    desc: 'Master weavers tie-dye warp and weft threads BEFORE weaving so conch, wheel, flower, and fish motifs emerge with breathtaking precision.'
+  },
+  {
+    category: 'Metal Poetry',
+    name: 'Cuttack Tarakasi',
+    origin: 'Cuttack (Silver City)',
+    desc: 'Delicate silver filigree twisted by hand into lace-like ornaments, chariots, and heirloom jewelry — awarded a coveted GI tag.'
+  },
+  {
+    category: 'Ancient Casting',
+    name: 'Dhokra Metal Art',
+    origin: 'Tribal Artisans of Odisha',
+    desc: 'Over 4,000 years old: lost-wax brass casting producing soulful folk figurines, oil lamps, and geometric jewelry.'
+  },
+  {
+    category: 'Indigenous Wall Art',
+    name: 'Saura (Idital) & Pipili Appliqué',
+    origin: 'Rayagada & Pipili',
+    desc: 'From sacred geometric tree-of-life murals by the Saura community to vibrant crimson-and-gold Pipili Chandua canopies for Rath Yatra.'
+  }
+];

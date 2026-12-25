@@ -309,3 +309,97 @@ observeReveals();
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
+
+import {
+  ANCIENT_PORTS,
+  MARITIME_DESTINATIONS,
+  MARITIME_TRADE_CARGO,
+  TEMPLE_ARCHITECTURE_PARTS,
+  MONUMENTAL_WONDERS,
+  LIVING_ARTS_LIST
+} from './data.js';
+
+/* Maritime Page */
+const portsGrid = document.getElementById('ancient-ports-grid');
+if (portsGrid) {
+  for (const port of ANCIENT_PORTS) {
+    const card = document.createElement('article');
+    card.className = 'feature-card reveal';
+    card.innerHTML = `<span class="card-meta"></span><h3></h3><p></p>`;
+    card.querySelector('.card-meta').textContent = port.era;
+    card.querySelector('h3').textContent = port.name;
+    card.querySelector('p').textContent = port.desc;
+    portsGrid.append(card);
+  }
+}
+
+const maritimeDestGrid = document.getElementById('maritime-dest-grid');
+if (maritimeDestGrid) {
+  for (const dest of MARITIME_DESTINATIONS) {
+    const card = document.createElement('article');
+    card.className = 'feature-card reveal';
+    card.innerHTML = `<span class="card-meta"></span><h3></h3><p></p>`;
+    card.querySelector('.card-meta').textContent = dest.exchange;
+    card.querySelector('h3').textContent = dest.region;
+    card.querySelector('p').textContent = dest.detail;
+    maritimeDestGrid.append(card);
+  }
+}
+
+const cargoGrid = document.getElementById('maritime-cargo-grid');
+if (cargoGrid) {
+  for (const c of MARITIME_TRADE_CARGO) {
+    const card = document.createElement('div');
+    card.className = 'mini-card reveal';
+    card.innerHTML = `<h3></h3><p></p>`;
+    card.querySelector('h3').textContent = c.type;
+    card.querySelector('p').textContent = c.items;
+    cargoGrid.append(card);
+  }
+}
+
+/* Temples Page */
+const archPartsGrid = document.getElementById('arch-parts-grid');
+if (archPartsGrid) {
+  for (const part of TEMPLE_ARCHITECTURE_PARTS) {
+    const card = document.createElement('article');
+    card.className = 'feature-card reveal';
+    card.innerHTML = `<span class="card-meta"></span><h3></h3><p></p>`;
+    card.querySelector('.card-meta').textContent = part.role;
+    card.querySelector('h3').textContent = part.term;
+    card.querySelector('p').textContent = part.detail;
+    archPartsGrid.append(card);
+  }
+}
+
+const wondersGrid = document.getElementById('monumental-wonders-grid');
+if (wondersGrid) {
+  for (const w of MONUMENTAL_WONDERS) {
+    const card = document.createElement('article');
+    card.className = 'food-card reveal';
+    card.innerHTML = `<span class="food-badge"></span><h3></h3><div class="food-origin"></div><p></p><div class="food-note"></div>`;
+    card.querySelector('.food-badge').textContent = w.period;
+    card.querySelector('h3').textContent = w.name;
+    card.querySelector('.food-origin').textContent = w.location;
+    card.querySelector('p').textContent = w.desc;
+    card.querySelector('.food-note').textContent = w.highlight;
+    wondersGrid.append(card);
+  }
+}
+
+/* Arts Heritage Page */
+const livingArtsGrid = document.getElementById('living-arts-grid');
+if (livingArtsGrid) {
+  for (const art of LIVING_ARTS_LIST) {
+    const card = document.createElement('article');
+    card.className = 'food-card reveal';
+    card.innerHTML = `<span class="food-badge"></span><h3></h3><div class="food-origin"></div><p></p>`;
+    card.querySelector('.food-badge').textContent = art.category;
+    card.querySelector('h3').textContent = art.name;
+    card.querySelector('.food-origin').textContent = art.origin;
+    card.querySelector('p').textContent = art.desc;
+    livingArtsGrid.append(card);
+  }
+}
+
+observeReveals();
