@@ -732,6 +732,16 @@ Scholarly note on ship capacity: Popular retellings sometimes claim single "moth
 
 > **Historical Note:** Verified sources: Konark Sun Temple giraffe relief (c. 1250 CE) and the 11th-century elephant-on-boat stone sculpture housed at the Odisha State Museum, Bhubaneswar.
 
+### The Floating Sun Idol of Konark: Legend vs. Engineering Reality (Konark Legend & Evidence · 13th – 17th Century CE)
+
+According to widely cherished local legend, the original main sanctum (Rekha Deula) of the 13th-century Konark Sun Temple held a monumental lodestone magnet at its summit balanced by carefully arranged iron plates inside the walls — suspending the presiding idol of Lord Surya effortlessly in mid-air. Traditional stories further claim the magnetic field disrupted coastal ship compasses until sailors removed the lodestone, destabilizing the great tower.
+
+Because the main sanctum collapsed centuries ago, historians carefully separate enduring folklore from primary evidence. Notably, the famous 16th-century Mughal chronicle Ain-i-Akbari by Abul Fazl praises Konark’s soaring beauty and monumental stone wheels without mentioning a levitating magnetic idol, and surviving Konark Surya sculptures today — including those conserved in the Konark Archaeological Museum and Puri’s Jagannath Temple complex — show monumental chlorite carvings rather than hollow magnetic cores.
+
+Crucially, even without the levitation claim, Konark’s proven engineering remains breathtaking: precision dry-stone interlocking blocks reinforced with iron clamps, massive forge-welded low-sulfur iron beams surviving 750+ years of Bay of Bengal salt spray, and 24 stone chariot-wheel sundials tracking solar time accurately to minutes.
+
+> **Historical Note:** Honoring legend with intellectual rigor: this story preserves Konark’s iconic floating-idol folklore while clearly noting what primary records (such as Ain-i-Akbari) and modern metallurgy actually verify.
+
 ---
 
 ## Chapter 12 — Humanity, Learning & Complete Kharavela (Verified Deep Research)

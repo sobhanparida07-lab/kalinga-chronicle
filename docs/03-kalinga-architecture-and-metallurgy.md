@@ -25,3 +25,10 @@ Commissioned by **Narasimhadeva I**, Konark represents the engineering zenith of
 ## 4. Conservation & Ongoing Questions
 
 Modern structural conservation monitors salt crystallization inside porous khondalite stone, monsoon drainage around the stabilized *Jagamohana* interior, and the historical reconstruction of the fallen main *Rekha* tower — separating verified engineering records from popular magnetic-dome folklore.
+
+## 5. The Floating Surya Idol Legend (Critical Assessment)
+
+Popular tradition holds that Konark’s collapsed main sanctum suspended Lord Surya’s idol in mid-air via a massive lodestone capstone until European mariners removed it to protect ship compasses. From a strict historiographical standpoint:
+- **Primary Texts:** 16th-century accounts such as Abul Fazl’s *Ain-i-Akbari* celebrate Konark’s architectural grandeur without corroborating magnetic levitation.
+- **Material Evidence:** Surviving Konark Surya sculptures (housed in Konark Archaeological Museum and Puri) are solid carved chlorite images; Konark’s iron beams served structural load-bearing roles rather than forming a closed levitation chamber.
+- **Significance:** The legend reflects genuine collective memory of Konark’s extraordinary metallurgical skill and coastal prominence.
