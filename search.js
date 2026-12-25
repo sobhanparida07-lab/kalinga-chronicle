@@ -151,3 +151,42 @@ function mountGlobalSearch() {
 }
 
 mountGlobalSearch();
+
+function mountHeroSearch() {
+  const heroInput = document.getElementById('hero-search-input');
+  const heroResults = document.getElementById('hero-search-results');
+  if (!heroInput || !heroResults) return;
+
+  heroInput.addEventListener('input', () => {
+    const q = heroInput.value.trim().toLowerCase();
+    if (!q) {
+      heroResults.hidden = true;
+      heroResults.innerHTML = '';
+      return;
+    }
+    const matches = buildIndex().filter((item) => item.q.includes(q));
+    heroResults.hidden = false;
+    heroResults.innerHTML = '';
+
+    if (!matches.length) {
+      const p = document.createElement('p');
+      p.style.cssText = 'margin:0;padding:0.75rem 1rem;color:var(--text-subtle);font-size:0.88rem;';
+      p.textContent = 'No matching topics found. Try "Konark", "Paika", "Tantra", "Kharavela", or "Pakhala".';
+      heroResults.append(p);
+      return;
+    }
+
+    for (const m of matches.slice(0, 8)) {
+      const a = document.createElement('a');
+      a.className = 'search-result-item';
+      a.href = m.url;
+      a.innerHTML = `<span class="search-result-tag"></span><strong></strong><p></p>`;
+      a.querySelector('.search-result-tag').textContent = m.tag;
+      a.querySelector('strong').textContent = m.title;
+      a.querySelector('p').textContent = m.snippet.slice(0, 120) + (m.snippet.length > 120 ? '…' : '');
+      heroResults.append(a);
+    }
+  });
+}
+
+mountHeroSearch();
