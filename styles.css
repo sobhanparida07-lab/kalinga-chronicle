@@ -1708,3 +1708,71 @@ html[lang='hi'] body {
     font-size: 0.68rem;
   }
 }
+
+/* ==========================================================================
+   Global Instant Site Search Button & Results Modal
+   ========================================================================== */
+
+.search-trigger-btn {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--surface-border-strong);
+  background: rgba(14, 12, 10, 0.78);
+  color: var(--gold-bright);
+  display: grid;
+  place-items: center;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.search-trigger-btn:hover {
+  background: var(--gold-soft);
+  border-color: var(--gold-bright);
+  transform: scale(1.05);
+}
+
+.search-results-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-block-start: 1.1rem;
+  max-height: 52svh;
+  overflow-y: auto;
+}
+
+.search-result-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.9rem 1.05rem;
+  border-radius: var(--radius-sm);
+  background: rgba(14, 12, 10, 0.75);
+  border: 1px solid var(--surface-border);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.search-result-item:hover {
+  border-color: var(--gold-bright);
+  background: rgba(217, 164, 65, 0.1);
+}
+
+.search-result-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.search-result-item strong {
+  font-size: 1.02rem;
+  color: var(--text);
+}
+
+.search-result-item p {
+  margin: 0;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}

@@ -213,3 +213,5 @@ function mountLanguageSwitcher() {
 
 mountLanguageSwitcher();
 applyStaticTranslations(getCurrentLang());
+
+import './search.js';

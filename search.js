@@ -1,0 +1,153 @@
+/* Instant Offline Global Site Search across all 15 chapters of Kalinga Chronicle */
+
+import {
+  TIMELINE_EVENTS,
+  EXPANDED_WARS,
+  PAIKA_HEROES,
+  ODISHA_FOOD_ITEMS,
+  LIVING_ARTS_LIST,
+  ODIA_LEGENDS,
+  MONUMENTAL_WONDERS,
+  GLOBAL_TRADE_MATRIX
+} from './data.js';
+import { UNTOLD_STORIES } from './stories-data.js';
+import { LANDMARKS } from './landmarks-data.js';
+import { DEEP_ORIGINS, DEEP_TIME_ADDITIONS } from './origins-data.js';
+import { ANCIENT_TECH_ITEMS } from './technologies-data.js';
+import { PRIMARY_SOURCES, WARFARE_DOCTRINES } from './research-data.js';
+import { ODISHA_ETHOS_PILLARS, KHARAVELA_REGNAL_YEARS } from './ethos-data.js';
+
+let indexCache = null;
+
+function buildIndex() {
+  if (indexCache) return indexCache;
+  const items = [];
+  const add = (title, tag, snippet, url) => items.push({ title, tag, snippet, url, q: `${title} ${tag} ${snippet}`.toLowerCase() });
+
+  TIMELINE_EVENTS.forEach((e) => add(e.title, `Timeline · ${e.year}`, e.summary, './index.html#timeline'));
+  EXPANDED_WARS.forEach((w) => add(w.title, `War · ${w.tag}`, w.excerpt, './wars.html'));
+  PAIKA_HEROES.forEach((h) => add(h.name, `Paika Hero · ${h.role}`, h.summary, './paika.html'));
+  ODISHA_FOOD_ITEMS.forEach((f) => add(f.name, `Food · ${f.category}`, f.description, './food-culture.html'));
+  LIVING_ARTS_LIST.forEach((a) => add(a.name, `Art · ${a.category}`, a.desc, './arts-heritage.html'));
+  ODIA_LEGENDS.forEach((l) => add(l.title, `Legend · ${l.role}`, l.summary, './legends.html'));
+  MONUMENTAL_WONDERS.forEach((m) => add(m.name, `Architecture · ${m.period}`, m.desc, './temples.html'));
+  GLOBAL_TRADE_MATRIX.forEach((t) => add(t.region, 'Global Trade', `${t.exports} — ${t.imports}`, './maritime.html'));
+  UNTOLD_STORIES.forEach((s) => add(s.title, `Story · ${s.tag}`, s.summary, './stories.html'));
+  LANDMARKS.forEach((l) => add(l.title, `Landmark · ${l.location}`, l.summary, './landmarks.html'));
+  [...DEEP_TIME_ADDITIONS, ...DEEP_ORIGINS].forEach((o) => add(o.title, `Origins · ${o.period}`, o.summary, './origins.html'));
+  ANCIENT_TECH_ITEMS.forEach((t) => add(t.title.en, `Tech · ${t.period.en}`, `${t.desc.en} ${t.title.or} ${t.title.hi}`, './technologies.html'));
+  PRIMARY_SOURCES.forEach((s) => add(s.title, `Source · ${s.category}`, s.details, './research.html'));
+  WARFARE_DOCTRINES.forEach((d) => add(d.title, `Doctrine · ${d.principle}`, d.analysis, './research.html'));
+  ODISHA_ETHOS_PILLARS.forEach((p) => add(p.title, `Ethos · ${p.tag}`, p.text, './ethos.html'));
+  KHARAVELA_REGNAL_YEARS.forEach((k) => add(`Kharavela ${k.year}: ${k.title}`, 'Hathigumpha', k.text, './ethos.html'));
+
+  indexCache = items;
+  return items;
+}
+
+function mountGlobalSearch() {
+  const navInner = document.querySelector('.nav-inner');
+  if (!navInner || document.getElementById('global-search-trigger')) return;
+
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.id = 'global-search-trigger';
+  btn.className = 'search-trigger-btn';
+  btn.setAttribute('aria-label', 'Search all topics in Kalinga Chronicle');
+  btn.textContent = '🔍';
+
+  const langSwitcher = navInner.querySelector('.lang-switcher');
+  if (langSwitcher) {
+    navInner.insertBefore(btn, langSwitcher);
+  } else {
+    navInner.append(btn);
+  }
+
+  const dialog = document.createElement('dialog');
+  dialog.id = 'global-search-dialog';
+  dialog.className = 'detail-dialog search-dialog';
+  dialog.setAttribute('closedby', 'any');
+  dialog.setAttribute('aria-labelledby', 'global-search-title');
+  dialog.innerHTML = `
+    <div class="dialog-header">
+      <div>
+        <div class="dialog-kicker">Instant Offline Search · All 15 Chapters</div>
+        <h1 id="global-search-title">Search Kalinga Chronicle</h1>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Close search">×</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <div class="research-search-bar">
+        <label for="global-search-input" class="sr-only">Search any topic</label>
+        <input id="global-search-input" type="search" placeholder="Search… (e.g. Konark, Tantra, Kharavela, Paika, giraffe, Cuttack Chandi, Pakhala)" autocomplete="off" autofocus />
+        <div id="global-search-count" class="search-meta"></div>
+      </div>
+      <div id="global-search-results" class="search-results-list"></div>
+    </div>
+  `;
+  document.body.append(dialog);
+
+  const input = dialog.querySelector('#global-search-input');
+  const countEl = dialog.querySelector('#global-search-count');
+  const resultsEl = dialog.querySelector('#global-search-results');
+
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    let pressedOutside = false;
+    const isOutside = (e) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    dialog.addEventListener('pointerdown', (e) => { pressedOutside = isOutside(e); });
+    dialog.addEventListener('pointerup', (e) => { if (pressedOutside && isOutside(e)) dialog.close(); });
+  }
+
+  function runSearch(raw) {
+    const q = raw.trim().toLowerCase();
+    const index = buildIndex();
+    const matches = q ? index.filter((item) => item.q.includes(q)) : index.slice(0, 12);
+    countEl.textContent = q
+      ? `${matches.length} result${matches.length === 1 ? '' : 's'} for "${raw.trim()}"`
+      : `Searching ${index.length} entries — showing featured topics`;
+
+    resultsEl.innerHTML = '';
+    if (!matches.length) {
+      const empty = document.createElement('p');
+      empty.style.color = 'var(--text-subtle)';
+      empty.textContent = 'No matching topics found. Try "Konark", "Paika", "Tantra", "Kharavela", "Bali", or "Pakhala".';
+      resultsEl.append(empty);
+      return;
+    }
+
+    for (const m of matches.slice(0, 24)) {
+      const a = document.createElement('a');
+      a.className = 'search-result-item';
+      a.href = m.url;
+      a.innerHTML = `<span class="search-result-tag"></span><strong></strong><p></p>`;
+      a.querySelector('.search-result-tag').textContent = m.tag;
+      a.querySelector('strong').textContent = m.title;
+      a.querySelector('p').textContent = m.snippet.slice(0, 150) + (m.snippet.length > 150 ? '…' : '');
+      resultsEl.append(a);
+    }
+  }
+
+  btn.addEventListener('click', () => {
+    runSearch(input.value);
+    dialog.showModal();
+    input.focus();
+  });
+
+  input.addEventListener('input', () => runSearch(input.value));
+
+  document.addEventListener('keydown', (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      runSearch(input.value);
+      if (!dialog.open) dialog.showModal();
+      input.focus();
+    }
+  });
+}
+
+mountGlobalSearch();
