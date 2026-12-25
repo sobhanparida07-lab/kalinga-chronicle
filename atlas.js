@@ -116,3 +116,20 @@ if (bibList) {
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
+
+/* Comparative Territorial Span Bars */
+const spanBars = document.getElementById('atlas-span-bars');
+if (spanBars) {
+  for (const era of ATLAS_ERAS) {
+    const row = document.createElement('button');
+    row.type = 'button';
+    row.className = 'span-bar-row';
+    row.innerHTML = `<span class="span-bar-label"></span><span class="span-bar-track"><span class="span-bar-fill"></span></span>`;
+    row.querySelector('.span-bar-label').textContent = era.label;
+    const fill = row.querySelector('.span-bar-fill');
+    fill.style.width = `${era.spanScore}%`;
+    fill.style.background = era.color;
+    row.addEventListener('click', () => selectEra(era.id));
+    spanBars.append(row);
+  }
+}

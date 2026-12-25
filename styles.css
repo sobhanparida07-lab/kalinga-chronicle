@@ -1821,3 +1821,57 @@ html[lang='hi'] body {
   display: grid;
   gap: 0.5rem;
 }
+
+.span-bars-card {
+  background: var(--bg-card);
+  border: 1px solid var(--surface-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem 1.6rem;
+}
+
+.span-bars {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.span-bar-row {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+  align-items: center;
+  gap: 1rem;
+  background: transparent;
+  border: 0;
+  padding: 0.25rem 0;
+  text-align: start;
+}
+
+.span-bar-row:hover .span-bar-label {
+  color: var(--gold-bright);
+}
+
+.span-bar-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.span-bar-track {
+  height: 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.span-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.45s ease;
+}
+
+@media (max-width: 600px) {
+  .span-bar-row {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+}
