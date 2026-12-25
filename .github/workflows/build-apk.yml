@@ -76,8 +76,8 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.3.0
-          name: Kalinga Chronicle v3.3.0 — Konark Floating Idol Legend
+          tag_name: v3.4.0
+          name: Kalinga Chronicle v3.4.0 — Lost Building Mastery
           body: |
-            Install **KalingaChronicle.apk** (v3.3.0) on any Android 7.0+ phone for full offline access to all **15 chapters**, including **The Floating Sun Idol of Konark (Legend vs. Engineering Reality)**, the **Konark Giraffe & Elephant-Boat** evidence dossier, **EN / ଓଡ଼ିଆ / हिन्दी** switcher, and 12 speed-optimized custom artworks.
+            Install **KalingaChronicle.apk** (v3.4.0) on any Android 7.0+ phone for full offline access to all **15 chapters**, including **How Kalinga Built Temples & Palaces — and Why That Craft Declined**, the **Konark Floating Sun Idol**, **Konark Giraffe & Elephant-Boat**, **EN / ଓଡ଼ିଆ / हिन्दी** switcher, and 12 custom paintings.
           files: KalingaChronicle.apk

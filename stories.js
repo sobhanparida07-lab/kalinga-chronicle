@@ -14,7 +14,8 @@ const STORY_ART = {
   'st-raghurajpur': { src: './assets/odissi-arts.jpg', alt: 'Vibrant Odissi dance and Pattachitra craft traditions of Odisha' },
   'st-balijatra-legend': { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita fleet crossing the golden Bay of Bengal' },
   'st-konark-giraffe': { src: './assets/konark-golden-age.jpg', alt: 'Konark Sun Temple stone relief heritage representing the 13th-century African giraffe and maritime trade' },
-  'st-konark-floating-idol': { src: './assets/konark-golden-age.jpg', alt: 'Konark Sun Temple carved stone wheel symbolizing the legendary floating Surya idol and true iron engineering' }
+  'st-konark-floating-idol': { src: './assets/konark-golden-age.jpg', alt: 'Konark Sun Temple carved stone wheel symbolizing the legendary floating Surya idol and true iron engineering' },
+  'st-vanished-architecture': { src: './assets/jagannath-temple.jpg', alt: 'Soaring Kalinga Rekha Deula stone architecture representing lost guild engineering' }
 };
 
 const storiesGrid = document.getElementById('stories-grid');

@@ -32,3 +32,10 @@ Popular tradition holds that Konark’s collapsed main sanctum suspended Lord Su
 - **Primary Texts:** 16th-century accounts such as Abul Fazl’s *Ain-i-Akbari* celebrate Konark’s architectural grandeur without corroborating magnetic levitation.
 - **Material Evidence:** Surviving Konark Surya sculptures (housed in Konark Archaeological Museum and Puri) are solid carved chlorite images; Konark’s iron beams served structural load-bearing roles rather than forming a closed levitation chamber.
 - **Significance:** The legend reflects genuine collective memory of Konark’s extraordinary metallurgical skill and coastal prominence.
+
+## 6. Why Kalinga’s Monumental Building Tradition Declined
+
+1. **Collapse of Unified Royal Patronage (post-1568 CE):** Monumental stone temples and nine-storied palaces (such as *Barabati*) required multi-decade continuous state revenue. Fragmentation ended large-scale imperial commissions.
+2. **Industrial & Colonial Construction Shifts:** British public works replaced hereditary *Silpi/Sthapati* guild systems with standardized brick, lime-mortar, and Portland cement engineering.
+3. **Economics of Modern Materials:** Hand-quarried khondalite, iron-clamp joinery, and charcoal forge-welding became vastly slower and costlier than reinforced concrete (RCC) and structural steel.
+4. **Attrition of Guild Knowledge:** Many technical *Shilpa* manuals remained family-guarded on fragile palm leaves; disrupted apprenticeships, tropical humidity, and cyclones caused irreversible knowledge loss outside surviving fragments like *Shilpa Prakasha*.

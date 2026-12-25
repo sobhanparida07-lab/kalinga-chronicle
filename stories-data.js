@@ -230,3 +230,22 @@ UNTOLD_STORIES.push({
   ],
   fact: 'Honoring legend with intellectual rigor: this story preserves Konark’s iconic floating-idol folklore while clearly noting what primary records (such as Ain-i-Akbari) and modern metallurgy actually verify.'
 });
+
+/* Advanced Temple & Palace Building Tech — and Why It Vanished */
+UNTOLD_STORIES.push({
+  id: 'st-vanished-architecture',
+  category: 'culture',
+  tag: 'Lost Engineering',
+  title: 'How Kalinga Built Temples & Palaces — and Why That Craft Declined',
+  readTime: '5 min read',
+  era: '1st c. BCE – Modern Era',
+  summary:
+    'From mortar-free interlocking stone spires and nine-storied river palaces to the historical forces that ended Odisha’s grand guild-based construction tradition.',
+  paragraphs: [
+    'Ancient and medieval Kalinga builders achieved extraordinary structural mastery without modern cranes, concrete, or computers. Following mathematical grids recorded in palm-leaf treatises like the Shilpa Prakasha, master architects (Sthapatis) cut khondalite and chlorite blocks to razor-tight tolerances and locked them dry — with zero lime mortar — using iron clamps and copper dowels. The ribbed Amalaka disc atop each Rekha Deula tower acted like a compression keystone holding massive stone rings steady through cyclones and tremors, while stepped Pidha Deula roofs shed intense monsoon rain away from foundations.',
+    'This mastery extended well beyond temples into civic palaces and citadels: Kharavela’s famed Mahavijaya-prasada ("Palace of Great Victory"), Sisupalgarh’s monolithic pillar halls with underground terracotta drainage, and the nine-storied Barabati Palace overlooking Cuttack’s twin-river moat.',
+    'So why did this grand building tradition largely vanish? Four historical forces converged: (1) the end of unified royal patronage after 1568 CE, which removed the multi-decade state treasuries needed for monumental stone guilds; (2) colonial-era construction shifts under British rule that replaced hereditary Silpi apprenticeships with standardized brick, mortar, and Portland cement; (3) the speed and lower cost of modern steel and reinforced concrete (RCC), which made hand-dressed stone and forge-welded iron uneconomical; and (4) the loss of closely guarded family palm-leaf engineering manuals to cyclones, dampness, and interrupted lineage transmission.',
+    'Yet the craft has not vanished completely — hereditary stone carvers in Puri, Khiching, and Bhubaneswar still preserve the sculptural eye of their ancestors, reminding us what Odisha can build when heritage and science unite.'
+  ],
+  fact: 'Ref: Shilpa Prakasha (translated by Alice Boner & Sadasiva Rath Sarma, 1966) and K.S. Behera’s architectural studies of Konark and Ekamra Kshetra.'
+});
