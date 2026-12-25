@@ -1,0 +1,9 @@
+{
+  "name": "Odisha — The True Story of Kalinga",
+  "short_name": "Kalinga Chronicle",
+  "description": "An interactive historical chronicle of Odisha: Kalinga's conquests, wars of defense, Shree Jagannath Temple, Golden Age, and bond with Greater India.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e0c0a",
+  "theme_color": "#d9a441"
+}
