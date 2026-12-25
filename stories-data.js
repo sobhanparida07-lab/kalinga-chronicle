@@ -249,3 +249,21 @@ UNTOLD_STORIES.push({
   ],
   fact: 'Ref: Shilpa Prakasha (translated by Alice Boner & Sadasiva Rath Sarma, 1966) and K.S. Behera’s architectural studies of Konark and Ekamra Kshetra.'
 });
+
+/* Odisha's Tantric Tradition, Warfare & Politics (Verified Scholarship) */
+UNTOLD_STORIES.push({
+  id: 'st-odisha-tantra',
+  category: 'heroes',
+  tag: 'Tantra & Statecraft',
+  title: 'Tantra in Odisha: Was It Real — and How Did It Shape Warfare & Politics?',
+  readTime: '5 min read',
+  era: '8th – 11th Century CE',
+  summary:
+    'Beyond superstition, Odisha’s Vajrayana and Shakta Tantra — immortalized at Hirapur, Ranipur-Jharial, and Vaital Deula — was a major force in medieval politics, tribal integration, and martial morale.',
+  paragraphs: [
+    'Yes — Odisha’s Tantric heritage was very real, thoroughly documented in stone architecture, royal charters, and Tibetan chronicles. Between the 8th and 11th centuries CE, Odisha blended Mahayana Buddhism, Shaivism, Shaktism, and ancient tribal goddess worship into powerful Tantric schools. Its two breathtaking circular, open-sky Chausath Yogini temples — at Hirapur (near Bhubaneswar) and Ranipur-Jharial (western Odisha) — alongside Bhubaneswar’s Vaital Deula, stand among India’s finest surviving Tantric monuments.',
+    'Scholars note a fascinating connection to King Indrabhuti (linked by historians like N.K. Sahu to western Odisha’s Sambalpur region, though others debate the Swat Valley for ancient "Uddiyana"). Author of the Vajrayana classic Jnanasiddhi, he represented the medieval archetype of the "royal guru" uniting statecraft with esoteric philosophy — while the Bhauma-Kara queens (8th–10th c. CE) actively patronized both Buddhist and Shakta centers.',
+    'How did Tantra affect warfare and politics? Not through literal magic replacing swords — historians emphasize it worked through ritual sovereignty, psychological morale, and political integration. The 64 Yoginis were fierce warrior-goddess symbols of directional control and victory; patronizing their shrines allowed kings to bind proud feudal chieftains and indigenous tribal allies into a shared, fiercely loyal martial network.'
+  ],
+  fact: 'Academic refs: Vidya Dehejia (Yogini Cult and Temples), N.K. Sahu, Thomas Donaldson, and Bhauma-Kara copper-plate charters.'
+});

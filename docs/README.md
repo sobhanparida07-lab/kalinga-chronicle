@@ -16,6 +16,8 @@ This `docs/` directory houses the **advanced scholarly layer** of the **Kalinga 
    *Gudahandi & Vikramkhol* rock art, *Kuchai* Neolithic farming, *Golabai Sasan & Asurgarh*, *Tapussa & Bhallika*, and the *Mathara, Nala & Sailodbhava* dynasties.
 6. [**06 — Pushpagiri University, Complete Kharavela & Welfare-State Ethos**](./06-pushpagiri-kharavela-and-welfare-state.md)
    *Pushpagiri Mahavihara* (*Langudi Hills*), full 13-year *Hathigumpha* chronicle, *Kapilendra Deva’s* ethical governance, *Ananda Bazar*, and *Gopabandhu Das’s Seva*.
+7. [**07 — Tantra in Odisha: Yogini Shrines, Royal Legitimation & Martial Ideology**](./07-odisha-tantra-yoginis-and-statecraft.md)
+   *Hirapur & Ranipur-Jharial Chausath Yogini* shrines, *Vaital Deula*, the *Uddiyana/Indrabhuti* debate, and how Tantra shaped medieval politics and warfare morale.
 
 ## Methodological Note
 

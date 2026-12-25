@@ -764,6 +764,16 @@ Yet the craft has not vanished completely — hereditary stone carvers in Puri, 
 
 > **Historical Note:** Ref: Shilpa Prakasha (translated by Alice Boner & Sadasiva Rath Sarma, 1966) and K.S. Behera’s architectural studies of Konark and Ekamra Kshetra.
 
+### Tantra in Odisha: Was It Real — and How Did It Shape Warfare & Politics? (Tantra & Statecraft · 8th – 11th Century CE)
+
+Yes — Odisha’s Tantric heritage was very real, thoroughly documented in stone architecture, royal charters, and Tibetan chronicles. Between the 8th and 11th centuries CE, Odisha blended Mahayana Buddhism, Shaivism, Shaktism, and ancient tribal goddess worship into powerful Tantric schools. Its two breathtaking circular, open-sky Chausath Yogini temples — at Hirapur (near Bhubaneswar) and Ranipur-Jharial (western Odisha) — alongside Bhubaneswar’s Vaital Deula, stand among India’s finest surviving Tantric monuments.
+
+Scholars note a fascinating connection to King Indrabhuti (linked by historians like N.K. Sahu to western Odisha’s Sambalpur region, though others debate the Swat Valley for ancient "Uddiyana"). Author of the Vajrayana classic Jnanasiddhi, he represented the medieval archetype of the "royal guru" uniting statecraft with esoteric philosophy — while the Bhauma-Kara queens (8th–10th c. CE) actively patronized both Buddhist and Shakta centers.
+
+How did Tantra affect warfare and politics? Not through literal magic replacing swords — historians emphasize it worked through ritual sovereignty, psychological morale, and political integration. The 64 Yoginis were fierce warrior-goddess symbols of directional control and victory; patronizing their shrines allowed kings to bind proud feudal chieftains and indigenous tribal allies into a shared, fiercely loyal martial network.
+
+> **Historical Note:** Academic refs: Vidya Dehejia (Yogini Cult and Temples), N.K. Sahu, Thomas Donaldson, and Bhauma-Kara copper-plate charters.
+
 ---
 
 ## Chapter 12 — Humanity, Learning & Complete Kharavela (Verified Deep Research)
