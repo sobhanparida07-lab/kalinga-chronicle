@@ -76,8 +76,8 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v2.3.0
-          name: Kalinga Chronicle Visual Edition v2.3.0
+          tag_name: v2.4.0
+          name: Kalinga Chronicle Sacred Landmarks v2.4.0
           body: |
-            Install **KalingaChronicle.apk** (v2.3.0) on any Android 7.0+ phone for full offline access to all **11 chapters** and **12 speed-optimized custom artworks** (including Raibania Fort, Bhauma-Kara Sovereign Queen, Talapatra & Bamboo Astronomy, and Sewn-Plank Boita Shipyard), with unique art inside every story reader modal.
+            Install **KalingaChronicle.apk** (v2.4.0) on any Android 7.0+ phone for full offline access to all **12 chapters**, including the new **Sacred Landmarks** guide (Udayagiri & Khandagiri caves, Hathigumpha inscription, Lingaraj & Temple City of Bhubaneswar, Cuttack Chandi Temple, Sisupalgarh, Diamond Triangle, Barabati Fort, Chausath Yogini, Dhauli & Jaugada, Sakshigopal) plus 12 speed-optimized custom artworks.
           files: KalingaChronicle.apk
