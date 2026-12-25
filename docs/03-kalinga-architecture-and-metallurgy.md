@@ -1,0 +1,27 @@
+# 03 — Kalinga Temple Architecture & Metallurgy
+
+## 1. Primary Engineering Treatise: *Shilpa Prakasha*
+
+Unlike many ancient building traditions known only from ruins, Odisha preserves **Shilpa Prakasha** (translated critically by Alice Boner and Sadasiva Rath Sarma, 1966) — a Sanskrit palm-leaf manual written by *Ramachandra Kaulachara*. It documents:
+- Geometric planning grids (*Vastu Purusha Mandala*),
+- Structural ratios between height, base width, and sanctum depth,
+- Iconographic zoning protecting load-bearing masonry surfaces.
+
+## 2. Structural Grammar of the Kalinga Order
+
+Kalinga temple architecture evolved across four harmonious typologies:
+1. **Rekha Deula:** Towering curvilinear sanctum (*Garbhagriha*) rising sharply into a ribbed stone *Amalaka* and sacred *Kalasa* (e.g., **Lingaraj**, **Shree Jagannath Temple**).
+2. **Pidha Deula (*Jagamohana*):** Tiered pyramidal assembly hall with horizontal overhanging roof ledges engineered to shed intense monsoon rain away from the foundations.
+3. **Khakhara Deula:** Barrel-vaulted rectangular Shakti shrine tradition (exemplified by **Vaital Deula**).
+4. **Crowning Elements:** *Amalaka* (weight-locking compression disc), *Kalasa*, and metal *Nilachakra*.
+
+## 3. Case Study: Konark Sun Temple (c. 1250 CE)
+
+Commissioned by **Narasimhadeva I**, Konark represents the engineering zenith of medieval eastern India:
+- **Dry-Stone Interlocking Masonry:** Massive khondalite and chlorite blocks cut to tight tolerances and locked with iron clamps rather than lime mortar — allowing micro-flex during coastal winds and tremors.
+- **24 Astronomical Sundial Wheels:** Each carved chariot wheel incorporates 8 major spokes (3-hour intervals), 8 minor spokes, and finely beaded rims enabling skilled observers to track solar time to near-minute accuracy.
+- **Coastal-Grade Metallurgy:** Forge-welded iron beams (some exceeding 30 feet) crafted with low sulfur content and protective oxide/phosphorus layers resisted severe Bay of Bengal salt corrosion for over 750 years.
+
+## 4. Conservation & Ongoing Questions
+
+Modern structural conservation monitors salt crystallization inside porous khondalite stone, monsoon drainage around the stabilized *Jagamohana* interior, and the historical reconstruction of the fallen main *Rekha* tower — separating verified engineering records from popular magnetic-dome folklore.

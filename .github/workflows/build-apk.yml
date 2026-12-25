@@ -76,8 +76,8 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v2.1.0
-          name: Kalinga Chronicle Untold Edition v2.1.0
+          tag_name: v2.2.0
+          name: Kalinga Chronicle Doctoral Atlas v2.2.0
           body: |
-            Install **KalingaChronicle.apk** (v2.1.0) on any Android 7.0+ phone for full offline access to all **10 chapters**, **12 untold long-form stories** (sewn-plank Boita shipbuilding, Indian Ocean & East Africa trade, Raibania Fort, 6 Bhauma-Kara queens, Chakhi Khuntia, Tama Dora, Konark iron beams, Talapatra science), searchable research archive, 10 war accounts, and all 8 custom artworks.
+            Install **KalingaChronicle.apk** (v2.2.0) on any Android 7.0+ phone for full offline access to all **11 chapters**, including the **interactive Historical Atlas** (shifting empire maps from 261 BCE to 1936), historiographical debates, cited academic bibliography, 12 untold stories, searchable primary-source archive, and all 8 custom artworks.
           files: KalingaChronicle.apk

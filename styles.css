@@ -1548,3 +1548,76 @@ dialog.detail-dialog::backdrop {
   font-weight: 600;
   color: var(--text);
 }
+
+/* ==========================================================================
+   Doctoral Historical Atlas Layout
+   ========================================================================== */
+
+.atlas-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.atlas-map-card {
+  background: var(--bg-card);
+  border: 1px solid var(--surface-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.atlas-disclaimer {
+  margin: 0.7rem 0 0;
+  font-size: 0.76rem;
+  color: var(--text-subtle);
+  font-style: italic;
+}
+
+.atlas-info-card {
+  background: var(--bg-card);
+  border: 1px solid var(--surface-border-strong);
+  border-radius: var(--radius-lg);
+  padding: 1.6rem;
+}
+
+.atlas-info-card h3 {
+  font-size: 1.3rem;
+  color: var(--text);
+  margin-block: 0.35rem 1rem;
+}
+
+.atlas-dl {
+  margin: 0 0 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.atlas-dl dt {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.atlas-dl dd {
+  margin: 0 0 0.65rem;
+  font-size: 0.92rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.atlas-info-card p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 960px) {
+  .atlas-layout {
+    grid-template-columns: 1fr;
+  }
+}

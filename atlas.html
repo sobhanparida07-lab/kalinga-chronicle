@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Historical Atlas &amp; Doctoral Historiography — Kalinga Chronicle</title>
+    <meta
+      name="description"
+      content="Interactive historical maps showing Odisha's shifting boundaries from 261 BCE Kalinga and Kharavela to the Eastern Ganga, Gajapati zenith, and 1936 Modern Odisha — plus historiographical debates and academic bibliography."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="./index.html" aria-label="Kalinga Chronicle Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Kalinga Chronicle</span>
+            <span class="brand-sub">Doctoral Atlas v2.2</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary pages">
+          <a href="./index.html">Home</a>
+          <a href="./atlas.html" class="is-page-active" aria-current="page">Atlas</a>
+          <a href="./wars.html">Wars</a>
+          <a href="./paika.html">Paika</a>
+          <a href="./maritime.html">Maritime</a>
+          <a href="./temples.html">Temples</a>
+          <a href="./arts-heritage.html">Arts</a>
+          <a href="./food-culture.html">Food</a>
+          <a href="./legends.html">Legends</a>
+          <a href="./research.html">Research</a>
+          <a href="./stories.html">Stories</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="hero-media">
+          <img
+            src="./assets/hero-kalinga.jpg"
+            alt="Ancient Kalinga coastline and maritime horizons representing historical empires across the ages"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <div class="breadcrumb-row">
+            <a href="./index.html">Home</a> <span>/</span> <span>Historical Atlas &amp; Historiography</span>
+          </div>
+          <h1 class="page-hero-title">Historical Atlas &amp; <span>Scholarly Apparatus</span></h1>
+          <p class="hero-subtitle">
+            Trace the shifting geographic extent of Kalinga and Odisha across five historical ages — paired with doctoral-level historiographical debates and a peer-recognized academic bibliography.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-header">
+            <div class="eyebrow">Interactive Cartography</div>
+            <h2 class="section-title">The Shifting Boundaries of Odisha Across the Ages</h2>
+            <p class="section-lead">
+              Select any historical era below to inspect approximate territorial reach, capitals, campaign vectors, and Bay of Bengal sea corridors.
+            </p>
+          </header>
+
+          <div id="atlas-controls" class="filter-bar" role="group" aria-label="Select historical map era"></div>
+
+          <div class="atlas-layout">
+            <div class="atlas-map-card">
+              <svg viewBox="0 0 640 460" width="100%" role="img" aria-label="Schematic historical map of eastern India and the Bay of Bengal showing Odisha empire boundaries">
+                <rect width="640" height="460" fill="#101822" rx="10" />
+                <!-- Stylized Bay of Bengal subtle bathymetry -->
+                <path d="M350,155 Q460,210 640,180 L640,460 L260,460 Q320,340 350,155Z" fill="#132234" />
+                <!-- Schematic Indian Subcontinent silhouette -->
+                <path
+                  d="M90,45 L240,25 L345,75 L395,125 L435,112 L485,150 L440,192 L385,190 L368,235 L335,295 L288,388 L262,425 L235,392 L182,300 L142,225 L95,160 Z"
+                  fill="#231e19"
+                  stroke="rgba(217,164,65,0.32)"
+                  stroke-width="1.6"
+                />
+                <!-- River hints (Ganga & Godavari) -->
+                <path d="M180,115 Q265,148 372,175" fill="none" stroke="rgba(120,175,215,0.28)" stroke-width="1.5" />
+                <path d="M210,275 Q275,288 332,300" fill="none" stroke="rgba(120,175,215,0.22)" stroke-width="1.2" />
+                <!-- Water & regional labels -->
+                <text x="455" y="315" fill="rgba(180,205,230,0.42)" font-size="14" font-family="Cinzel, serif" letter-spacing="3">BAY OF BENGAL</text>
+                <text x="155" y="102" fill="rgba(217,164,65,0.4)" font-size="11" font-family="Plus Jakarta Sans, sans-serif">Indo-Gangetic Plains</text>
+                <text x="462" y="388" fill="rgba(217,164,65,0.45)" font-size="10" font-family="Plus Jakarta Sans, sans-serif">Sri Lanka</text>
+                <text x="515" y="330" fill="rgba(217,164,65,0.45)" font-size="10" font-family="Plus Jakarta Sans, sans-serif">Suvarnadvipa →</text>
+
+                <!-- Dynamic Era Territory Polygon -->
+                <polygon
+                  id="atlas-era-polygon"
+                  points="315,215 352,202 368,236 335,292 292,315 270,275 288,232"
+                  fill="rgba(217, 164, 65, 0.34)"
+                  stroke="#d9a441"
+                  stroke-width="2.5"
+                  style="transition: all 0.45s ease;"
+                />
+                <g id="atlas-routes-layer"></g>
+                <g id="atlas-markers-layer"></g>
+              </svg>
+              <p class="atlas-disclaimer">
+                Note: Schematic cartographic representation showing approximate historical extents and campaign directions derived from epigraphic &amp; secondary sources — not survey-grade modern GIS borders.
+              </p>
+            </div>
+
+            <aside class="atlas-info-card">
+              <div class="eyebrow">Era Profile</div>
+              <h3 id="atlas-era-title"></h3>
+              <dl class="atlas-dl">
+                <dt>Approximate Extent</dt>
+                <dd id="atlas-era-extent"></dd>
+                <dt>Primary Capital / Seat</dt>
+                <dd id="atlas-era-capital"></dd>
+              </dl>
+              <p id="atlas-era-note"></p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <header class="section-header">
+            <div class="eyebrow">Doctoral Seminar Topics</div>
+            <h2 class="section-title">Key Historiographical Debates on Odisha</h2>
+            <p class="section-lead">
+              How serious scholars debate evidence, chronology, sovereignty, and resistance — separating verified epigraphy from popular legend.
+            </p>
+          </header>
+
+          <div id="debates-grid" class="grid-2"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-header">
+            <div class="eyebrow">Peer-Recognized Literature</div>
+            <h2 class="section-title">Foundational Academic Bibliography</h2>
+            <p class="section-lead">
+              Core monographs and primary-source translations recommended for advanced study of Odia history, architecture, and maritime trade.
+            </p>
+          </header>
+
+          <div class="table-scroll" role="region" aria-label="Academic bibliography table" tabindex="0">
+            <table class="research-table">
+              <thead>
+                <tr>
+                  <th scope="col">Year</th>
+                  <th scope="col">Author / Editor</th>
+                  <th scope="col">Monograph / Source</th>
+                  <th scope="col">Scholarly Significance</th>
+                </tr>
+              </thead>
+              <tbody id="bib-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong>KALINGA CHRONICLE · v2.2 DOCTORAL ATLAS</strong> — Grounded in epigraphy, historiography &amp; cited scholarship.</div>
+        <div><a href="./index.html">Back to Overview</a></div>
+      </div>
+    </footer>
+
+    <script type="module" src="./atlas.js"></script>
+  </body>
+</html>
