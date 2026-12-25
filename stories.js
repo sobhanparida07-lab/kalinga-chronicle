@@ -12,7 +12,8 @@ const STORY_ART = {
   'st-talapatra-science': { src: './assets/talapatra-science.jpg', alt: 'Golden turmeric-cured palm-leaf manuscripts and iron stylus' },
   'st-pathani-bamboo': { src: './assets/talapatra-science.jpg', alt: 'Handcrafted bamboo astronomical instrument beside twilight window' },
   'st-raghurajpur': { src: './assets/odissi-arts.jpg', alt: 'Vibrant Odissi dance and Pattachitra craft traditions of Odisha' },
-  'st-balijatra-legend': { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita fleet crossing the golden Bay of Bengal' }
+  'st-balijatra-legend': { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita fleet crossing the golden Bay of Bengal' },
+  'st-konark-giraffe': { src: './assets/konark-golden-age.jpg', alt: 'Konark Sun Temple stone relief heritage representing the 13th-century African giraffe and maritime trade' }
 };
 
 const storiesGrid = document.getElementById('stories-grid');

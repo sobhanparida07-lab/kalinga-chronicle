@@ -30,3 +30,9 @@ While Odia **Sadhabas** are most directly attested sailing eastward to **Bali, J
 - **Panigrahi, K.C.** (1981). *History of Orissa (Hindu Period).*
 - **Ray, B.C.** (1989). *Orissa Under the Mughals / British Rule in Orissa.*
 - **Sahu, N.K.** (1964). *Utkal University History of Orissa, Vol. I.*
+
+## 4. Live-Animal Maritime Transport & the Konark Giraffe Relief
+
+- **Elephant-on-Boat Relief (11th c. CE, Odisha State Museum, Bhubaneswar):** Depicted directly in stone, corroborating literary records of Kalinga exporting war elephants by sea from *Palura* and *Dantapura* to Sri Lanka and Southeast Asia.
+- **Konark Sun Temple Giraffe Carving (c. 1250 CE):** Depicts an African giraffe facing an elephant alongside robed foreign figures — testifying to diplomatic or commercial Indian Ocean links connecting East Africa and coastal Odisha more than two centuries before European arrival.
+- **Note on Historical Precision:** While large *Boitas* (*Mahanaava*) carried heavy freight and livestock, **no surviving primary epigraphic log documents a single mothership carrying 20–30 elephants and giraffes together directly to Africa**. Responsible historiography distinguishes verified carved/textual evidence from exaggerated popular retellings.

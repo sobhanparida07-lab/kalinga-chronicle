@@ -194,3 +194,21 @@ export const UNTOLD_STORIES = [
     fact: 'Every November, Cuttack’s Bali Jatra attracts millions along the Mahanadi banks — one of Asia’s largest living maritime festivals.'
   }
 ];
+
+/* Verified Addition: Elephants on Boats & the Konark Giraffe */
+UNTOLD_STORIES.push({
+  id: 'st-konark-giraffe',
+  category: 'ships-trade',
+  tag: 'Archaeological Mystery',
+  title: 'Elephants on Ships & the African Giraffe of Konark (13th c. CE)',
+  readTime: '4 min read',
+  era: '11th – 13th Century CE',
+  summary:
+    'An 11th-century stone relief in Bhubaneswar shows an elephant carried aboard a boat, and the 13th-century Konark Sun Temple depicts an unmistakable African giraffe — two centuries before European arrival.',
+  paragraphs: [
+    'On the carved sandstone walls of the Konark Sun Temple (c. 1250 CE), historians point to an extraordinary bas-relief: a royal court scene featuring robed foreign figures alongside an unmistakable long-necked giraffe facing an elephant. Because giraffes are native exclusively to Africa, the carving is physical proof that medieval Odisha encountered — directly or via Indian Ocean relay trade — exotic fauna from the Swahili coast of East Africa over two centuries before Vasco da Gama reached India.',
+    'Complementing this, an 11th-century stone sculpture preserved in the Odisha State Museum (Bhubaneswar) depicts a boat transporting an elephant across water. Historical records confirm Kalinga exported prized war elephants via ports like Palura and Dantapura to Sri Lanka and Southeast Asia aboard large ocean-going vessels (Boitas / Mahanaava).',
+    'Scholarly note on ship capacity: Popular retellings sometimes claim single "motherships" carried 20–30 elephants and giraffes directly to Africa. While ancient Odia Boitas were impressively large multi-cargo vessels, no surviving primary log or inscription confirms that exact count on one voyage. The verified stone evidence itself — Odisha’s elephant-carrying boat relief and Konark’s African giraffe — already proves a breathtaking medieval global horizon.'
+  ],
+  fact: 'Verified sources: Konark Sun Temple giraffe relief (c. 1250 CE) and the 11th-century elephant-on-boat stone sculpture housed at the Odisha State Museum, Bhubaneswar.'
+});
