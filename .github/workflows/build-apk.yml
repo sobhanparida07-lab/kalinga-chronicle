@@ -76,8 +76,8 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v2.6.0
-          name: Kalinga Chronicle Deep Time v2.6.0
+          tag_name: v3.0.0
+          name: Kalinga Chronicle Trilingual v3.0.0 (EN · ଓଡ଼ିଆ · हिन्दी)
           body: |
-            Install **KalingaChronicle.apk** (v2.6.0) on any Android 7.0+ phone for full offline access to all **13 chapters**, reaching all the way back to **Kuliana’s Lower Paleolithic toolmakers (500,000+ years ago)**, Odisha’s **62 tribal communities**, **Radhanagar**, **Khiching (Bhanjas)**, and **Boudh’s star-shaped shrines**.
+            Install **KalingaChronicle.apk** (v3.0.0) on any Android 7.0+ phone for full offline access to all **14 chapters**, the **English / ଓଡ଼ିଆ / हिन्दी** live language switcher, **Ancient Sciences & Technologies of Kalinga**, Deep Origins (500,000+ years), Sacred Landmarks, Historical Atlas, and 12 speed-optimized custom artworks.
           files: KalingaChronicle.apk
