@@ -20,6 +20,7 @@ import {
 } from './data.js';
 import { DEEP_ORIGINS, DEEP_TIME_ADDITIONS, FOUR_ANCIENT_REGIONS } from './origins-data.js';
 import { ANCIENT_TECH_ITEMS } from './technologies-data.js';
+import { KHARAVELA_REGNAL_YEARS, ODISHA_ETHOS_PILLARS } from './ethos-data.js';
 import { LANDMARKS } from './landmarks-data.js';
 import { UNTOLD_STORIES } from './stories-data.js';
 import { PRIMARY_SOURCES, WARFARE_DOCTRINES, DYNASTIC_CHRONOLOGY } from './research-data.js';
@@ -166,6 +167,16 @@ ${ODIA_LEGENDS.map((l) => `- **${l.title}** (*${l.role}*): ${l.summary}`).join('
 ## Chapter 11 — Untold Chronicles: Stories Textbooks Left Behind
 
 ${UNTOLD_STORIES.map((s) => `### ${s.title} (${s.tag} · ${s.era})\n\n${s.paragraphs.join('\n\n')}\n\n> **Historical Note:** ${s.fact}`).join('\n\n')}
+
+---
+
+## Chapter 12 — Humanity, Learning & Complete Kharavela (Verified Deep Research)
+
+### Pillars of Odisha’s Nobility, Equality & Global Learning
+${ODISHA_ETHOS_PILLARS.map((p) => `#### ${p.title} (${p.tag})\n${p.text}`).join('\n\n')}
+
+### Emperor Kharavela’s Complete 13-Year Hathigumpha Chronicle
+${KHARAVELA_REGNAL_YEARS.map((y) => `- **${y.year} — ${y.title}:** ${y.text}`).join('\n')}
 
 ---
 
@@ -410,6 +421,14 @@ const html = `<!doctype html>
       ${ODISHA_FOOD_ITEMS.map((f) => `<div class="entry"><h3>${esc(f.name)}</h3><div class="meta">${esc(f.category)} · ${esc(f.origin)}</div><p>${esc(f.description)}</p><blockquote>${esc(f.culturalNote)}</blockquote></div>`).join('')}
       ${LIVING_ARTS_LIST.map((a) => `<div class="entry"><h3>${esc(a.name)}</h3><div class="meta">${esc(a.category)} · ${esc(a.origin)}</div><p>${esc(a.desc)}</p></div>`).join('')}
       ${ODIA_LEGENDS.map((l) => `<div class="entry"><h3>${esc(l.title)}</h3><div class="meta">${esc(l.role)}</div><p>${esc(l.summary)}</p></div>`).join('')}
+    </section>
+
+    <section class="chapter">
+      <h2>Chapter 9 — Soul of Odisha: Learning, Seva &amp; Complete Kharavela</h2>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/bhauma-queens.jpg" alt="Odisha's heritage of righteous governance and compassion" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Pushpagiri University, ethical monarchy, Ananda Bazar social equality, and humanitarian Seva.</figcaption></figure>
+      ${ODISHA_ETHOS_PILLARS.map((p) => `<div class="entry"><h3>${esc(p.title)}</h3><div class="meta">${esc(p.tag)}</div><p>${esc(p.text)}</p></div>`).join('')}
+      <h3>Emperor Kharavela’s Complete 13-Year Hathigumpha Chronicle</h3>
+      ${KHARAVELA_REGNAL_YEARS.map((y) => `<div class="entry"><h3>${esc(y.year)} — ${esc(y.title)}</h3><p>${esc(y.text)}</p></div>`).join('')}
     </section>
 
     <section class="chapter">

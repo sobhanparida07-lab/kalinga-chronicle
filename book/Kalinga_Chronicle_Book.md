@@ -724,6 +724,41 @@ The beloved legend of Taapoi reminds generations how maritime wealth, family dev
 
 ---
 
+## Chapter 12 — Humanity, Learning & Complete Kharavela (Verified Deep Research)
+
+### Pillars of Odisha’s Nobility, Equality & Global Learning
+#### Pushpagiri Mahavihara & Xuanzang (Global Learning · 7th c. CE)
+Chinese Buddhist scholar Xuanzang documented a towering center of learning in Kalinga called Pushpagiri ("Pu-Sie-Po-Ki-Li"). Excavations (1996–2006) at Langudi Hills in Jajpur unearthed the Brahmi inscription "puṣpa sabhar giriya," confirming Langudi as Pushpagiri — operating alongside sister universities Ratnagiri, Lalitgiri, and Udayagiri to rival Nalanda.
+
+#### Kapilendra Deva’s Ethical Governance (Welfare Monarchy · 1435–1467 CE)
+While expanding from the Ganga to the Kaveri, Gajapati Kapilendra Deva enacted strict anti-corruption decrees warning nobles against exploiting ordinary citizens, cut taxes during wartime hardship, funded irrigation canals across the Krishna–Godavari delta, and elevated Odia into court literature.
+
+#### Ananda Bazar: Breaking Caste Barriers (Social Equality · 12th c. CE+)
+Inside Puri’s Shree Jagannath Temple complex stands Ananda Bazar — one of the world’s largest open-air sacred food markets. Once offered to Lord Jagannath, Mahaprasad transcends social hierarchy: kings, scholars, and marginalized communities sit side by side sharing from earthen Kudua pots.
+
+#### Utkalamani Gopabandhu Das & Satyabadi (Humanitarian Seva · 1877–1928 CE)
+Translating Jagannath devotion into action, Gopabandhu Das founded the Puri Seva Samiti during cholera outbreaks, led tireless flood and famine relief without caste distinction, and opened the open-air Satyabadi Bana Vidyalaya (1909) where students of every background studied and dined as equals.
+
+#### Bhaichara & Atithi Devo Bhava (Living Brotherhood · Cuttack & Beyond)
+Across cyclones, famines, and centuries of trade, Odisha’s communities became known for warm hospitality, mutual aid during disasters, and Cuttack’s famed Bhaichara — where neighborhoods celebrate Durga Puja, Bali Jatra, and Eid together in shared civic pride.
+
+### Emperor Kharavela’s Complete 13-Year Hathigumpha Chronicle
+- **Year 1 — Cyclone Relief & Civic Rebuilding:** Rebuilt cyclone-damaged gates, ramparts, and structures of Kalinganagari (Sisupalgarh); constructed reservoirs and gardens for citizens.
+- **Year 2 — Westward Campaign Beyond Satakarni:** Dispatched a formidable army westward disregarding Satavahana ruler Satakarni, projecting Kalinga power toward the Godavari–Krishna basin.
+- **Year 3 — Cultural Revival & Public Joy:** Skilled in Gandharva music and statecraft, hosted dramatic performances, concerts, and civic festivals revitalizing the capital.
+- **Year 4 — Submission of Rathikas & Bhojakas:** Campaigned across the Deccan plateau, compelling the regional Rathika and Bhojaka elites to pay homage to Kalinga.
+- **Year 5 — Nanda Aqueduct Restoration:** Restored and extended an ancient irrigation canal originally dug during the Nanda Empire (three centuries earlier) directly into Kalinganagari.
+- **Year 6 — Tax Remissions & Generosity:** Cancelled burdensome levies and distributed royal wealth across citizens, Brahmins, and religious communities.
+- **Year 7 — Royal Ceremonies & Stability:** Consolidated internal administration through auspicious rites and strengthened Kalinga’s diplomatic standing.
+- **Year 8 — Northern March & Yavana Retreat:** Marched toward Rajgir/Barabar in Magadha, reportedly causing an Indo-Greek (Yavana) ruler to withdraw toward Mathura.
+- **Year 9 — Mahavijaya-Prasada Palace:** Commissioned the grand "Palace of Great Victory" celebrating imperial stability and skilled Kalinga craftsmanship.
+- **Year 10 — Central & Northern Maneuvers:** Secured vital trade arteries and asserted strategic diplomacy across northern and central India.
+- **Year 11 — Breaking the Tamil Confederacy:** Shattered a centuries-old southern league (Cheras, Cholas, Pandyas, Satyaputras), returning with rare pearls, jewels, and horses.
+- **Year 12 — Reclaiming the Sacred Kalinga Jina:** Struck into Magadha, exacted tribute, and triumphantly brought back the sacred Kalinga Jina image taken away centuries earlier by the Nandas.
+- **Year 13 — Patronage, Tolerance & Monasteries:** Sponsored residential rock-cut caves at Kumari Parvata (Udayagiri & Khandagiri) and honored scholars across multiple sects.
+
+---
+
 ## Chapter 12 — Research Appendix
 
 ### Primary Epigraphy, Treatises & Archives

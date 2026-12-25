@@ -14,6 +14,8 @@ This `docs/` directory houses the **advanced scholarly layer** of the **Kalinga 
    Sewn-plank *Boita* vessels, archaeological port evidence, Indian Ocean / East African relay commerce, and peer-recognized academic bibliography.
 5. [**05 — Prehistory, Early Texts & the Missing Ancient Dynasties**](./05-prehistory-to-ancient-kalinga.md)
    *Gudahandi & Vikramkhol* rock art, *Kuchai* Neolithic farming, *Golabai Sasan & Asurgarh*, *Tapussa & Bhallika*, and the *Mathara, Nala & Sailodbhava* dynasties.
+6. [**06 — Pushpagiri University, Complete Kharavela & Welfare-State Ethos**](./06-pushpagiri-kharavela-and-welfare-state.md)
+   *Pushpagiri Mahavihara* (*Langudi Hills*), full 13-year *Hathigumpha* chronicle, *Kapilendra Deva’s* ethical governance, *Ananda Bazar*, and *Gopabandhu Das’s Seva*.
 
 ## Methodological Note
 
