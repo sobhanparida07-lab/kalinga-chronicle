@@ -1,7 +1,23 @@
 import { UNTOLD_STORIES } from './stories-data.js';
 
+const STORY_ART = {
+  'st-shipbuilding': { src: './assets/sewn-boita.jpg', alt: 'Ancient Odia shipwrights crafting a sewn-plank Boita vessel' },
+  'st-africa-trade': { src: './assets/maritime-ports.jpg', alt: 'Busy ancient Kalinga coastal port at dusk' },
+  'st-raibania': { src: './assets/raibania-fort.jpg', alt: 'Towering laterite walls of Raibania Fort in misty sunrise' },
+  'st-bhauma-queens': { src: './assets/bhauma-queens.jpg', alt: 'Regal Bhauma-Kara sovereign queen in carved sandstone court' },
+  'st-kalapahad-1568': { src: './assets/paika-defense.jpg', alt: 'Defenders standing resolute on ancient Odia fortress ramparts' },
+  'st-chakhi-khuntia': { src: './assets/jagannath-temple.jpg', alt: 'Shree Jagannath Temple of Puri glowing at twilight' },
+  'st-koya-tama-dora': { src: './assets/paika-akhada.jpg', alt: 'Traditional Odia warriors training inside a torchlit courtyard' },
+  'st-iron-metallurgy': { src: './assets/konark-golden-age.jpg', alt: 'Carved stone wheel and architecture of Konark Sun Temple' },
+  'st-talapatra-science': { src: './assets/talapatra-science.jpg', alt: 'Golden turmeric-cured palm-leaf manuscripts and iron stylus' },
+  'st-pathani-bamboo': { src: './assets/talapatra-science.jpg', alt: 'Handcrafted bamboo astronomical instrument beside twilight window' },
+  'st-raghurajpur': { src: './assets/odissi-arts.jpg', alt: 'Vibrant Odissi dance and Pattachitra craft traditions of Odisha' },
+  'st-balijatra-legend': { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita fleet crossing the golden Bay of Bengal' }
+};
+
 const storiesGrid = document.getElementById('stories-grid');
 const dialog = document.getElementById('detail-dialog');
+const dialogImg = document.getElementById('dialog-hero-img');
 const dialogKicker = document.getElementById('dialog-kicker');
 const dialogTitle = document.getElementById('detail-dialog-title');
 const dialogMeta = document.getElementById('dialog-meta');
@@ -11,6 +27,11 @@ const dialogLegacy = document.getElementById('dialog-legacy');
 let activeCat = 'all';
 
 function openStory(story) {
+  const art = STORY_ART[story.id] || { src: './assets/hero-kalinga.jpg', alt: story.title };
+  if (dialogImg) {
+    dialogImg.src = art.src;
+    dialogImg.alt = art.alt;
+  }
   dialogKicker.textContent = `${story.tag} · ${story.era}`;
   dialogTitle.textContent = story.title;
   dialogMeta.innerHTML = '';
@@ -48,8 +69,18 @@ function renderStories() {
       : UNTOLD_STORIES.filter((s) => s.category === activeCat);
 
   for (const story of list) {
+    const art = STORY_ART[story.id] || { src: './assets/hero-kalinga.jpg', alt: story.title };
     const card = document.createElement('article');
     card.className = 'war-card';
+
+    const visual = document.createElement('div');
+    visual.className = 'story-card-visual';
+    const img = document.createElement('img');
+    img.src = art.src;
+    img.alt = art.alt;
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    visual.append(img);
 
     const tag = document.createElement('span');
     tag.className = 'war-tag';
@@ -75,7 +106,7 @@ function renderStories() {
     btn.addEventListener('click', () => openStory(story));
 
     footer.append(meta, btn);
-    card.append(tag, h3, p, footer);
+    card.append(visual, tag, h3, p, footer);
     storiesGrid.append(card);
   }
 }

@@ -1621,3 +1621,36 @@ dialog.detail-dialog::backdrop {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   Visual Story Cards & Full-Bleed Modal Artwork
+   ========================================================================== */
+
+.story-card-visual {
+  position: relative;
+  margin: -1.5rem -1.5rem 1rem;
+  border-block-end: 1px solid var(--surface-border);
+  overflow: hidden;
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  background: #14100d;
+}
+
+.story-card-visual img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.war-card:hover .story-card-visual img {
+  transform: scale(1.04);
+}
+
+.dialog-hero-img {
+  width: 100%;
+  aspect-ratio: 16 / 8.5;
+  object-fit: cover;
+  display: block;
+  border-block-end: 1px solid var(--surface-border-strong);
+  background: #14100d;
+}

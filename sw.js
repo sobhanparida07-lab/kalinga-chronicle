@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kalinga-chronicle-v6';
+const CACHE_NAME = 'kalinga-chronicle-v7';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -30,7 +30,11 @@ const PRECACHE_URLS = [
   './assets/paika-akhada.jpg',
   './assets/odisha-cuisine.jpg',
   './assets/maritime-ports.jpg',
-  './assets/odissi-arts.jpg'
+  './assets/odissi-arts.jpg',
+  './assets/raibania-fort.jpg',
+  './assets/bhauma-queens.jpg',
+  './assets/talapatra-science.jpg',
+  './assets/sewn-boita.jpg'
 ];
 
 self.addEventListener('install', (event) => {
