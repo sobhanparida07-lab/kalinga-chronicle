@@ -76,8 +76,8 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.8.0
-          name: Kalinga Chronicle v3.8.0 — 9-Reign Empire Atlas & Global Search
+          tag_name: v4.0.0
+          name: Kalinga Chronicle v4.0.0 — Audio Mode, Quiz & Play Store Ready
           body: |
-            Install **KalingaChronicle.apk** (v3.8.0) on any Android 7.0+ phone for full offline access to all **15 chapters**, the **9-Reign Interactive Empire Atlas** (with comparative span bars from 261 BCE Kalinga through Kharavela, Matharas, Bhauma-Karas, Chodaganga, Narasimhadeva I, Kapilendra Deva, Khurda Garhs & 1936 Odisha), **Hero & Global Search**, **EN / ଓଡ଼ିଆ / हिन्दी** switcher, and 12 speed-optimized custom paintings.
+            Install **KalingaChronicle.apk** (v4.0.0) on any Android 7.0+ phone for full offline access to all **16 chapters**, featuring **🔊 Listen Mode audio narration**, the **10-question Heritage Quiz & Scholar Badges**, **Animated 9-Reign Empire Atlas**, **Hero & Global Instant Search**, **EN / ଓଡ଼ିଆ / हिन्दी** switcher, **Privacy Policy**, and 12 speed-optimized custom paintings.
           files: KalingaChronicle.apk

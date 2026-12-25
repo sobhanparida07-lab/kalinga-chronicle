@@ -215,3 +215,4 @@ mountLanguageSwitcher();
 applyStaticTranslations(getCurrentLang());
 
 import './search.js';
+import './audio.js';
