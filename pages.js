@@ -403,3 +403,18 @@ if (livingArtsGrid) {
 }
 
 observeReveals();
+
+import { GLOBAL_TRADE_MATRIX } from './data.js';
+
+const tradeTbody = document.getElementById('global-trade-tbody');
+if (tradeTbody) {
+  for (const row of GLOBAL_TRADE_MATRIX) {
+    const tr = document.createElement('tr');
+    for (const val of [row.region, row.ports, row.exports, row.imports, row.evidence]) {
+      const td = document.createElement('td');
+      td.textContent = val;
+      tr.append(td);
+    }
+    tradeTbody.append(tr);
+  }
+}

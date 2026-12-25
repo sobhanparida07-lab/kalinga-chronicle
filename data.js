@@ -1043,3 +1043,48 @@ export const LIVING_ARTS_LIST = [
     desc: 'From sacred geometric tree-of-life murals by the Saura community to vibrant crimson-and-gold Pipili Chandua canopies for Rath Yatra.'
   }
 ];
+
+export const GLOBAL_TRADE_MATRIX = [
+  {
+    region: 'Southeast Asia (Bali, Java, Sumatra, Malaya)',
+    ports: 'Palur, Tamralipti → Srivijaya, Bali, Java',
+    exports: 'Fine cottons, silk, ironware, ivory, rice, diamonds, sacred texts',
+    imports: 'Cloves, nutmeg, camphor, tin, gold, sandalwood, aromatics',
+    evidence: 'Bali Jatra & Boita Bandana living festivals, "Keling" regional exonym, shared temple motifs'
+  },
+  {
+    region: 'China (Eastern Han → Song/Ming Trade)',
+    ports: 'Manikapatna, Tamralipti → Canton & Quanzhou',
+    exports: 'Textiles, ivory, pepper, gemstones, Buddhist manuscripts & relics',
+    imports: 'Celadon porcelain, raw silk, lacquerware, bronze mirrors',
+    evidence: 'Excavated Chinese celadon ware & blue-and-white porcelain at Manikapatna (Chilika)'
+  },
+  {
+    region: 'Sri Lanka (Simhala)',
+    ports: 'Kalingapatnam, Palur, Dantapura → Anuradhapura & Galle',
+    exports: 'War elephants, fine cloth, rice, iron goods, Buddhist lineage',
+    imports: 'Pearls, cinnamon, precious sapphires, chank shells',
+    evidence: 'Historical chronicles (Mahavamsa), Tooth Relic tradition, 11th-c. elephant-boat relief'
+  },
+  {
+    region: 'Roman World & Mediterranean (Relay Trade)',
+    ports: 'Manikapatna / Sisupalgarh → Arikamedu / Muziris → Red Sea → Alexandria',
+    exports: 'Spices, muslin textiles, diamonds, ivory carvings, exotic birds',
+    imports: 'Silver/gold coinage, wine amphorae, glassware, coral',
+    evidence: 'Roman rouletted ware & Mediterranean-type pottery recovered at Manikapatna & Sisupalgarh'
+  },
+  {
+    region: 'Arabian Sea, Oman & Persian Gulf',
+    ports: 'Coastal Odisha → Western India → Sohar, Hormuz, Basra',
+    exports: 'Teak timber, rice, textiles, iron tools, pepper',
+    imports: 'Arabian warhorses, dates, frankincense, copper, glass beads',
+    evidence: 'Medieval Indian Ocean dhow relay network & royal horse imports documented in temple records'
+  },
+  {
+    region: 'East Africa (Swahili Coast Relay)',
+    ports: 'Coastal Odisha → Sri Lanka / Gujarat → Mogadishu, Kilwa, Zanzibar',
+    exports: 'Cotton textiles, beads, spices, ironware',
+    imports: 'Ivory, gold, exotic royal gifts (mirrored in Konark’s African giraffe relief)',
+    evidence: '13th-century Konark Sun Temple giraffe carving alongside robed foreign figures'
+  }
+];

@@ -12,6 +12,7 @@ import {
   FESTIVALS_CALENDAR,
   ANCIENT_PORTS,
   MARITIME_DESTINATIONS,
+  GLOBAL_TRADE_MATRIX,
   TEMPLE_ARCHITECTURE_PARTS,
   MONUMENTAL_WONDERS,
   LIVING_ARTS_LIST,
@@ -113,6 +114,11 @@ ${ANCIENT_PORTS.map((p) => `- **${p.name}** (*${p.era}*): ${p.desc}`).join('\n')
 
 ### Indo-Pacific & Global Reach
 ${MARITIME_DESTINATIONS.map((m) => `- **${m.region}** (*${m.exchange}*): ${m.detail}`).join('\n')}
+
+### Global Trade Matrix Across Six World Regions
+| Region | Trade Corridor | Exports | Imports | Archaeological / Textual Proof |
+|---|---|---|---|---|
+${GLOBAL_TRADE_MATRIX.map((r) => `| ${r.region} | ${r.ports} | ${r.exports} | ${r.imports} | ${r.evidence} |`).join('\n')}
 
 ---
 

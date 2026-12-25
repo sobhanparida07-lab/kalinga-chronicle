@@ -392,6 +392,16 @@ Captured through deceit in 1864, he spent his final two decades locked away in A
 - **Sri Lanka (Simhala)** (*Buddhist & Naval Ties*): Sea routes carried Buddhist relics, monastic lineages, and trade caravans between ancient Kalinga harbors and the island kingdom.
 - **Myanmar, Thailand & Cambodia** (*Art & Script Influence*): Maritime corridors helped transmit eastern Indian temple forms, bronze casting, and Sanskrit-Pali learning across mainland Southeast Asia.
 
+### Global Trade Matrix Across Six World Regions
+| Region | Trade Corridor | Exports | Imports | Archaeological / Textual Proof |
+|---|---|---|---|---|
+| Southeast Asia (Bali, Java, Sumatra, Malaya) | Palur, Tamralipti → Srivijaya, Bali, Java | Fine cottons, silk, ironware, ivory, rice, diamonds, sacred texts | Cloves, nutmeg, camphor, tin, gold, sandalwood, aromatics | Bali Jatra & Boita Bandana living festivals, "Keling" regional exonym, shared temple motifs |
+| China (Eastern Han → Song/Ming Trade) | Manikapatna, Tamralipti → Canton & Quanzhou | Textiles, ivory, pepper, gemstones, Buddhist manuscripts & relics | Celadon porcelain, raw silk, lacquerware, bronze mirrors | Excavated Chinese celadon ware & blue-and-white porcelain at Manikapatna (Chilika) |
+| Sri Lanka (Simhala) | Kalingapatnam, Palur, Dantapura → Anuradhapura & Galle | War elephants, fine cloth, rice, iron goods, Buddhist lineage | Pearls, cinnamon, precious sapphires, chank shells | Historical chronicles (Mahavamsa), Tooth Relic tradition, 11th-c. elephant-boat relief |
+| Roman World & Mediterranean (Relay Trade) | Manikapatna / Sisupalgarh → Arikamedu / Muziris → Red Sea → Alexandria | Spices, muslin textiles, diamonds, ivory carvings, exotic birds | Silver/gold coinage, wine amphorae, glassware, coral | Roman rouletted ware & Mediterranean-type pottery recovered at Manikapatna & Sisupalgarh |
+| Arabian Sea, Oman & Persian Gulf | Coastal Odisha → Western India → Sohar, Hormuz, Basra | Teak timber, rice, textiles, iron tools, pepper | Arabian warhorses, dates, frankincense, copper, glass beads | Medieval Indian Ocean dhow relay network & royal horse imports documented in temple records |
+| East Africa (Swahili Coast Relay) | Coastal Odisha → Sri Lanka / Gujarat → Mogadishu, Kilwa, Zanzibar | Cotton textiles, beads, spices, ironware | Ivory, gold, exotic royal gifts (mirrored in Konark’s African giraffe relief) | 13th-century Konark Sun Temple giraffe carving alongside robed foreign figures |
+
 ---
 
 ## Chapter 6 — Sacred Architecture, Metallurgy & Ancient Technologies
