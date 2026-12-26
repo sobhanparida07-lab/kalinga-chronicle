@@ -51,6 +51,7 @@ function buildIndex() {
   add('Living Crafts & Handloom Atlas', 'Living Culture', 'Sambalpuri Ikat, Pattachitra, Cuttack Tarakasi silver filigree, Pipli Appliqué & Berhampuri Patta.', './culture.html');
   add('Mishu’s Odisha Tale (Ages 2–4 PDF)', 'Kids Picture Book', 'Illustrated toddler storybook about Odisha’s temples, boats, Paikas, dance, and treats.', './book/kids/index.html');
   add('Forgotten Heroes of Odisha', 'Courage & Martyrs', 'Baji Rout (12), Laxman Nayak, Veer Surendra Sai (37 years jailed), Parbati Giri, Chakhi Khuntia & Biju Patnaik.', './heroes.html');
+  add('Shree Jagannath Temple: Myth vs. Verified Truth', 'Sacred Heritage', 'Sabara origins, Indradyumna, Nabakalebara, flag wind physics, Meghanada Prachira acoustics & Ananda Bazar.', './jagannath.html');
   add('Heritage Quiz & Badges', 'Interactive Quiz', 'Test your knowledge across 10 verified Odisha history questions.', './quiz.html');
 
   indexCache = items;
