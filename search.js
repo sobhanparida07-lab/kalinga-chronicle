@@ -54,6 +54,7 @@ function buildIndex() {
   add('Shree Jagannath Temple: Myth vs. Verified Truth', 'Sacred Heritage', 'Sabara origins, Indradyumna, Nabakalebara, flag wind physics, Meghanada Prachira acoustics & Ananda Bazar.', './jagannath.html');
   add('Cinematic Audio Showcase (Video-Style Tour)', 'Watch & Listen', '12-slide auto-playing presentation covering all of Odisha with voice narration & ambient temple music.', './showcase.html');
   add('Complete Kalinga History (500,000 BCE – 2026 CE)', 'Full Evolution', 'All 7 epochs of Odisha: triumphs, losses, 1866 famine, 1936 Utkala Dibasa, 1999 cyclone & modern 2026 resurgence.', './history.html');
+  add('Original HD Monument & Heritage Gallery', 'Real Photographs', 'Searchable full-screen lightbox of 19 real Wikimedia Commons photos of Odisha monuments, forts, caves & arts.', './gallery.html');
   add('Heritage Quiz & Badges', 'Interactive Quiz', 'Test your knowledge across 10 verified Odisha history questions.', './quiz.html');
 
   indexCache = items;

@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HD Monument &amp; Heritage Gallery — Kalinga Chronicle</title>
+    <meta
+      name="description"
+      content="Browse original high-definition Wikimedia Commons photographs of Odisha’s ancient monuments: Konark Sun Temple, Jagannath Puri, Lingaraj, Udayagiri, Hathigumpha, Raibania Fort, Hirapur Yogini, Ratnagiri, and more."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      .gallery-controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        align-items: center;
+        justify-content: space-between;
+        margin-block-end: 1.75rem;
+      }
+
+      .gallery-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .gallery-pill {
+        border: 1px solid var(--surface-border);
+        background: rgba(24, 19, 15, 0.85);
+        color: var(--text-muted);
+        padding: 0.45rem 0.95rem;
+        border-radius: 999px;
+        font-size: 0.86rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .gallery-pill.is-active,
+      .gallery-pill:hover {
+        border-color: var(--gold-bright);
+        color: var(--gold-bright);
+        background: var(--gold-soft);
+      }
+
+      .gallery-search {
+        min-width: 220px;
+        flex: 1 1 240px;
+        max-width: 340px;
+        padding: 0.55rem 0.95rem;
+        border-radius: 999px;
+        border: 1px solid var(--surface-border);
+        background: rgba(18, 14, 11, 0.92);
+        color: var(--text);
+        font-family: var(--font-sans);
+        font-size: 0.92rem;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.35rem;
+      }
+
+      .gallery-card {
+        background: linear-gradient(160deg, rgba(31, 25, 19, 0.92), rgba(20, 16, 12, 0.96));
+        border: 1px solid rgba(217, 164, 65, 0.22);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        cursor: pointer;
+        text-align: left;
+        padding: 0;
+        color: inherit;
+        transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+      }
+
+      .gallery-card:hover {
+        transform: translateY(-4px);
+        border-color: rgba(240, 199, 107, 0.55);
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.52);
+      }
+
+      .gallery-card img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .gallery-card:hover img {
+        transform: scale(1.04);
+      }
+
+      .gallery-meta {
+        padding: 0.9rem 1rem 1rem;
+      }
+
+      .gallery-meta h3 {
+        margin: 0 0 0.25rem;
+        font-family: var(--font-display);
+        font-size: 1.02rem;
+        color: var(--text);
+      }
+
+      .gallery-meta p {
+        margin: 0;
+        font-size: 0.84rem;
+        color: var(--text-muted);
+        line-height: 1.45;
+      }
+
+      .lightbox {
+        width: min(1040px, 94vw);
+        border: 1px solid var(--surface-border-strong);
+        border-radius: var(--radius-lg);
+        background: #0d0a08;
+        color: var(--text);
+        padding: 0;
+        overflow: hidden;
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.85);
+      }
+
+      .lightbox::backdrop {
+        background: rgba(5, 4, 3, 0.88);
+        backdrop-filter: blur(6px);
+      }
+
+      .lightbox img {
+        width: 100%;
+        max-height: 70vh;
+        object-fit: contain;
+        background: #060504;
+        display: block;
+      }
+
+      .lightbox-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem 1.25rem;
+        border-top: 1px solid rgba(217, 164, 65, 0.22);
+        flex-wrap: wrap;
+      }
+
+      .lightbox-actions {
+        display: flex;
+        gap: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="./index.html" aria-label="Kalinga Chronicle Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="9" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="M12 3v6M12 15v6M3 12h6M15 12h6M5.6 5.6l4.2 4.2M14.2 14.2l4.2 4.2M18.4 5.6l-4.2 4.2M9.8 14.2l-4.2 4.2" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">Kalinga Chronicle</span>
+            <span class="brand-sub">The True Story of Odisha</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary pages">
+          <a href="./index.html">Home</a>
+          <a href="./gallery.html" class="is-page-active" aria-current="page">Gallery</a>
+          <a href="./history.html">History</a>
+          <a href="./jagannath.html">Jagannath</a>
+          <a href="./temples.html">Temples</a>
+          <a href="./landmarks.html">Landmarks</a>
+          <a href="./culture.html">Culture</a>
+          <a href="./showcase.html">Showcase</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="hero-media">
+          <img
+            src="./assets/real/konark-sun-zoom.jpg"
+            alt="Real HD full view photograph of Konark Sun Temple, Odisha"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="container hero-content">
+          <div class="breadcrumb-row">
+            <a href="./index.html">Home</a> <span>/</span> <span>Original HD Gallery</span>
+          </div>
+          <h1 class="page-hero-title">Original HD <span>Monument</span> Gallery</h1>
+          <p class="hero-subtitle">
+            Every verified real-world Wikimedia Commons photograph across Odisha’s ancient temples, forts, caves, inscriptions, Buddhist universities, manuscripts, and living arts — tap any photo to inspect full-screen.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <header class="section-header reveal">
+            <div class="eyebrow">Then vs. Today · Interactive Archive</div>
+            <h2 class="section-title">Before &amp; After: Archival Heritage vs. Modern HD</h2>
+            <p class="section-lead">
+              Drag each slider left and right to compare historic 19th- and early-20th-century archival views (ca. 1877–1915) directly against modern HD photography.
+            </p>
+          </header>
+
+          <div class="grid-3" style="margin-block-end: 3.5rem;">
+            <article class="info-card" style="padding: 1rem;">
+              <h3 style="margin-bottom: 0.65rem;">Shree Jagannath Temple · ca. 1915 → Today</h3>
+              <div class="ba-wrap" style="position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:10px;border:1px solid rgba(217,164,65,0.35);">
+                <img src="./assets/real/jagannath-puri.jpg" alt="Modern HD photo of Shree Jagannath Temple, Puri" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+                <img class="ba-before" src="./assets/real/jagannath-old.jpg" alt="Archival ca. 1915 photograph of Shree Jagannath Temple, Puri" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 50% 0 0);" />
+                <input type="range" min="0" max="100" value="50" aria-label="Compare Puri 1915 vs Today" oninput="this.previousElementSibling.style.clipPath=`inset(0 ${100-this.value}% 0 0)`" style="position:absolute;inset:auto 0 8px 0;width:92%;margin:0 auto;display:block;accent-color:#f0c76b;cursor:ew-resize;" />
+              </div>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0.55rem 0 0;">← ca. 1915 lantern slide · Today HD →</p>
+            </article>
+
+            <article class="info-card" style="padding: 1rem;">
+              <h3 style="margin-bottom: 0.65rem;">Konark Sun Temple · Historic → Today</h3>
+              <div class="ba-wrap" style="position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:10px;border:1px solid rgba(217,164,65,0.35);">
+                <img src="./assets/real/konark-sun-zoom.jpg" alt="Modern HD full view of Konark Sun Temple" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+                <img class="ba-before" src="./assets/real/konark-old.jpg" alt="Historic eastern doorway view of Konark Black Pagoda" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 50% 0 0);" />
+                <input type="range" min="0" max="100" value="50" aria-label="Compare Konark historic vs Today" oninput="this.previousElementSibling.style.clipPath=`inset(0 ${100-this.value}% 0 0)`" style="position:absolute;inset:auto 0 8px 0;width:92%;margin:0 auto;display:block;accent-color:#f0c76b;cursor:ew-resize;" />
+              </div>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0.55rem 0 0;">← Historic Black Pagoda · Today HD →</p>
+            </article>
+
+            <article class="info-card" style="padding: 1rem;">
+              <h3 style="margin-bottom: 0.65rem;">Bhubaneswar / Lingaraj · 1877 → Today</h3>
+              <div class="ba-wrap" style="position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:10px;border:1px solid rgba(217,164,65,0.35);">
+                <img src="./assets/real/lingaraj.jpg" alt="Modern HD photo of Lingaraj Temple, Bhubaneswar" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;" />
+                <img class="ba-before" src="./assets/real/lingaraj-old.jpg" alt="1877 archival engraving of Bhubaneswar temples" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 50% 0 0);" />
+                <input type="range" min="0" max="100" value="50" aria-label="Compare Bhubaneswar 1877 vs Today" oninput="this.previousElementSibling.style.clipPath=`inset(0 ${100-this.value}% 0 0)`" style="position:absolute;inset:auto 0 8px 0;width:92%;margin:0 auto;display:block;accent-color:#f0c76b;cursor:ew-resize;" />
+              </div>
+              <p style="font-size:0.82rem;color:var(--text-muted);margin:0.55rem 0 0;">← 1877 archival engraving · Today HD →</p>
+            </article>
+          </div>
+
+          <div class="gallery-controls">
+            <div class="gallery-filters" role="group" aria-label="Filter monument photographs">
+              <button class="gallery-pill is-active" data-cat="all" type="button">All (16)</button>
+              <button class="gallery-pill" data-cat="temples" type="button">Temples</button>
+              <button class="gallery-pill" data-cat="forts" type="button">Forts &amp; Caves</button>
+              <button class="gallery-pill" data-cat="sacred" type="button">Sacred &amp; Buddhist</button>
+              <button class="gallery-pill" data-cat="culture" type="button">Arts &amp; Manuscripts</button>
+            </div>
+            <input
+              id="gallery-search"
+              class="gallery-search"
+              type="search"
+              placeholder="Search Konark, Puri, Lingaraj, fort..."
+              aria-label="Search monument photographs"
+            />
+          </div>
+
+          <div id="gallery-grid" class="gallery-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="lightbox" class="lightbox" aria-label="Full-screen photograph viewer">
+      <img id="lb-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <div>
+          <strong id="lb-title" style="font-family:var(--font-display);color:var(--gold-bright);"></strong>
+          <div id="lb-desc" style="font-size:0.86rem;color:var(--text-muted);margin-top:0.2rem;"></div>
+        </div>
+        <div class="lightbox-actions">
+          <button id="lb-prev" class="gallery-pill" type="button">← Prev</button>
+          <button id="lb-next" class="gallery-pill" type="button">Next →</button>
+          <button id="lb-close" class="gallery-pill" type="button">✕ Close</button>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong>KALINGA CHRONICLE</strong> — Original Wikimedia Commons HD photography archive.</div>
+        <div><a href="./assets/real/credits.json" target="_blank" rel="noopener">Image Credits JSON</a></div>
+      </div>
+    </footer>
+
+    <script>
+      const PHOTOS = [
+        { src: './assets/real/konark-sun-zoom.jpg', title: 'Konark Sun Temple (Full View Crop)', cat: 'temples', desc: '13th-century UNESCO World Heritage stone chariot built by Narasimhadeva I — tight full-monument HD frame.' },
+        { src: './assets/real/konark-sun.jpg', title: 'Konark Sun Temple (Wide Grounds)', cat: 'temples', desc: 'Wide-angle original view of the monumental Jagamohana pyramid roof, lawns, and entrance stairs.' },
+        { src: './assets/real/konark-wheel.jpg', title: 'Konark Carved Sundial Wheel (HD)', cat: 'temples', desc: 'Original close-up photograph of one of Konark’s 24 precision carved stone chariot sundial wheels.' },
+        { src: './assets/real/jagannath-puri.jpg', title: 'Shree Jagannath Temple, Puri', cat: 'temples', desc: '12th-century 214-ft Rekha Deula spire, Nilachakra, Patitapabana flag, and white tiered halls.' },
+        { src: './assets/real/lingaraj.jpg', title: 'Lingaraj Temple, Bhubaneswar', cat: 'temples', desc: '11th-century Somavamshi masterpiece (180-ft spire) symbolizing Harihara unity of Shiva and Vishnu.' },
+        { src: './assets/real/mukteshwar.jpg', title: 'Mukteshwar Temple', cat: 'temples', desc: '10th-century “Gem of Odisha Architecture” famed for its iconic carved stone Torana archway.' },
+        { src: './assets/real/rajarani.jpg', title: 'Rajarani Temple', cat: 'temples', desc: '11th-century golden-red sandstone temple celebrated for miniature spire clusters and sculpted figures.' },
+        { src: './assets/real/vaital-deula.jpg', title: 'Vaital Deula (8th Century)', cat: 'temples', desc: 'Rare Khakhara-style barrel-vaulted Shakta temple in Bhubaneswar reflecting early Tantric iconography.' },
+        { src: './assets/real/cuttack-chandi.jpg', title: 'Cuttack Chandi Temple', cat: 'temples', desc: 'Revered Shakta shrine honoring Goddess Chandi, presiding deity of historic Cuttack.' },
+        { src: './assets/real/udayagiri-caves.jpg', title: 'Udayagiri & Khandagiri Caves', cat: 'forts', desc: '2nd–1st century BCE rock-cut Jain monastic complexes including the grand two-story Rani Gumpha.' },
+        { src: './assets/real/hathigumpha.jpg', title: 'Hathigumpha Inscription', cat: 'forts', desc: '17-line Prakrit inscription carved by Emperor Kharavela chronicling 13 victorious years of Kalinga.' },
+        { src: './assets/real/raibania-real.jpg', title: 'Raibania Fort, Balasore', cat: 'forts', desc: 'Monumental red-laterite stronghold guarding northern Odisha with surviving inner shrine walls.' },
+        { src: './assets/real/barabati-fort.jpg', title: 'Barabati Fort, Cuttack', cat: 'forts', desc: 'Moat-ringed medieval citadel guarding the Mahanadi–Kathajodi river delta.' },
+        { src: './assets/real/sisupalgarh.jpg', title: 'Sisupalgarh Ruins', cat: 'forts', desc: 'One of ancient India’s largest planned fortified cities (c. 6th c. BCE) near modern Bhubaneswar.' },
+        { src: './assets/real/dhauli-stupa.jpg', title: 'Dhauli Shanti Stupa', cat: 'sacred', desc: 'Peace pagoda overlooking the Daya River plains near the historic 261 BCE Kalinga War battlefield.' },
+        { src: './assets/real/hirapur-yogini.jpg', title: 'Chausath Yogini Temple, Hirapur', cat: 'sacred', desc: 'Rare 9th-century open-sky circular hypaethral Yogini shrine carved in dark chlorite stone.' },
+        { src: './assets/real/ratnagiri.jpg', title: 'Ratnagiri Mahavihara', cat: 'sacred', desc: 'Part of Odisha’s famed Buddhist Diamond Triangle alongside Udayagiri and Lalitgiri.' },
+        { src: './assets/real/odissi-dance.jpg', title: 'Gotipua Classical Dance', cat: 'culture', desc: 'Living Odia classical performance heritage preserving temple dance traditions beside a warm diya lamp.' },
+        { src: './assets/real/talapatra-real.jpg', title: 'Odia Talapatra Manuscript', cat: 'culture', desc: 'Authentic palm-leaf manuscript preserved at the Odisha State Museum, Bhubaneswar.' }
+      ];
+
+      let activeCat = 'all';
+      let currentList = [...PHOTOS];
+      let lbIndex = 0;
+
+      const grid = document.getElementById('gallery-grid');
+      const searchInput = document.getElementById('gallery-search');
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbTitle = document.getElementById('lb-title');
+      const lbDesc = document.getElementById('lb-desc');
+
+      // Update All button count
+      document.querySelector('[data-cat="all"]').textContent = `All (${PHOTOS.length})`;
+
+      function render() {
+        const q = searchInput.value.trim().toLowerCase();
+        currentList = PHOTOS.filter((p) => {
+          const catOk = activeCat === 'all' || p.cat === activeCat;
+          const qOk = !q || p.title.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q);
+          return catOk && qOk;
+        });
+
+        grid.innerHTML = '';
+        if (!currentList.length) {
+          grid.innerHTML = '<p style="color:var(--text-muted);">No matching monument photographs found.</p>';
+          return;
+        }
+
+        currentList.forEach((p, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'gallery-card';
+          btn.innerHTML = `
+            <img src="${p.src}" alt="${p.title}" loading="lazy" />
+            <div class="gallery-meta">
+              <h3>${p.title}</h3>
+              <p>${p.desc}</p>
+            </div>
+          `;
+          btn.addEventListener('click', () => openLightbox(idx));
+          grid.appendChild(btn);
+        });
+      }
+
+      function openLightbox(idx) {
+        lbIndex = (idx + currentList.length) % currentList.length;
+        const p = currentList[lbIndex];
+        lbImg.src = p.src;
+        lbImg.alt = p.title;
+        lbTitle.textContent = p.title;
+        lbDesc.textContent = p.desc;
+        if (!lightbox.open) lightbox.showModal();
+      }
+
+      document.querySelectorAll('.gallery-pill[data-cat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeCat = btn.dataset.cat;
+          document.querySelectorAll('.gallery-pill[data-cat]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          render();
+        });
+      });
+
+      searchInput.addEventListener('input', render);
+      document.getElementById('lb-prev').addEventListener('click', () => openLightbox(lbIndex - 1));
+      document.getElementById('lb-next').addEventListener('click', () => openLightbox(lbIndex + 1));
+      document.getElementById('lb-close').addEventListener('click', () => lightbox.close());
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) lightbox.close();
+      });
+      window.addEventListener('keydown', (e) => {
+        if (!lightbox.open) return;
+        if (e.key === 'ArrowRight') openLightbox(lbIndex + 1);
+        if (e.key === 'ArrowLeft') openLightbox(lbIndex - 1);
+      });
+
+      render();
+    </script>
+    <script type="module" src="./i18n.js"></script>
+  </body>
+</html>

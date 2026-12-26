@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kalinga-chronicle-v50';
+const CACHE_NAME = 'kalinga-chronicle-v52';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -12,6 +12,7 @@ const PRECACHE_URLS = [
   './landmarks.html',
   './atlas.html',
   './wars.html',
+  './gallery.html',
   './history.html',
   './showcase.html',
   './jagannath.html',
@@ -59,6 +60,9 @@ const PRECACHE_URLS = [
   './assets/real/ratnagiri.jpg',
   './assets/real/konark-sun.jpg',
   './assets/real/konark-sun-zoom.jpg',
+  './assets/real/jagannath-old.jpg',
+  './assets/real/konark-old.jpg',
+  './assets/real/lingaraj-old.jpg',
   './assets/paika-defense.jpg',
   './assets/paika-akhada.jpg',
   './assets/odisha-cuisine.jpg',
