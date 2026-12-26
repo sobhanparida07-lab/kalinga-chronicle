@@ -200,10 +200,10 @@ const tabButtons = [];
 const panelElements = [];
 
 const TAB_IMAGES = {
-  architecture: { src: './assets/konark-golden-age.jpg', alt: 'Intricately carved sandstone chariot wheel of the Konark Sun Temple in warm golden light' },
+  architecture: { src: './assets/real/konark-wheel.jpg', alt: 'Real HD photograph of the 13th-century Konark Sun Temple carved stone chariot wheel' },
   maritime: { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita ships sailing across the Bay of Bengal at dawn' },
-  literature: { src: './assets/jagannath-temple.jpg', alt: 'Shree Jagannath Temple illuminated by twilight oil lamps in Puri' },
-  arts: { src: './assets/konark-golden-age.jpg', alt: 'Detailed stone carvings representing Odisha classical arts and geometry' }
+  literature: { src: './assets/real/jagannath-puri.jpg', alt: 'Real wide-view photograph of Shree Jagannath Temple in Puri' },
+  arts: { src: './assets/real/konark-wheel.jpg', alt: 'Real HD photograph of Konark Sun Temple stone wheel reliefs representing Odisha classical arts' }
 };
 
 function selectTab(index, shouldFocus = false) {
