@@ -144,6 +144,22 @@
 
       <div class="legend-ribbon" id="legend-ribbon" aria-label="Glorious firsts of Odisha"></div>
 
+      <!-- DAILY DID YOU KNOW HERITAGE CARD -->
+      <section class="section" style="padding-block: 1.75rem 0;" aria-label="Did You Know Odisha Fact">
+        <div class="container">
+          <div class="mini-card reveal" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border-color:rgba(240,199,107,0.42);">
+            <div style="flex:1 1 320px;">
+              <div class="eyebrow" style="margin-bottom:0.35rem;">Did You Know? · Shareable Fact</div>
+              <p id="daily-fact-text" style="margin:0;font-family:var(--font-editorial);font-size:1.22rem;line-height:1.5;color:#f5efe4;"></p>
+            </div>
+            <div style="display:flex;gap:0.55rem;flex-wrap:wrap;">
+              <button type="button" id="btn-next-fact" class="btn btn-outline">↻ Next Fact</button>
+              <button type="button" id="btn-share-fact" class="btn btn-primary">↗ Share Fact</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <!-- INTERACTIVE TIMELINE SECTION -->
       <section id="timeline" class="section" tabindex="-1">
         <div class="container">
@@ -371,9 +387,9 @@
               <span class="explore-link-cta">Explore Living Culture</span>
             </a>
             <a href="./book/kids/index.html" class="explore-page-card reveal">
-              <h3>Mishu’s Odisha Tale (Ages 2–4) →</h3>
-              <p>A gentle, illustrated toddler picture book with big photos, fun sound words, and read-aloud activities — ready as a printable PDF.</p>
-              <span class="explore-link-cta">Open Mishu’s Picture Book</span>
+              <h3>Mishu’s Odisha Tale &amp; Activity Book →</h3>
+              <p>Gentle toddler picture book + printable tracing, coloring &amp; first Odia words activity PDF for ages 2–5.</p>
+              <span class="explore-link-cta">Open Kids Books</span>
             </a>
             <a href="./slides.html" class="explore-page-card reveal">
               <h3>Classroom Presentation Slides →</h3>
@@ -451,5 +467,30 @@
 
     <script type="module" src="./i18n.js"></script>
     <script type="module" src="./app.js?v=34"></script>
+    <script>
+      (function () {
+        const FACTS = [
+          'Konark Sun Temple (c. 1250 CE) contains a carved stone relief of an unmistakable African giraffe — pointing to Indian Ocean connections centuries before Vasco da Gama.',
+          'On 1 April 1936 (Utkala Dibasa), Odisha became India’s very first state formed on the basis of language and culture.',
+          'Odisha’s 1817 Paika Bidroha — led by Buxi Jagabandhu and Kandha allies — erupted forty years before the Revolt of 1857.',
+          'Twelve-year-old boatboy Baji Rout of Dhenkanal (1938) stood firm at the Brahmani river ghat and became India’s youngest freedom martyr.',
+          'Inside Puri’s Ananda Bazar, kings and ordinary pilgrims eat Mahaprasad together — practicing radical social equality for centuries.',
+          'The Odia script evolved smooth rounded curves so writers could etch letters into palm leaves (Talapatra) without splitting them.',
+          'In Hindu cosmic time (Gita 8.17), one Kalpa — a single day of Brahma — equals 4.32 billion human years, remarkably close in scale to Earth’s age (~4.54B years).'
+        ];
+        let fIdx = new Date().getDate() % FACTS.length;
+        const txt = document.getElementById('daily-fact-text');
+        const nextBtn = document.getElementById('btn-next-fact');
+        const shareBtn = document.getElementById('btn-share-fact');
+        const show = () => { if (txt) txt.textContent = FACTS[fIdx]; };
+        show();
+        nextBtn?.addEventListener('click', () => { fIdx = (fIdx + 1) % FACTS.length; show(); });
+        shareBtn?.addEventListener('click', async () => {
+          const msg = `Did you know? ${FACTS[fIdx]} — Kalinga Chronicle: https://sobhanparida07-lab.github.io/kalinga-chronicle/`;
+          if (navigator.share) { try { await navigator.share({ title: 'Odisha Heritage Fact', text: msg, url: 'https://sobhanparida07-lab.github.io/kalinga-chronicle/' }); } catch (_) {} }
+          else if (navigator.clipboard) { await navigator.clipboard.writeText(msg); shareBtn.textContent = '✓ Copied!'; setTimeout(() => { shareBtn.textContent = '↗ Share Fact'; }, 2000); }
+        });
+      })();
+    </script>
   </body>
 </html>

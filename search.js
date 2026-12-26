@@ -50,6 +50,7 @@ function buildIndex() {
   add('Odia Women Pioneers & Freedom Fighters', 'Living Culture', 'Rama Devi, Malati Choudhury, Sarala Devi, Kuntala Kumari Sabat, Sailabala Das & Nandini Satpathy.', './culture.html');
   add('Living Crafts & Handloom Atlas', 'Living Culture', 'Sambalpuri Ikat, Pattachitra, Cuttack Tarakasi silver filigree, Pipli Appliqué & Berhampuri Patta.', './culture.html');
   add('Mishu’s Odisha Tale (Ages 2–4 PDF)', 'Kids Picture Book', 'Illustrated toddler storybook about Odisha’s temples, boats, Paikas, dance, and treats.', './book/kids/index.html');
+  add('Mishu’s Odisha Activity & First Words Book', 'Kids Activity PDF', 'Printable Odia words, Konark wheel tracing, Boita coloring & mini-quiz for ages 2–5.', './book/kids/activity.html');
   add('Forgotten Heroes of Odisha', 'Courage & Martyrs', 'Baji Rout (12), Laxman Nayak, Veer Surendra Sai (37 years jailed), Parbati Giri, Chakhi Khuntia & Biju Patnaik.', './heroes.html');
   add('Shree Jagannath Temple: Myth vs. Verified Truth', 'Sacred Heritage', 'Sabara origins, Indradyumna, Nabakalebara, flag wind physics, Meghanada Prachira acoustics & Ananda Bazar.', './jagannath.html');
   add('Cinematic Audio Showcase (Video-Style Tour)', 'Watch & Listen', '12-slide auto-playing presentation covering all of Odisha with voice narration & ambient temple music.', './showcase.html');
