@@ -1,22 +1,31 @@
-/* Lightweight Offline-First Multilingual Engine: English / Odia / Hindi */
+/* Lightweight Offline-First Multilingual Engine: English / Odia / Hindi / Sanskrit */
 
 const LANG_KEY = 'kalinga_lang';
 
 const NAV_LABELS = {
-  'index.html': { en: 'Home', or: 'ମୁଖ୍ୟ ପୃଷ୍ଠା', hi: 'होम' },
-  'origins.html': { en: 'Origins', or: 'ମୂଳ ଇତିହାସ', hi: 'प्राचीन जड़ें' },
-  'technologies.html': { en: 'Tech', or: 'ପ୍ରଯୁକ୍ତି', hi: 'तकनीक' },
-  'landmarks.html': { en: 'Landmarks', or: 'କୀର୍ତ୍ତିରାଜି', hi: 'धरोहर' },
-  'atlas.html': { en: 'Atlas', or: 'ମାନଚିତ୍ର', hi: 'मानचित्र' },
-  'wars.html': { en: 'Wars', or: 'ଯୁଦ୍ଧ', hi: 'युद्ध' },
-  'paika.html': { en: 'Paika', or: 'ପାଇକ', hi: 'पाइक' },
-  'maritime.html': { en: 'Maritime', or: 'ନୌବାଣିଜ୍ୟ', hi: 'समुद्री व्यापार' },
-  'temples.html': { en: 'Temples', or: 'ମନ୍ଦିର', hi: 'मंदिर' },
-  'arts-heritage.html': { en: 'Arts', or: 'କଳା', hi: 'कला' },
-  'food-culture.html': { en: 'Food', or: 'ଖାଦ୍ୟ', hi: 'भोजन' },
-  'legends.html': { en: 'Legends', or: 'ମହାପୁରୁଷ', hi: 'महान विभूतियाँ' },
-  'research.html': { en: 'Research', or: 'ଗବେଷଣା', hi: 'शोध' },
-  'stories.html': { en: 'Stories', or: 'କାହାଣୀ', hi: 'कहानियाँ' }
+  'index.html': { en: 'Home', or: 'ମୁଖ୍ୟ ପୃଷ୍ଠା', hi: 'होम', sa: 'गृहम्' },
+  'history.html': { en: 'History', or: 'ଇତିହାସ', hi: 'इतिहास', sa: 'इतिहासः' },
+  'jagannath.html': { en: 'Jagannath', or: 'ଜଗନ୍ନାଥ', hi: 'जगन्नाथ', sa: 'जगन्नाथः' },
+  'gallery.html': { en: 'Gallery', or: 'ଗ୍ୟାଲେରୀ', hi: 'गैलरी', sa: 'चित्रशाला' },
+  'geography.html': { en: 'Rivers & Minds', or: 'ନଦୀ ଓ ବିଦ୍ୱାନ', hi: 'नदियाँ व विद्वान', sa: 'नद्यः विद्वांसश्च' },
+  'origins.html': { en: 'Origins', or: 'ମୂଳ ଇତିହାସ', hi: 'प्राचीन जड़ें', sa: 'मूलम्' },
+  'technologies.html': { en: 'Tech', or: 'ପ୍ରଯୁକ୍ତି', hi: 'तकनीक', sa: 'प्रौद्योगिकी' },
+  'landmarks.html': { en: 'Landmarks', or: 'କୀର୍ତ୍ତିରାଜି', hi: 'धरोहर', sa: 'कीर्तिस्थलानि' },
+  'atlas.html': { en: 'Atlas', or: 'ମାନଚିତ୍ର', hi: 'मानचित्र', sa: 'मानचित्रम्' },
+  'wars.html': { en: 'Wars', or: 'ଯୁଦ୍ଧ', hi: 'युद्ध', sa: 'युद्धानि' },
+  'paika.html': { en: 'Paika', or: 'ପାଇକ', hi: 'पाइक', sa: 'पाइकवीराः' },
+  'maritime.html': { en: 'Maritime', or: 'ନୌବାଣିଜ୍ୟ', hi: 'समुद्री व्यापार', sa: 'नौवाणिज्यम्' },
+  'temples.html': { en: 'Temples', or: 'ମନ୍ଦିର', hi: 'मंदिर', sa: 'मन्दिराणि' },
+  'culture.html': { en: 'Culture', or: 'ସଂସ୍କୃତି', hi: 'संस्कृति', sa: 'संस्कृतिः' },
+  'heroes.html': { en: 'Heroes', or: 'ବୀରମାନେ', hi: 'वीर नायक', sa: 'वीरनायकाः' },
+  'arts-heritage.html': { en: 'Arts', or: 'କଳା', hi: 'कला', sa: 'कला' },
+  'food-culture.html': { en: 'Food', or: 'ଖାଦ୍ୟ', hi: 'भोजन', sa: 'अन्नसंस्कृतिः' },
+  'legends.html': { en: 'Legends', or: 'ମହାପୁରୁଷ', hi: 'महान विभूतियाँ', sa: 'महापुरुषाः' },
+  'research.html': { en: 'Research', or: 'ଗବେଷଣା', hi: 'शोध', sa: 'अनुसन्धानम्' },
+  'stories.html': { en: 'Stories', or: 'କାହାଣୀ', hi: 'कहानियाँ', sa: 'कथाः' },
+  'vedas.html': { en: 'Four Vedas', or: 'ଚାରି ବେଦ', hi: 'चार वेद', sa: 'चत्वारो वेदाः' },
+  'quiz.html': { en: 'Quiz', or: 'କ୍ୱିଜ୍', hi: 'प्रश्नोत्तरी', sa: 'प्रश्नोत्तरी' },
+  'showcase.html': { en: 'Showcase', or: 'ପ୍ରଦର୍ଶନୀ', hi: 'प्रदर्शनी', sa: 'प्रदर्शिनी' }
 };
 
 const PAGE_HERO_TRANSLATIONS = {
@@ -30,6 +39,32 @@ const PAGE_HERO_TRANSLATIONS = {
       title: 'ओडिशा की <span>अजेय आत्मा</span>',
       subtitle:
         'आधुनिक सीमाओं से पहले ओडिया साधबों ने समुद्र पार किए, कलिंग के वीरों ने साम्राज्य गढ़े और शिल्पियों ने पत्थर पर सूर्य को अमर कर दिया।'
+    },
+    sa: {
+      title: 'ओडिशादेशस्य <span>अजेयः आत्मा</span>',
+      subtitle:
+        'आधुनिकसीमाभ्यः पूर्वं कलिंगनाविताः सागरांस्तारयन्, कलिंगवीराः साम्राज्यानि अरचयन्, शिल्पिनश्च शिलायां सूर्यममरमकुर्वन्।'
+    }
+  },
+  'jagannath.html': {
+    sa: {
+      title: 'श्रीजगन्नाथः : <span>पवित्रकथा</span> सत्येतिहासश्च',
+      subtitle:
+        'शबरमूलपरम्परा, इन्द्रद्युम्नकथा, शिलालेखीयप्रमाणानि, कालगणना तथा श्रीजगन्नाथ-लिंगराजयोः हरिहरैक्यम्।'
+    }
+  },
+  'history.html': {
+    sa: {
+      title: 'कलिंगतः ओडिशापर्यन्तं <span>सम्पूर्णः इतिहासः</span> (२०२६ पर्यन्तम्)',
+      subtitle:
+        'प्रागैतिहासिककालात् आधुनिकयुगपर्यन्तं कलिंगस्य विजयगाथा, संघर्षः, पुनरुत्थानं च।'
+    }
+  },
+  'vedas.html': {
+    sa: {
+      title: 'चत्वारो <span>वेदाः</span> — ऋग्यजुःसामाथर्वाः',
+      subtitle:
+        'सनातनज्ञानपरम्परायाः मूलग्रन्थाः — संस्कृत, हिन्दी तथा आंग्लव्याख्यासहितम्।'
     }
   },
   'origins.html': {
@@ -136,7 +171,7 @@ export function getCurrentLang() {
 
 export function setCurrentLang(lang) {
   localStorage.setItem(LANG_KEY, lang);
-  document.documentElement.lang = lang === 'or' ? 'or' : lang === 'hi' ? 'hi' : 'en';
+  document.documentElement.lang = lang === 'or' ? 'or' : lang === 'hi' ? 'hi' : lang === 'sa' ? 'sa' : 'en';
   applyStaticTranslations(lang);
   window.dispatchEvent(new CustomEvent('kalinga-lang-change', { detail: { lang } }));
 }
@@ -156,7 +191,7 @@ function applyStaticTranslations(lang) {
     if (map && map[lang]) {
       link.textContent = map[lang];
     } else if (href.includes('/docs')) {
-      link.textContent = lang === 'or' ? 'ଗବେଷଣା ↗' : lang === 'hi' ? 'शोध दस्तावेज़ ↗' : 'PhD Docs ↗';
+      link.textContent = lang === 'or' ? 'ଗବେଷଣା ↗' : lang === 'hi' ? 'शोध दस्तावेज़ ↗' : lang === 'sa' ? 'शोधपत्रम् ↗' : 'PhD Docs ↗';
     }
   });
 
@@ -194,7 +229,8 @@ function mountLanguageSwitcher() {
   const langs = [
     { code: 'en', label: 'EN' },
     { code: 'or', label: 'ଓଡ଼ିଆ' },
-    { code: 'hi', label: 'हिन्दी' }
+    { code: 'hi', label: 'हिन्दी' },
+    { code: 'sa', label: 'संस्कृतम्' }
   ];
 
   for (const item of langs) {
@@ -231,7 +267,7 @@ function initGoogleTranslate() {
       new window.google.translate.TranslateElement(
         {
           pageLanguage: 'en',
-          includedLanguages: 'en,or,hi',
+          includedLanguages: 'en,or,hi,sa',
           autoDisplay: false
         },
         'google_translate_element'

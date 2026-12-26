@@ -60,7 +60,7 @@ export function toggleNarration(text, triggerBtn) {
   if (!clean) return;
 
   const lang = getCurrentLang();
-  const targetLang = lang === 'or' ? 'or-IN' : lang === 'hi' ? 'hi-IN' : 'en-IN';
+  const targetLang = lang === 'or' ? 'or-IN' : lang === 'hi' ? 'hi-IN' : lang === 'sa' ? 'sa-IN' : 'en-IN';
   const voice = pickBestVoice(targetLang);
 
   // Stop any previous speech before queuing the new one
