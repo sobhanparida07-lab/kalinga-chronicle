@@ -347,6 +347,45 @@
             </article>
           </div>
 
+          <div class="mini-card reveal" style="margin-block-start: 1.75rem; border-color: rgba(240,199,107,0.4);">
+            <div class="eyebrow" style="margin-bottom: 0.4rem;">Interactive Calculator · Try It Live</div>
+            <h3 style="margin-bottom: 0.5rem;">Cosmic Time Converter (Earth Years ↔ Brahmaloka)</h3>
+            <p style="font-size: 0.92rem; color: var(--text-muted); margin-bottom: 1rem;">
+              Enter any number of <strong>Earth years</strong> to see how it compares to Maha Yugas, Brahma’s Day (Kalpa), and Earth’s 4.54-billion-year age:
+            </p>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem;">
+              <input id="cosmic-years-input" type="number" min="1" step="1000" value="4320000" aria-label="Earth years" style="padding:0.6rem 0.95rem;border-radius:10px;border:1px solid rgba(217,164,65,0.4);background:#120f0c;color:#f5efe4;font-size:1rem;width:220px;" />
+              <button type="button" class="btn btn-outline" data-preset="432000">1 Kali Yuga</button>
+              <button type="button" class="btn btn-outline" data-preset="4320000">1 Maha Yuga</button>
+              <button type="button" class="btn btn-outline" data-preset="4320000000">1 Kalpa</button>
+              <button type="button" class="btn btn-outline" data-preset="13800000000">Universe Age</button>
+            </div>
+            <div id="cosmic-calc-out" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0.75rem;"></div>
+          </div>
+          <script>
+            (function () {
+              const inp = document.getElementById('cosmic-years-input');
+              const out = document.getElementById('cosmic-calc-out');
+              const fmt = (n) => n >= 1000 ? n.toLocaleString(undefined, { maximumFractionDigits: 2 }) : n.toPrecision(4);
+              const render = () => {
+                const y = Math.max(0, Number(inp.value) || 0);
+                const mahaYugas = y / 4320000;
+                const kalpas = y / 4320000000;
+                const brahmaSec = (y / 8640000000) * 86400; // 1 Ahoratra = 8.64B yrs = 86,400 Brahma secs
+                const earths = y / 4540000000;
+                out.innerHTML = `
+                  <div style="padding:0.75rem;border-radius:10px;background:rgba(217,164,65,0.08);border:1px solid rgba(217,164,65,0.2);"><strong>${fmt(mahaYugas)}</strong><div style="font-size:0.8rem;color:var(--text-muted);">Maha Yugas</div></div>
+                  <div style="padding:0.75rem;border-radius:10px;background:rgba(217,164,65,0.08);border:1px solid rgba(217,164,65,0.2);"><strong>${fmt(kalpas)}</strong><div style="font-size:0.8rem;color:var(--text-muted);">Kalpas (Brahma Days)</div></div>
+                  <div style="padding:0.75rem;border-radius:10px;background:rgba(217,164,65,0.08);border:1px solid rgba(217,164,65,0.2);"><strong>${fmt(brahmaSec)} s</strong><div style="font-size:0.8rem;color:var(--text-muted);">Brahmaloka Time</div></div>
+                  <div style="padding:0.75rem;border-radius:10px;background:rgba(217,164,65,0.08);border:1px solid rgba(217,164,65,0.2);"><strong>${fmt(earths)}×</strong><div style="font-size:0.8rem;color:var(--text-muted);">Earth’s Age (4.54B yrs)</div></div>
+                `;
+              };
+              inp?.addEventListener('input', render);
+              document.querySelectorAll('[data-preset]').forEach((b) => b.addEventListener('click', () => { inp.value = b.dataset.preset; render(); }));
+              render();
+            })();
+          </script>
+
           <div class="explore-pages-grid" style="margin-block-start: 3rem;">
             <a href="./temples.html" class="explore-page-card reveal">
               <h3>Explore Kalinga Temple Architecture →</h3>

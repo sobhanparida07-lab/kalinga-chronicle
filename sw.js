@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kalinga-chronicle-v54';
+const CACHE_NAME = 'kalinga-chronicle-v55';
 const PRECACHE_URLS = [
   './',
   './index.html',
