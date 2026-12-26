@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sobhanparida07-lab.github.io/kalinga-chronicle/sitemap.xml
