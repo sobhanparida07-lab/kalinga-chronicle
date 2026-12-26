@@ -63,6 +63,28 @@ function buildIndex() {
   return items;
 }
 
+// Enhance search index asynchronously with full-site paragraph index (search-index.json)
+fetch('./search-index.json')
+  .then((r) => (r.ok ? r.json() : []))
+  .then((rows) => {
+    if (!Array.isArray(rows) || !rows.length) return;
+    const base = buildIndex();
+    const existingKeys = new Set(base.map((b) => `${b.url}|${b.title.toLowerCase()}|${b.snippet.slice(0, 40).toLowerCase()}`));
+    for (const row of rows) {
+      const key = `${row.u}|${String(row.t || '').toLowerCase()}|${String(row.s || '').slice(0, 40).toLowerCase()}`;
+      if (existingKeys.has(key)) continue;
+      existingKeys.add(key);
+      base.push({
+        title: row.t,
+        tag: row.g,
+        snippet: row.s,
+        url: row.u,
+        q: `${row.t} ${row.g} ${row.s}`.toLowerCase()
+      });
+    }
+  })
+  .catch(() => {});
+
 function buildContextSnippet(text, query) {
   const s = String(text || '');
   if (!query) return s.length > 180 ? s.slice(0, 180) + '…' : s;

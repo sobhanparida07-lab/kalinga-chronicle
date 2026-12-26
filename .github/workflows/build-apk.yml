@@ -33,7 +33,7 @@ jobs:
       - name: Bundle offline website into APK assets
         run: |
           mkdir -p build/assets/www build/gen build/obj build/dex
-          cp *.html *.css *.js manifest.webmanifest build/assets/www/
+          cp *.html *.css *.js *.json manifest.webmanifest build/assets/www/
           cp -r assets build/assets/www/
           cp -r book build/assets/www/
 
