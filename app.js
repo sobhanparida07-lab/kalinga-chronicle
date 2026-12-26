@@ -200,10 +200,10 @@ const tabButtons = [];
 const panelElements = [];
 
 const TAB_IMAGES = {
-  architecture: { src: './assets/real/konark-sun.jpg', alt: 'Real HD full view photograph of the 13th-century Konark Sun Temple, Odisha' },
+  architecture: { src: './assets/real/konark-sun.jpg?v=33', alt: 'Real HD full view photograph of the 13th-century Konark Sun Temple, Odisha' },
   maritime: { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita ships sailing across the Bay of Bengal at dawn' },
   literature: { src: './assets/real/jagannath-puri.jpg', alt: 'Real wide-view photograph of Shree Jagannath Temple in Puri' },
-  arts: { src: './assets/real/konark-sun.jpg', alt: 'Real HD full view photograph of Konark Sun Temple representing Odisha classical arts and sculpture' }
+  arts: { src: './assets/real/konark-sun.jpg?v=33', alt: 'Real HD full view photograph of Konark Sun Temple representing Odisha classical arts and sculpture' }
 };
 
 function selectTab(index, shouldFocus = false) {
