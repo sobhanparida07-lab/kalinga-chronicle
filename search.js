@@ -45,6 +45,11 @@ function buildIndex() {
   add('Yajurveda (3rd Veda · 40 Adhyayas)', 'Four Vedas Library', 'Complete public-domain White Yajurveda PDF link, Sulba Sutras & Isha Upanishad.', './vedas.html');
   add('Atharvaveda (4th Veda · 20 Kandas)', 'Four Vedas Library', 'Complete public-domain Atharvaveda Vol I & II PDF links, Ayurveda & Bhumi Sukta.', './vedas.html');
   add('Classroom Presentation Slides (8-Slide Deck)', 'Schools & Teachers', 'Interactive printable presentation deck for Odisha & Kalinga history.', './slides.html');
+  add('Utkala Dibasa & Odia Language Movement (1936)', 'Living Culture', 'Madhusudan Das, Gopabandhu Das, Fakir Mohan Senapati & India’s first linguistic state.', './culture.html');
+  add('62 Tribal & Indigenous Communities of Odisha', 'Living Culture', 'Saora Idital, Dhokra metallurgy, Kondh, Bonda, Gadaba, Juang & Ol Chiki script.', './culture.html');
+  add('Odia Women Pioneers & Freedom Fighters', 'Living Culture', 'Rama Devi, Malati Choudhury, Sarala Devi, Kuntala Kumari Sabat, Sailabala Das & Nandini Satpathy.', './culture.html');
+  add('Living Crafts & Handloom Atlas', 'Living Culture', 'Sambalpuri Ikat, Pattachitra, Cuttack Tarakasi silver filigree, Pipli Appliqué & Berhampuri Patta.', './culture.html');
+  add('Mishu’s Odisha Tale (Ages 2–4 PDF)', 'Kids Picture Book', 'Illustrated toddler storybook about Odisha’s temples, boats, Paikas, dance, and treats.', './book/kids/index.html');
   add('Heritage Quiz & Badges', 'Interactive Quiz', 'Test your knowledge across 10 verified Odisha history questions.', './quiz.html');
 
   indexCache = items;
