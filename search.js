@@ -40,6 +40,12 @@ function buildIndex() {
   WARFARE_DOCTRINES.forEach((d) => add(d.title, `Doctrine · ${d.principle}`, d.analysis, './research.html'));
   ODISHA_ETHOS_PILLARS.forEach((p) => add(p.title, `Ethos · ${p.tag}`, p.text, './ethos.html'));
   KHARAVELA_REGNAL_YEARS.forEach((k) => add(`Kharavela ${k.year}: ${k.title}`, 'Hathigumpha', k.text, './ethos.html'));
+  add('Rigveda (1st Veda · 10 Mandalas)', 'Four Vedas Library', 'Complete public-domain Rigveda Vol I & II PDF links and chapter overview.', './vedas.html');
+  add('Samaveda (2nd Veda · Musical Liturgy)', 'Four Vedas Library', 'Complete public-domain Samaveda PDF link and connection to Indian classical music.', './vedas.html');
+  add('Yajurveda (3rd Veda · 40 Adhyayas)', 'Four Vedas Library', 'Complete public-domain White Yajurveda PDF link, Sulba Sutras & Isha Upanishad.', './vedas.html');
+  add('Atharvaveda (4th Veda · 20 Kandas)', 'Four Vedas Library', 'Complete public-domain Atharvaveda Vol I & II PDF links, Ayurveda & Bhumi Sukta.', './vedas.html');
+  add('Classroom Presentation Slides (8-Slide Deck)', 'Schools & Teachers', 'Interactive printable presentation deck for Odisha & Kalinga history.', './slides.html');
+  add('Heritage Quiz & Badges', 'Interactive Quiz', 'Test your knowledge across 10 verified Odisha history questions.', './quiz.html');
 
   indexCache = items;
   return items;
