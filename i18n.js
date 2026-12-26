@@ -216,3 +216,54 @@ applyStaticTranslations(getCurrentLang());
 
 import './search.js';
 import './audio.js';
+
+/* Full-Page Dynamic Content Translation via Google Translate Widget (with offline fallback) */
+function initGoogleTranslate() {
+  if (document.getElementById('google_translate_element')) return;
+  const holder = document.createElement('div');
+  holder.id = 'google_translate_element';
+  holder.style.cssText = 'position:fixed;left:-9999px;top:-9999px;opacity:0;pointer-events:none;';
+  document.body.append(holder);
+
+  window.googleTranslateElementInit = () => {
+    try {
+      new window.google.translate.TranslateElement(
+        {
+          pageLanguage: 'en',
+          includedLanguages: 'en,or,hi',
+          autoDisplay: false
+        },
+        'google_translate_element'
+      );
+      const saved = getCurrentLang();
+      if (saved !== 'en') {
+        setTimeout(() => triggerGoogleLang(saved), 700);
+      }
+    } catch (_) {}
+  };
+
+  if (navigator.onLine) {
+    const s = document.createElement('script');
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+    s.async = true;
+    document.head.append(s);
+  }
+}
+
+function triggerGoogleLang(lang) {
+  const combo = document.querySelector('.goog-te-combo');
+  if (combo) {
+    combo.value = lang === 'en' ? '' : lang;
+    combo.dispatchEvent(new Event('change'));
+  }
+}
+
+window.addEventListener('kalinga-lang-change', (e) => {
+  const lang = e.detail?.lang || 'en';
+  document.cookie = lang === 'en'
+    ? 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;'
+    : `googtrans=/en/${lang}; path=/;`;
+  triggerGoogleLang(lang);
+});
+
+initGoogleTranslate();

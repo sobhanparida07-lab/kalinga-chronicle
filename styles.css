@@ -1986,3 +1986,15 @@ html[lang='hi'] body {
     animation: sail-route 2.2s linear infinite;
   }
 }
+
+/* Hide Google Translate default top banner so the header stays sleek */
+.goog-te-banner-frame,
+.skiptranslate > iframe.goog-te-banner-frame,
+iframe.goog-te-banner-frame {
+  display: none !important;
+  visibility: hidden !important;
+}
+
+body {
+  top: 0 !important;
+}
