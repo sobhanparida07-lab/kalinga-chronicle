@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Classroom Presentation Slides — Kalinga Chronicle</title>
+    <meta
+      name="description"
+      content="Ready-to-present 8-slide classroom deck covering Odisha's history from Paleolithic roots and Kalinga War to Kharavela, Konark, Paika Bidroha, and 1936."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      .deck-wrap { max-width: 920px; margin-inline: auto; padding: 2rem 1rem 4rem; }
+      .slide {
+        display: none;
+        background: var(--bg-card);
+        border: 1.5px solid var(--surface-border-strong);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        box-shadow: 0 24px 70px rgba(0,0,0,0.55);
+      }
+      .slide.is-active { display: block; }
+      .slide img { width: 100%; aspect-ratio: 16 / 7; object-fit: cover; display: block; border-bottom: 1px solid var(--surface-border); }
+      .slide-body { padding: clamp(1.5rem, 3.5vw, 2.5rem); }
+      .slide-body h2 { font-size: clamp(1.55rem, 3vw, 2.2rem); color: var(--gold-bright); margin-block: 0.3rem 0.9rem; }
+      .slide-body ul { margin: 0; padding-inline-start: 1.25rem; display: grid; gap: 0.5rem; color: var(--text-muted); font-size: 1rem; }
+      .deck-controls { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.25rem; flex-wrap: wrap; }
+      @media print {
+        .site-header, .deck-controls, .site-footer { display: none; }
+        .slide { display: block !important; page-break-after: always; margin-bottom: 1.5rem; box-shadow: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-inner">
+        <a class="brand" href="./index.html"><span class="brand-text"><span class="brand-title">Kalinga Chronicle</span><span class="brand-sub">Classroom Slides</span></span></a>
+        <nav class="site-nav" aria-label="Primary pages">
+          <a href="./index.html">Home</a>
+          <a href="./vedas.html">Four Vedas</a>
+          <a href="./slides.html" class="is-page-active" aria-current="page">Slides</a>
+          <a href="./quiz.html">Quiz</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="deck-wrap">
+      <div id="slides-stage">
+        <article class="slide is-active">
+          <img src="./assets/hero-kalinga.jpg" alt="Kalinga Boita ships at sunrise" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 1 of 8 · Introduction</div>
+            <h2>Kalinga Chronicle: The True Story of Odisha</h2>
+            <ul>
+              <li>Over 500,000 years of human history — from Kuliana stone tools to modern Odisha.</li>
+              <li>Four unified historic lands: <strong>Kalinga, Utkala, Odra, and Dakshina Kosala</strong>.</li>
+              <li>India’s first linguistic state (1 April 1936 — Utkala Dibasa).</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/paika-defense.jpg" alt="Defenders of Kalinga on fortress ramparts" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 2 of 8 · 261 BCE</div>
+            <h2>The Kalinga War &amp; Transformation of Ashoka</h2>
+            <ul>
+              <li>Independent Kalinga refused passive submission to the Mauryan Empire.</li>
+              <li>Major Rock Edict XIII documents 100,000 slain and 150,000 deported.</li>
+              <li>Ashoka turned from conquest (<em>Bherighosha</em>) to Dhamma (<em>Dhammaghosha</em>).</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/raibania-fort.jpg" alt="Ancient fort ramparts representing Kharavela's era" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 3 of 8 · 1st Century BCE</div>
+            <h2>Emperor Kharavela &amp; Hathigumpha Inscription</h2>
+            <ul>
+              <li>17-line Prakrit Brahmi chronicle at Udayagiri detailing 13 regnal years.</li>
+              <li>Restored cyclone-damaged walls &amp; extended a 300-year-old Nanda canal.</li>
+              <li>Marched into Magadha to reclaim the sacred <em>Kalinga Jina</em> idol.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/bhauma-queens.jpg" alt="Bhauma-Kara sovereign queen court" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 4 of 8 · 7th–10th c. CE</div>
+            <h2>Bhauma-Kara Queens &amp; Pushpagiri University</h2>
+            <ul>
+              <li>Six reigning sovereign queens issued copper-plate charters in their own right.</li>
+              <li>Pushpagiri (<em>Langudi Hills</em>) visited by Xuanzang alongside Ratnagiri, Lalitgiri &amp; Udayagiri.</li>
+              <li>Unique open-sky Chausath Yogini temples at Hirapur and Ranipur-Jharial.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/jagannath-temple.jpg" alt="Shree Jagannath Temple of Puri" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 5 of 8 · 12th c. CE</div>
+            <h2>Shree Jagannath Dham &amp; Ananda Bazar</h2>
+            <ul>
+              <li>Built by Eastern Ganga Emperor Anantavarman Chodaganga Deva.</li>
+              <li>Ananda Bazar: caste-free open-air sacred food market sharing Mahaprasad equally.</li>
+              <li>Fused tribal Sabara origins with royal sovereignty (<em>Rastra Devata</em>).</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/konark-golden-age.jpg" alt="Konark Sun Temple stone chariot wheel" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 6 of 8 · 13th c. CE</div>
+            <h2>Konark &amp; Ancient Engineering Mastery</h2>
+            <ul>
+              <li>Narasimhadeva I counter-attacked into Bengal and built Konark Sun Temple.</li>
+              <li>24 stone sundial wheels measuring solar time accurately to minutes.</li>
+              <li>Dry-stone interlocking masonry &amp; 750-year salt-resistant iron beams.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/sewn-boita.jpg" alt="Sewn-plank Boita shipbuilding" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 7 of 8 · Maritime Power</div>
+            <h2>Boita Ships &amp; Global Trade Matrix</h2>
+            <ul>
+              <li>Sewn-plank coconut-coir hulls built to flex with Bay of Bengal cyclones.</li>
+              <li>Active exchange with Southeast Asia (Bali Jatra), China, Sri Lanka, Rome &amp; East Africa.</li>
+              <li>13th-century Konark giraffe carving &amp; 11th-century Bhubaneswar elephant-boat relief.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="./assets/paika-akhada.jpg" alt="Paika warriors training in Akhada courtyard" />
+          <div class="slide-body">
+            <div class="eyebrow">Slide 8 of 8 · 1817 &amp; Legacy</div>
+            <h2>Paika Bidroha (1817) &amp; Modern Odisha</h2>
+            <ul>
+              <li>Led by Buxi Jagabandhu — 40 years before the 1857 uprising.</li>
+              <li>United landed Paika militias, Kandha tribals, and citizens across Banpur, Khurda &amp; Puri.</li>
+              <li>Explore more &amp; take the Heritage Quiz at <strong>kalinga-chronicle</strong>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="deck-controls">
+        <button type="button" id="prev-slide" class="btn btn-outline">← Previous</button>
+        <span id="slide-counter" style="color:var(--gold-bright);font-weight:700;">Slide 1 / 8</span>
+        <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+          <button type="button" class="btn btn-outline" onclick="window.print()">Print / PDF Deck</button>
+          <button type="button" id="next-slide" class="btn btn-primary">Next →</button>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="./i18n.js"></script>
+    <script>
+      const slides = [...document.querySelectorAll('.slide')];
+      const counter = document.getElementById('slide-counter');
+      let current = 0;
+      const show = (i) => {
+        current = (i + slides.length) % slides.length;
+        slides.forEach((s, idx) => s.classList.toggle('is-active', idx === current));
+        counter.textContent = `Slide ${current + 1} / ${slides.length}`;
+      };
+      document.getElementById('prev-slide').addEventListener('click', () => show(current - 1));
+      document.getElementById('next-slide').addEventListener('click', () => show(current + 1));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') show(current + 1);
+        if (e.key === 'ArrowLeft') show(current - 1);
+      });
+    </script>
+  </body>
+</html>
