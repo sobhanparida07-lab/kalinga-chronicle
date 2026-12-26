@@ -53,6 +53,7 @@ function buildIndex() {
   add('Forgotten Heroes of Odisha', 'Courage & Martyrs', 'Baji Rout (12), Laxman Nayak, Veer Surendra Sai (37 years jailed), Parbati Giri, Chakhi Khuntia & Biju Patnaik.', './heroes.html');
   add('Shree Jagannath Temple: Myth vs. Verified Truth', 'Sacred Heritage', 'Sabara origins, Indradyumna, Nabakalebara, flag wind physics, Meghanada Prachira acoustics & Ananda Bazar.', './jagannath.html');
   add('Cinematic Audio Showcase (Video-Style Tour)', 'Watch & Listen', '12-slide auto-playing presentation covering all of Odisha with voice narration & ambient temple music.', './showcase.html');
+  add('Complete Kalinga History (500,000 BCE – 2026 CE)', 'Full Evolution', 'All 7 epochs of Odisha: triumphs, losses, 1866 famine, 1936 Utkala Dibasa, 1999 cyclone & modern 2026 resurgence.', './history.html');
   add('Heritage Quiz & Badges', 'Interactive Quiz', 'Test your knowledge across 10 verified Odisha history questions.', './quiz.html');
 
   indexCache = items;
