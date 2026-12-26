@@ -9,8 +9,8 @@ export const LANDMARKS = [
     title: 'Udayagiri & Khandagiri Rock-Cut Caves',
     location: 'West of Bhubaneswar (Kumari & Kumaragiri)',
     highlight: '33+ Carved Monastic Chambers · Rani Gumpha',
-    image: './assets/talapatra-science.jpg',
-    imageAlt: 'Ancient rock-cut and manuscript traditions of Udayagiri and Khandagiri',
+    image: './assets/real/udayagiri-caves.jpg',
+    imageAlt: 'Real photograph of Rani Gumpha at Udayagiri and Khandagiri Caves, Bhubaneswar',
     summary:
       'Carved directly into sandstone twin hills during Emperor Kharavela’s reign, these retreats served Jain monks with double-storied verandas, carved guardians, and royal relief friezes.',
     paragraphs: [
@@ -26,8 +26,8 @@ export const LANDMARKS = [
     title: 'The Hathigumpha Inscription of Kharavela',
     location: 'Cave 14, Udayagiri Hills',
     highlight: 'Prakrit in Early Brahmi · Year-by-Year Chronicle',
-    image: './assets/raibania-fort.jpg',
-    imageAlt: 'Ancient carved sandstone architecture representing the Hathigumpha chronicle',
+    image: './assets/real/hathigumpha.jpg',
+    imageAlt: 'Real photograph of the Hathigumpha inscription of Emperor Kharavela at Udayagiri',
     summary:
       'The crown jewel of Odisha epigraphy: 17 lines chiseled across the overhanging cave brow recording Kharavela’s campaigns, canals, tax relief, and return of the Kalinga Jina.',
     paragraphs: [
@@ -43,8 +43,8 @@ export const LANDMARKS = [
     title: 'Lingaraj Temple & the Temple City of Bhubaneswar',
     location: 'Old Town, Bhubaneswar',
     highlight: '180 ft Spire · Harihara Synthesis · Bindu Sagar',
-    image: './assets/jagannath-temple.jpg',
-    imageAlt: 'Soaring Kalinga Rekha Deula temple spire glowing in warm twilight',
+    image: './assets/real/lingaraj.jpg',
+    imageAlt: 'Real photograph of Lingaraj Temple in Bhubaneswar, Odisha',
     summary:
       'Bhubaneswar — ancient Ekamra Kshetra — preserves hundreds of living stone temples spanning six centuries, crowned by the towering 180-foot Lingaraj Temple.',
     paragraphs: [
@@ -60,8 +60,8 @@ export const LANDMARKS = [
     title: 'Cuttack Chandi Temple (Maa Katak Chandi)',
     location: 'Cuttack (Twin-River City)',
     highlight: 'Heart of Cuttack’s Shakti Tradition & Durga Puja',
-    image: './assets/odissi-arts.jpg',
-    imageAlt: 'Sacred crimson and gold devotional heritage of Odisha',
+    image: './assets/real/cuttack-chandi.jpg',
+    imageAlt: 'Real photograph of Maa Cuttack Chandi Temple in Cuttack, Odisha',
     summary:
       'Revered as the living guardian deity of Cuttack city, Maa Chandi’s temple bridges Shakti devotion, neighborhood brotherhood, and the city’s world-famous silver Chandi Medha Durga Puja.',
     paragraphs: [
@@ -77,8 +77,8 @@ export const LANDMARKS = [
     title: 'Sisupalgarh (Ancient Kalinganagari)',
     location: 'Outskirts of Bhubaneswar',
     highlight: '1.1 km Square Fortified Urban Plan · Monolithic Pillars',
-    image: './assets/raibania-fort.jpg',
-    imageAlt: 'Monumental ancient fortified gateways and earthen ramparts',
+    image: './assets/real/sisupalgarh.jpg',
+    imageAlt: 'Real photograph of ancient Sisupalgarh fortified gateway remains',
     summary:
       'One of India’s largest and most geometrically planned ancient urban centers — featuring massive laterite gateways, wide civic boulevards, and moats linked to Kharavela’s capital.',
     paragraphs: [
@@ -93,8 +93,8 @@ export const LANDMARKS = [
     title: 'Diamond Triangle: Ratnagiri, Udayagiri & Lalitgiri',
     location: 'Jajpur & Cuttack Districts',
     highlight: 'Mahayana & Vajrayana Monastic Centers',
-    image: './assets/bhauma-queens.jpg',
-    imageAlt: 'Serene Buddhist sandstone courtyard heritage of the Bhauma-Kara era',
+    image: './assets/real/ratnagiri.jpg',
+    imageAlt: 'Real photograph of Ratnagiri Buddhist monastic ruins in Jajpur, Odisha',
     summary:
       'Odisha’s breathtaking trio of brick-and-stone Buddhist universities rivaled Nalanda in scholarship, preserving colossal stupas, carved chlorite doorframes, and sacred relics.',
     paragraphs: [
@@ -109,8 +109,8 @@ export const LANDMARKS = [
     title: 'Barabati Fort (Abhinava Baranasi Kataka)',
     location: 'Banks of the Mahanadi, Cuttack',
     highlight: 'Twin-River Citadel · Nine-Storied Palace Memory',
-    image: './assets/paika-defense.jpg',
-    imageAlt: 'Fortified sandstone citadel ramparts watching over river plains',
+    image: './assets/real/barabati-fort.jpg',
+    imageAlt: 'Real photograph of Barabati Fort gateway and moat in Cuttack, Odisha',
     summary:
       'Imperial seat of the Eastern Ganga and Suryavamsa Gajapati empires — protected by a stone-faced moat and the rushing Mahanadi River.',
     paragraphs: [
@@ -125,8 +125,8 @@ export const LANDMARKS = [
     title: 'Chausath Yogini Temple (Hirapur)',
     location: 'Hirapur, Near Bhubaneswar',
     highlight: 'Rare Open-Sky Circular Hypaethral Shrine',
-    image: './assets/konark-golden-age.jpg',
-    imageAlt: 'Circular carved sandstone heritage of Odisha',
+    image: './assets/real/hirapur-yogini.jpg',
+    imageAlt: 'Real photograph of the circular Chausath Yogini Temple in Hirapur, Odisha',
     summary:
       'One of only a handful of surviving open-air circular Yogini temples in all of India — housing 64 exquisite black-chlorite sculptures carved with uncanny grace.',
     paragraphs: [
@@ -141,8 +141,8 @@ export const LANDMARKS = [
     title: 'Dhauli Hills & Jaugada Fortress',
     location: 'Khurda (Daya River) & Ganjam (Rushikulya River)',
     highlight: 'Separate Rock Edicts I & II · Peace Pagoda',
-    image: './assets/hero-kalinga.jpg',
-    imageAlt: 'Golden sunrise over historic river lands of Kalinga',
+    image: './assets/real/dhauli-stupa.jpg',
+    imageAlt: 'Real photograph of the Vishwa Shanti Stupa at Dhauli Hills, Odisha',
     summary:
       'The twin sacred sites of Ashoka’s transformation in Odisha — Dhauli overlooking the Daya River battlefield and Jaugada watching over southern Kalinga.',
     paragraphs: [
@@ -157,8 +157,8 @@ export const LANDMARKS = [
     title: 'Sakshigopal Temple & Kanchi Memory',
     location: 'Satyabadi, Puri District',
     highlight: 'Brought From Kanchipuram by Purushottama Deva',
-    image: './assets/jagannath-temple.jpg',
-    imageAlt: 'Sacred temple architecture along the Puri pilgrimage road',
+    image: './assets/real/jagannath-puri.jpg',
+    imageAlt: 'Real photograph of Shree Jagannath Temple in Puri, Odisha',
     summary:
       'Linked directly to Gajapati Purushottama Deva’s celebrated southern campaign, Sakshigopal also stands beside Satyabadi — cradle of Gopabandhu Das’s freedom school.',
     paragraphs: [
