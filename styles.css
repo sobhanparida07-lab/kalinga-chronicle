@@ -1998,3 +1998,112 @@ iframe.goog-te-banner-frame {
 body {
   top: 0 !important;
 }
+
+/* ==========================================================================
+   Museum-Grade Editorial Polish Pass (v45)
+   Refined luxury typography, gold hairlines, elevated glass cards & framing
+   ========================================================================== */
+
+.site-header {
+  background: rgba(12, 10, 8, 0.88);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border-bottom: 1px solid rgba(217, 164, 65, 0.28);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+}
+
+.section {
+  position: relative;
+}
+
+.section-alt::before,
+.section-alt::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(88%, 1160px);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(217, 164, 65, 0.36), transparent);
+  pointer-events: none;
+}
+
+.section-alt::before { top: 0; }
+.section-alt::after { bottom: 0; }
+
+.hero-title,
+.page-hero-title {
+  letter-spacing: 0.025em;
+  text-shadow: 0 10px 34px rgba(0, 0, 0, 0.65);
+}
+
+.section-title {
+  letter-spacing: 0.02em;
+}
+
+.section-lead {
+  font-family: var(--font-editorial);
+  font-size: clamp(1.12rem, 1.5vw, 1.3rem);
+  line-height: 1.65;
+  color: #dfd5c4;
+}
+
+.info-card,
+.mini-card,
+.explore-page-card,
+.tab-panel-inner {
+  background: linear-gradient(160deg, rgba(31, 25, 19, 0.92), rgba(20, 16, 12, 0.96));
+  border: 1px solid rgba(217, 164, 65, 0.22);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(240, 199, 107, 0.1);
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.info-card:hover,
+.mini-card:hover,
+.explore-page-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(240, 199, 107, 0.52);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.5), 0 0 28px rgba(217, 164, 65, 0.08);
+}
+
+.feature-frame,
+.tab-visual {
+  border: 1px solid rgba(217, 164, 65, 0.35);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+
+.feature-frame::after,
+.tab-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 58%, rgba(10, 8, 6, 0.38) 100%);
+  pointer-events: none;
+}
+
+.table-wrap {
+  border: 1px solid rgba(217, 164, 65, 0.26);
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, rgba(28, 22, 17, 0.92), rgba(18, 14, 11, 0.96));
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.38);
+  padding: 0.4rem 0.75rem;
+}
+
+.site-footer {
+  border-top: 1px solid rgba(217, 164, 65, 0.28);
+  background: linear-gradient(180deg, #110e0b, #090806);
+}
+
+@media print {
+  .site-header,
+  .hero-scrim,
+  .feature-frame::after,
+  .tab-visual::after {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+}
