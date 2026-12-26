@@ -1,27 +1,57 @@
-/* Offline-First Narrated Audio Engine (Web Speech Synthesis) — Kalinga Chronicle v4.0 */
+/* Offline-First Narrated Audio Engine (Web Speech Synthesis) — Kalinga Chronicle v4.6 */
 
 import { getCurrentLang } from './i18n.js';
 
 let isSpeaking = false;
+let activeBtn = null;
+
+function setBtnState(btn, label, pressed) {
+  if (!btn) return;
+  btn.textContent = label;
+  btn.setAttribute('aria-pressed', String(pressed));
+}
 
 export function stopNarration() {
   if ('speechSynthesis' in window) {
-    window.speechSynthesis.cancel();
+    try {
+      window.speechSynthesis.cancel();
+    } catch (_) {}
   }
   isSpeaking = false;
+  activeBtn = null;
   document.querySelectorAll('.listen-btn').forEach((btn) => {
-    btn.textContent = '🔊 Listen';
-    btn.setAttribute('aria-pressed', 'false');
+    setBtnState(btn, '🔊 Listen', false);
   });
 }
 
+function pickBestVoice(preferredLang) {
+  const voices = window.speechSynthesis.getVoices() || [];
+  if (!voices.length) return null;
+
+  const exact = voices.find((v) => v.lang && v.lang.toLowerCase() === preferredLang.toLowerCase());
+  if (exact) return exact;
+
+  const base = preferredLang.split('-')[0].toLowerCase();
+  const sameBase = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(base));
+  if (sameBase) return sameBase;
+
+  // Safe fallback for devices without Odia/Hindi voices installed
+  return (
+    voices.find((v) => v.lang && v.lang.toLowerCase() === 'en-in') ||
+    voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en')) ||
+    voices.find((v) => v.default) ||
+    voices[0]
+  );
+}
+
 export function toggleNarration(text, triggerBtn) {
-  if (!('speechSynthesis' in window)) {
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
     alert('Audio narration is not supported in this browser.');
     return;
   }
 
-  if (isSpeaking) {
+  // Clicking the active button stops playback
+  if (isSpeaking && triggerBtn === activeBtn) {
     stopNarration();
     return;
   }
@@ -29,24 +59,60 @@ export function toggleNarration(text, triggerBtn) {
   const clean = String(text || '').replace(/\s+/g, ' ').trim();
   if (!clean) return;
 
-  window.speechSynthesis.cancel();
-  const utter = new SpeechSynthesisUtterance(clean);
   const lang = getCurrentLang();
-  utter.lang = lang === 'or' ? 'or-IN' : lang === 'hi' ? 'hi-IN' : 'en-IN';
+  const targetLang = lang === 'or' ? 'or-IN' : lang === 'hi' ? 'hi-IN' : 'en-IN';
+  const voice = pickBestVoice(targetLang);
+
+  // Stop any previous speech before queuing the new one
+  const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+  if (wasBusy) {
+    stopNarration();
+  }
+
+  const utter = new SpeechSynthesisUtterance(clean);
+  if (voice) {
+    utter.voice = voice;
+    utter.lang = voice.lang;
+  } else {
+    utter.lang = 'en-IN';
+  }
   utter.rate = 0.96;
+  utter.pitch = 1.0;
+  utter.volume = 1.0;
+
+  isSpeaking = true;
+  activeBtn = triggerBtn || null;
+  setBtnState(triggerBtn, '⏹ Stop', true);
 
   utter.onstart = () => {
     isSpeaking = true;
-    if (triggerBtn) {
-      triggerBtn.textContent = '⏹ Stop';
-      triggerBtn.setAttribute('aria-pressed', 'true');
-    }
+    setBtnState(triggerBtn, '⏹ Stop', true);
   };
 
   utter.onend = () => stopNarration();
-  utter.onerror = () => stopNarration();
+  utter.onerror = (ev) => {
+    // Ignore 'canceled' / 'interrupted' fired intentionally by stopNarration()
+    if (ev && (ev.error === 'canceled' || ev.error === 'interrupted')) return;
+    stopNarration();
+  };
 
-  window.speechSynthesis.speak(utter);
+  const startSpeak = () => {
+    try {
+      if (window.speechSynthesis.paused) {
+        window.speechSynthesis.resume();
+      }
+      window.speechSynthesis.speak(utter);
+    } catch (_) {
+      stopNarration();
+    }
+  };
+
+  // Chromium & Safari bug workaround: delay speak slightly after cancel()
+  if (wasBusy) {
+    setTimeout(startSpeak, 80);
+  } else {
+    startSpeak();
+  }
 }
 
 /* Auto-attach a Listen button inside any story/war/landmark detail modal */
@@ -91,6 +157,16 @@ function mountHeroListenButton() {
     toggleNarration(`${title}. ${sub}`, btn);
   });
   actions.append(btn);
+}
+
+// Pre-warm voices list (Chrome populates asynchronously)
+if ('speechSynthesis' in window) {
+  try {
+    window.speechSynthesis.getVoices();
+    if (typeof window.speechSynthesis.onvoiceschanged !== 'undefined') {
+      window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+    }
+  } catch (_) {}
 }
 
 mountModalListenButton();
