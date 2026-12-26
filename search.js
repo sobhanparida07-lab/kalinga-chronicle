@@ -56,6 +56,7 @@ function buildIndex() {
   add('Panchasakha, Bhavisya Malika & Spiritual Lineages', 'Spiritual Heritage', 'Achyutananda Das, Jagannatha Das, verified Malika themes vs modern rumors, Buddhism, Jainism, Adi Shankaracharya & Chaitanya Mahaprabhu.', './malika.html');
   add('Odisha & Europe Through the Ages', 'Maritime Trade', 'Roman Rouletted Ware at Sisupalgarh, Manikapatna, Palur, Portuguese Pipli, Dutch & British Balasore trade.', './maritime.html');
   add('Kalinga Triumphs & Sovereign Honor', 'Military History', 'Emperor Kharavela, Narasimhadeva I Bengal offensive & Kapilendra Deva Ganga-to-Kaveri empire.', './wars.html');
+  add('Learn Odia: Basic to Advanced', 'Language Guide', 'Swarabarna vowels, greetings, Namaskar, Jay Jagannath, numbers 1-10, SOV grammar, respect levels & proverbs.', './learn-odia.html');
   add('Forgotten Heroes of Odisha', 'Courage & Martyrs', 'Baji Rout (12), Laxman Nayak, Veer Surendra Sai (37 years jailed), Parbati Giri, Chakhi Khuntia & Biju Patnaik.', './heroes.html');
   add('Shree Jagannath Temple: Myth vs. Verified Truth', 'Sacred Heritage', 'Sabara origins, Indradyumna, Nabakalebara, flag wind physics, Meghanada Prachira acoustics & Ananda Bazar.', './jagannath.html');
   add('Cinematic Audio Showcase (Video-Style Tour)', 'Watch & Listen', '12-slide auto-playing presentation covering all of Odisha with voice narration & ambient temple music.', './showcase.html');

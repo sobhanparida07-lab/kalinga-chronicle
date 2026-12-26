@@ -19,6 +19,7 @@ const NAV_LABELS = {
   'culture.html': { en: 'Culture', or: 'ସଂସ୍କୃତି', hi: 'संस्कृति', sa: 'संस्कृतिः' },
   'literature.html': { en: 'Literature', or: 'ସାହିତ୍ୟ', hi: 'साहित्य', sa: 'साहित्यम्' },
   'malika.html': { en: 'Malika', or: 'ମାଳିକା', hi: 'मालिका', sa: 'मालिका' },
+  'learn-odia.html': { en: 'Learn Odia', or: 'ଓଡ଼ିଆ ଶିଖନ୍ତୁ', hi: 'ओडिया सीखें', sa: 'ओडियाशिक्षणम्' },
   'heroes.html': { en: 'Heroes', or: 'ବୀରମାନେ', hi: 'वीर नायक', sa: 'वीरनायकाः' },
   'arts-heritage.html': { en: 'Arts', or: 'କଳା', hi: 'कला', sa: 'कलाः' },
   'food-culture.html': { en: 'Food', or: 'ଖାଦ୍ୟ', hi: 'भोजन', sa: 'अन्नसंस्कृतिः' },
