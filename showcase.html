@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kalinga Chronicle — Cinematic Audio Showcase</title>
+    <meta
+      name="description"
+      content="Experience the entire history of Odisha in a cinematic, auto-playing presentation with voice narration and gentle ambient temple music."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      body {
+        margin: 0;
+        background: #080706;
+        color: #f5efe4;
+        overflow-x: hidden;
+      }
+
+      .stage {
+        position: relative;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .stage-bg {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        overflow: hidden;
+      }
+
+      .stage-bg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform: scale(1.04);
+        transition: opacity 0.9s ease, transform 9s ease;
+        filter: brightness(0.46) contrast(1.08);
+      }
+
+      .stage-bg.is-playing img {
+        transform: scale(1.12);
+      }
+
+      .stage-scrim {
+        position: fixed;
+        inset: 0;
+        z-index: 1;
+        background:
+          linear-gradient(180deg, rgba(8, 7, 6, 0.82) 0%, rgba(8, 7, 6, 0.35) 35%, rgba(8, 7, 6, 0.88) 100%),
+          radial-gradient(circle at center, transparent 40%, rgba(8, 7, 6, 0.6) 100%);
+        pointer-events: none;
+      }
+
+      .stage-top {
+        position: relative;
+        z-index: 3;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem 1.5rem;
+        flex-wrap: wrap;
+      }
+
+      .stage-brand {
+        font-family: var(--font-display);
+        color: var(--gold-bright);
+        text-decoration: none;
+        letter-spacing: 0.08em;
+        font-size: 0.95rem;
+      }
+
+      .stage-count {
+        font-family: var(--font-display);
+        font-size: 0.85rem;
+        color: #dfd5c4;
+        letter-spacing: 0.12em;
+      }
+
+      .stage-body {
+        position: relative;
+        z-index: 3;
+        max-width: 860px;
+        margin: auto;
+        padding: 2rem 1.5rem;
+        text-align: center;
+      }
+
+      .slide-kicker {
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: var(--gold-bright);
+        margin-bottom: 0.85rem;
+        font-weight: 700;
+      }
+
+      .slide-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 5vw, 3.6rem);
+        line-height: 1.12;
+        margin: 0 0 1.1rem;
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+      }
+
+      .slide-text {
+        font-family: var(--font-editorial);
+        font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+        line-height: 1.6;
+        color: #f3ece0;
+        margin: 0 auto 1.35rem;
+        max-width: 720px;
+      }
+
+      .slide-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        color: var(--gold-bright);
+        font-size: 0.92rem;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(240, 199, 107, 0.45);
+        padding-bottom: 0.2rem;
+      }
+
+      .stage-bottom {
+        position: relative;
+        z-index: 3;
+        padding: 1rem 1.5rem 1.5rem;
+        background: linear-gradient(0deg, rgba(8, 7, 6, 0.92), transparent);
+      }
+
+      .progress-track {
+        width: min(920px, 100%);
+        height: 4px;
+        margin: 0 auto 1rem;
+        background: rgba(255, 255, 255, 0.16);
+        border-radius: 999px;
+        overflow: hidden;
+      }
+
+      .progress-fill {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+        transition: width 0.35s ease;
+      }
+
+      .controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.65rem;
+        flex-wrap: wrap;
+      }
+
+      .ctrl-btn {
+        appearance: none;
+        border: 1px solid rgba(217, 164, 65, 0.42);
+        background: rgba(22, 18, 14, 0.85);
+        color: #f5efe4;
+        padding: 0.6rem 1.1rem;
+        border-radius: 999px;
+        font-family: var(--font-sans);
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        backdrop-filter: blur(8px);
+        transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+      }
+
+      .ctrl-btn:hover {
+        border-color: var(--gold-bright);
+        transform: translateY(-1px);
+      }
+
+      .ctrl-btn.is-primary {
+        background: linear-gradient(135deg, #d9a441, #b87c1e);
+        color: #140f08;
+        border-color: transparent;
+      }
+
+      .ctrl-btn.is-on {
+        background: rgba(217, 164, 65, 0.24);
+        border-color: var(--gold-bright);
+        color: var(--gold-bright);
+      }
+
+      .dots {
+        display: flex;
+        justify-content: center;
+        gap: 0.4rem;
+        margin-top: 0.85rem;
+        flex-wrap: wrap;
+      }
+
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        border: 0;
+        padding: 0;
+        background: rgba(255, 255, 255, 0.25);
+        cursor: pointer;
+      }
+
+      .dot.is-active {
+        background: var(--gold-bright);
+        transform: scale(1.25);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stage" id="stage">
+      <div class="stage-bg" id="stage-bg">
+        <img id="slide-img" src="./assets/hero-kalinga.jpg" alt="Kalinga Chronicle showcase backdrop" />
+      </div>
+      <div class="stage-scrim" aria-hidden="true"></div>
+
+      <header class="stage-top">
+        <a class="stage-brand" href="./index.html">← KALINGA CHRONICLE</a>
+        <div class="stage-count" id="slide-count">SLIDE 1 / 12</div>
+      </header>
+
+      <main class="stage-body" aria-live="polite">
+        <div class="slide-kicker" id="slide-kicker"></div>
+        <h1 class="slide-title" id="slide-title"></h1>
+        <p class="slide-text" id="slide-text"></p>
+        <a class="slide-link" id="slide-link" href="./index.html">Explore Chapter →</a>
+      </main>
+
+      <footer class="stage-bottom">
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        <div class="controls">
+          <button class="ctrl-btn" id="btn-prev" type="button" aria-label="Previous slide">⏮ Prev</button>
+          <button class="ctrl-btn is-primary" id="btn-play" type="button">▶ Play Showcase</button>
+          <button class="ctrl-btn" id="btn-next" type="button" aria-label="Next slide">Next ⏭</button>
+          <button class="ctrl-btn is-on" id="btn-voice" type="button" aria-pressed="true">🔊 Voice: On</button>
+          <button class="ctrl-btn" id="btn-music" type="button" aria-pressed="false">🎵 Ambient Music: Off</button>
+          <button class="ctrl-btn" id="btn-full" type="button">⛶ Fullscreen</button>
+        </div>
+        <div class="dots" id="dots" role="tablist" aria-label="Slide selector"></div>
+      </footer>
+    </div>
+
+    <script>
+      const SLIDES = [
+        {
+          kicker: 'Prologue · Kalinga Chronicle',
+          title: 'The Unconquered Spirit of Odisha',
+          text: 'Before modern borders were drawn, Odia mariners crossed oceans, Kalinga warriors reshaped empires, and stone sculptors turned devotion into eternity.',
+          img: './assets/hero-kalinga.jpg',
+          href: './index.html',
+          linkLabel: 'Open Full Archive →'
+        },
+        {
+          kicker: 'Chapter 1 · Deep Origins',
+          title: 'From Paleolithic Roots to Early Cities',
+          text: 'From half-a-million-year-old stone tools at Kuliana and Gudahandi rock art to planned Sisupalgarh fortifications, Odisha’s civilization spans millennia.',
+          img: './assets/real/udayagiri-caves.jpg',
+          href: './origins.html',
+          linkLabel: 'Explore Deep Origins →'
+        },
+        {
+          kicker: 'Chapter 2 · 261 BCE & Kharavela',
+          title: 'The War That Transformed a Continent',
+          text: 'Kalinga fought Mauryan might so fiercely at Dhauli that it changed Emperor Ashoka forever. Generations later, Emperor Kharavela carved his victorious 13-year chronicle into Hathigumpha.',
+          img: './assets/real/hathigumpha.jpg',
+          href: './wars.html',
+          linkLabel: 'Explore Wars & Defense →'
+        },
+        {
+          kicker: 'Chapter 3 · Masters of the Eastern Sea',
+          title: 'Boita Ships & Global Maritime Trade',
+          text: 'Odia Sadhabas sailed sewn-plank Boita vessels to Bali, Java, Sri Lanka, China, and across Indian Ocean relays to East Africa — celebrated every Kartik Purnima as Bali Jatra.',
+          img: './assets/sewn-boita.jpg',
+          href: './maritime.html',
+          linkLabel: 'Explore Maritime Legacy →'
+        },
+        {
+          kicker: 'Chapter 4 · Sacred Axis of Odisha',
+          title: 'Shree Jagannath: Myth & Verified Truth',
+          text: 'Rooted in Sabara tribal devotion to Nilamadhava and raised into a 214-foot stone spire in the 12th century, Puri united faith, coastal engineering, and Ananda Bazar equality.',
+          img: './assets/real/jagannath-puri.jpg',
+          href: './jagannath.html',
+          linkLabel: 'Explore Jagannath Chapter →'
+        },
+        {
+          kicker: 'Chapter 5 · Twin Spiritual Pillars',
+          title: 'Lingaraj & the Harmony of Harihara',
+          text: 'While Puri radiates Jagannath’s universal grace, Bhubaneswar’s 11th-century Lingaraj Temple unites Shiva and Vishnu together as Harihara — the cultural heart of Ekamra Kshetra.',
+          img: './assets/real/lingaraj.jpg',
+          href: './temples.html',
+          linkLabel: 'Explore Kalinga Temples →'
+        },
+        {
+          kicker: 'Chapter 6 · 13th Century Engineering',
+          title: 'Konark: The Stone Chariot of the Sun',
+          text: 'Built by Emperor Narasimhadeva I, Konark combined dry-stone interlocking masonry, 24 sundial chariot wheels accurate to minutes, and salt-resistant iron beams that lasted centuries.',
+          img: './assets/real/konark-sun-zoom.jpg',
+          href: './technologies.html',
+          linkLabel: 'Explore Ancient Technologies →'
+        },
+        {
+          kicker: 'Chapter 7 · Sacred Geometry & Tantra',
+          title: 'Yoginis, Ratnagiri & Open-Sky Shrines',
+          text: 'At Hirapur’s circular Chausath Yogini temple and the great Buddhist centers of Ratnagiri and Pushpagiri, Odisha shaped philosophy, architecture, and royal statecraft across Asia.',
+          img: './assets/real/hirapur-yogini.jpg',
+          href: './landmarks.html',
+          linkLabel: 'Explore Sacred Landmarks →'
+        },
+        {
+          kicker: 'Chapter 8 · Hereditary Defenders',
+          title: 'The Fearless Paika Warriors',
+          text: 'Farmers in peace and defenders in war, Odisha’s Paikas trained in village Akhadas and rose in 1817 under Buxi Jagabandhu — forty years before 1857.',
+          img: './assets/real/raibania-real.jpg',
+          href: './paika.html',
+          linkLabel: 'Explore Paika Legacy →'
+        },
+        {
+          kicker: 'Chapter 9 · Quiet Courage',
+          title: 'Forgotten Heroes of Odisha',
+          text: 'Twelve-year-old Baji Rout, tribal leader Laxman Nayak, Veer Surendra Sai imprisoned for thirty-seven years, Parbati Giri, and Biju Patnaik proved courage defines a people.',
+          img: './assets/paika-defense.jpg',
+          href: './heroes.html',
+          linkLabel: 'Meet the Heroes →'
+        },
+        {
+          kicker: 'Chapter 10 · Living Soul & 1936 Statehood',
+          title: '62 Tribes, Curved Script & Living Arts',
+          text: 'From Gotipua and Odissi dance to palm-leaf manuscripts, Sambalpuri Ikat, Cuttack Tarakasi, and India’s first linguistic state on 1 April 1936, Odisha’s culture lives every day.',
+          img: './assets/real/odissi-dance.jpg',
+          href: './culture.html',
+          linkLabel: 'Explore Living Culture →'
+        },
+        {
+          kicker: 'Epilogue · Eternal Cosmic Time',
+          title: 'Carry Odisha’s Story Forward',
+          text: 'From the breath of sleeping Maha-Vishnu to Mishu’s very first bedtime book, Kalinga Chronicle is free for every family, student, and curious heart. Jay Jagannath.',
+          img: './assets/real/talapatra-real.jpg',
+          href: './book/kids/index.html',
+          linkLabel: 'Read Mishu’s Odisha Tale →'
+        }
+      ];
+
+      let index = 0;
+      let isPlaying = false;
+      let voiceOn = true;
+      let musicOn = false;
+      let timer = null;
+      let audioCtx = null;
+      let droneGain = null;
+      let droneNodes = [];
+
+      const stageBg = document.getElementById('stage-bg');
+      const slideImg = document.getElementById('slide-img');
+      const slideCount = document.getElementById('slide-count');
+      const slideKicker = document.getElementById('slide-kicker');
+      const slideTitle = document.getElementById('slide-title');
+      const slideText = document.getElementById('slide-text');
+      const slideLink = document.getElementById('slide-link');
+      const progressFill = document.getElementById('progress-fill');
+      const btnPlay = document.getElementById('btn-play');
+      const btnVoice = document.getElementById('btn-voice');
+      const btnMusic = document.getElementById('btn-music');
+      const dotsEl = document.getElementById('dots');
+
+      // Build selector dots
+      SLIDES.forEach((_, i) => {
+        const d = document.createElement('button');
+        d.type = 'button';
+        d.className = 'dot';
+        d.setAttribute('aria-label', `Go to slide ${i + 1}`);
+        d.addEventListener('click', () => goTo(i, isPlaying));
+        dotsEl.appendChild(d);
+      });
+
+      function ensureAudio() {
+        if (!audioCtx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return false;
+          audioCtx = new AC();
+        }
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        return true;
+      }
+
+      // Soft copyright-free tanpura harmonic drone (Sa–Pa–Sa) synthesized offline
+      function startMusic() {
+        if (!ensureAudio()) return;
+        stopMusic();
+        droneGain = audioCtx.createGain();
+        droneGain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+        droneGain.gain.exponentialRampToValueAtTime(0.045, audioCtx.currentTime + 1.8);
+        droneGain.connect(audioCtx.destination);
+
+        const freqs = [130.81, 196.0, 261.63]; // C3, G3, C4 warm harmonic fifth
+        droneNodes = freqs.map((f, idx) => {
+          const osc = audioCtx.createOscillator();
+          const filter = audioCtx.createBiquadFilter();
+          osc.type = idx === 1 ? 'triangle' : 'sine';
+          osc.frequency.value = f;
+          filter.type = 'lowpass';
+          filter.frequency.value = 520;
+          osc.connect(filter);
+          filter.connect(droneGain);
+          osc.start();
+          return osc;
+        });
+      }
+
+      function stopMusic() {
+        if (droneGain && audioCtx) {
+          try {
+            droneGain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.5);
+          } catch (_) {}
+        }
+        setTimeout(() => {
+          droneNodes.forEach((n) => {
+            try { n.stop(); } catch (_) {}
+          });
+          droneNodes = [];
+        }, 550);
+      }
+
+      function playBellChime() {
+        if (!musicOn || !ensureAudio()) return;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(523.25, audioCtx.currentTime);
+        gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.07, audioCtx.currentTime + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 2.4);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + 2.5);
+      }
+
+      function stopSpeech() {
+        if ('speechSynthesis' in window) {
+          try { window.speechSynthesis.cancel(); } catch (_) {}
+        }
+      }
+
+      function pickVoice() {
+        const voices = window.speechSynthesis?.getVoices?.() || [];
+        return (
+          voices.find((v) => v.lang && v.lang.toLowerCase() === 'en-in') ||
+          voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en')) ||
+          voices.find((v) => v.default) ||
+          voices[0] ||
+          null
+        );
+      }
+
+      function speakSlide(slide, onDone) {
+        if (!voiceOn || !('speechSynthesis' in window)) {
+          if (onDone) timer = setTimeout(onDone, 7000);
+          return;
+        }
+        stopSpeech();
+        const utter = new SpeechSynthesisUtterance(`${slide.title}. ${slide.text}`);
+        const voice = pickVoice();
+        if (voice) {
+          utter.voice = voice;
+          utter.lang = voice.lang;
+        } else {
+          utter.lang = 'en-IN';
+        }
+        utter.rate = 0.94;
+        let finished = false;
+        const finish = () => {
+          if (finished) return;
+          finished = true;
+          if (onDone && isPlaying) timer = setTimeout(onDone, 1200);
+        };
+        utter.onend = finish;
+        utter.onerror = (ev) => {
+          if (ev && (ev.error === 'canceled' || ev.error === 'interrupted')) return;
+          finish();
+        };
+        setTimeout(() => {
+          try {
+            if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+            window.speechSynthesis.speak(utter);
+          } catch (_) {
+            finish();
+          }
+        }, 80);
+      }
+
+      function renderSlide() {
+        const s = SLIDES[index];
+        slideImg.src = s.img;
+        slideImg.alt = s.title;
+        slideCount.textContent = `SLIDE ${index + 1} / ${SLIDES.length}`;
+        slideKicker.textContent = s.kicker;
+        slideTitle.textContent = s.title;
+        slideText.textContent = s.text;
+        slideLink.href = s.href;
+        slideLink.textContent = s.linkLabel;
+        progressFill.style.width = `${((index + 1) / SLIDES.length) * 100}%`;
+        Array.from(dotsEl.children).forEach((d, i) => d.classList.toggle('is-active', i === index));
+      }
+
+      function goTo(newIndex, continuePlaying) {
+        clearTimeout(timer);
+        stopSpeech();
+        index = (newIndex + SLIDES.length) % SLIDES.length;
+        renderSlide();
+        playBellChime();
+        if (continuePlaying) {
+          speakSlide(SLIDES[index], () => {
+            if (index < SLIDES.length - 1) {
+              goTo(index + 1, true);
+            } else {
+              togglePlay(false);
+            }
+          });
+        }
+      }
+
+      function togglePlay(force) {
+        isPlaying = typeof force === 'boolean' ? force : !isPlaying;
+        btnPlay.textContent = isPlaying ? '⏸ Pause' : '▶ Play Showcase';
+        stageBg.classList.toggle('is-playing', isPlaying);
+        clearTimeout(timer);
+        if (isPlaying) {
+          playBellChime();
+          speakSlide(SLIDES[index], () => {
+            if (index < SLIDES.length - 1) {
+              goTo(index + 1, true);
+            } else {
+              togglePlay(false);
+            }
+          });
+        } else {
+          stopSpeech();
+        }
+      }
+
+      btnPlay.addEventListener('click', () => togglePlay());
+      document.getElementById('btn-prev').addEventListener('click', () => goTo(index - 1, isPlaying));
+      document.getElementById('btn-next').addEventListener('click', () => goTo(index + 1, isPlaying));
+
+      btnVoice.addEventListener('click', () => {
+        voiceOn = !voiceOn;
+        btnVoice.classList.toggle('is-on', voiceOn);
+        btnVoice.setAttribute('aria-pressed', String(voiceOn));
+        btnVoice.textContent = voiceOn ? '🔊 Voice: On' : '🔇 Voice: Off';
+        if (!voiceOn) stopSpeech();
+      });
+
+      btnMusic.addEventListener('click', () => {
+        musicOn = !musicOn;
+        btnMusic.classList.toggle('is-on', musicOn);
+        btnMusic.setAttribute('aria-pressed', String(musicOn));
+        btnMusic.textContent = musicOn ? '🎵 Ambient Music: On' : '🎵 Ambient Music: Off';
+        if (musicOn) {
+          startMusic();
+          playBellChime();
+        } else {
+          stopMusic();
+        }
+      });
+
+      document.getElementById('btn-full').addEventListener('click', () => {
+        if (!document.fullscreenElement) {
+          document.documentElement.requestFullscreen?.();
+        } else {
+          document.exitFullscreen?.();
+        }
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') goTo(index + 1, isPlaying);
+        if (e.key === 'ArrowLeft') goTo(index - 1, isPlaying);
+        if (e.key === ' ') {
+          e.preventDefault();
+          togglePlay();
+        }
+      });
+
+      window.addEventListener('beforeunload', () => {
+        stopSpeech();
+        stopMusic();
+      });
+
+      renderSlide();
+    </script>
+  </body>
+</html>
