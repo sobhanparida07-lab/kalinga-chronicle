@@ -18,6 +18,7 @@ const NAV_LABELS = {
   'temples.html': { en: 'Temples', or: 'ମନ୍ଦିର', hi: 'मंदिर', sa: 'मन्दिराणि' },
   'culture.html': { en: 'Culture', or: 'ସଂସ୍କୃତି', hi: 'संस्कृति', sa: 'संस्कृतिः' },
   'literature.html': { en: 'Literature', or: 'ସାହିତ୍ୟ', hi: 'साहित्य', sa: 'साहित्यम्' },
+  'malika.html': { en: 'Malika', or: 'ମାଳିକା', hi: 'मालिका', sa: 'मालिका' },
   'heroes.html': { en: 'Heroes', or: 'ବୀରମାନେ', hi: 'वीर नायक', sa: 'वीरनायकाः' },
   'arts-heritage.html': { en: 'Arts', or: 'କଳା', hi: 'कला', sa: 'कलाः' },
   'food-culture.html': { en: 'Food', or: 'ଖାଦ୍ୟ', hi: 'भोजन', sa: 'अन्नसंस्कृतिः' },

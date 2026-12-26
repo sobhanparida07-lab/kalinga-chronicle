@@ -92,15 +92,30 @@ export function toggleNarration(text, triggerBtn) {
   const targetLang = detectScriptLang(clean, lang);
   const voice = pickBestVoice(targetLang);
 
+  // Honest fallback: if device lacks an Odia/Sanskrit voice, speak the English original clearly instead of silent failure
+  const hasNativeVoice =
+    voice &&
+    ((targetLang === 'or-IN' && voice.lang.toLowerCase().startsWith('or')) ||
+      (targetLang === 'sa-IN' && (voice.lang.toLowerCase().startsWith('sa') || voice.lang.toLowerCase().startsWith('hi'))) ||
+      (targetLang === 'hi-IN' && voice.lang.toLowerCase().startsWith('hi')) ||
+      targetLang === 'en-IN');
+
+  let spokenText = clean;
+  if (!hasNativeVoice && (targetLang === 'or-IN' || targetLang === 'sa-IN' || targetLang === 'hi-IN')) {
+    const enTitle = document.querySelector('.hero-title, .page-hero-title')?.dataset?.enHtml?.replace(/<[^>]+>/g, '') || '';
+    const enSub = document.querySelector('.hero-subtitle')?.dataset?.enText || '';
+    if (enTitle || enSub) spokenText = `${enTitle}. ${enSub}`;
+  }
+
   const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
   if (wasBusy) stopNarration();
 
-  const utter = new SpeechSynthesisUtterance(clean);
+  const utter = new SpeechSynthesisUtterance(spokenText);
   if (voice) {
     utter.voice = voice;
     utter.lang = voice.lang;
   } else {
-    utter.lang = targetLang;
+    utter.lang = 'en-IN';
   }
   utter.rate = targetLang === 'sa-IN' ? 0.88 : 0.96;
   utter.pitch = 1.0;
