@@ -401,7 +401,7 @@ const html = `<!doctype html>
 
     <section class="chapter">
       <h2>Chapter 5 — Ancient Technologies (EN · ଓଡ଼ିଆ · हिन्दी)</h2>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/konark-golden-age.jpg" alt="Konark Sun Temple carved stone sundial wheel" style="width:100%;max-height:320px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Konark’s precision sundial wheel and salt-resistant iron engineering.</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/konark-wheel.jpg" alt="Real HD photograph of Konark Sun Temple carved stone sundial wheel" style="width:100%;max-height:320px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Konark’s precision sundial wheel and salt-resistant iron engineering (Wikimedia Commons).</figcaption></figure>
       ${ANCIENT_TECH_ITEMS.map((t) => `<div class="entry"><h3>${esc(t.title.en)}</h3><div class="meta">${esc(t.period.en)}</div><p>${esc(t.desc.en)}</p><p><strong>ଓଡ଼ିଆ:</strong> ${esc(t.title.or)} — ${esc(t.desc.or)}</p><p><strong>हिन्दी:</strong> ${esc(t.title.hi)} — ${esc(t.desc.hi)}</p></div>`).join('')}
     </section>
 

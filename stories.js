@@ -8,13 +8,13 @@ const STORY_ART = {
   'st-kalapahad-1568': { src: './assets/paika-defense.jpg', alt: 'Defenders standing resolute on ancient Odia fortress ramparts' },
   'st-chakhi-khuntia': { src: './assets/jagannath-temple.jpg', alt: 'Shree Jagannath Temple of Puri glowing at twilight' },
   'st-koya-tama-dora': { src: './assets/paika-akhada.jpg', alt: 'Traditional Odia warriors training inside a torchlit courtyard' },
-  'st-iron-metallurgy': { src: './assets/konark-golden-age.jpg', alt: 'Carved stone wheel and architecture of Konark Sun Temple' },
+  'st-iron-metallurgy': { src: './assets/real/konark-sun.jpg', alt: 'Real HD photograph of Konark Sun Temple architecture and iron-beam engineering' },
   'st-talapatra-science': { src: './assets/talapatra-science.jpg', alt: 'Golden turmeric-cured palm-leaf manuscripts and iron stylus' },
   'st-pathani-bamboo': { src: './assets/talapatra-science.jpg', alt: 'Handcrafted bamboo astronomical instrument beside twilight window' },
   'st-raghurajpur': { src: './assets/odissi-arts.jpg', alt: 'Vibrant Odissi dance and Pattachitra craft traditions of Odisha' },
   'st-balijatra-legend': { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita fleet crossing the golden Bay of Bengal' },
-  'st-konark-giraffe': { src: './assets/konark-golden-age.jpg', alt: 'Konark Sun Temple stone relief heritage representing the 13th-century African giraffe and maritime trade' },
-  'st-konark-floating-idol': { src: './assets/konark-golden-age.jpg', alt: 'Konark Sun Temple carved stone wheel symbolizing the legendary floating Surya idol and true iron engineering' },
+  'st-konark-giraffe': { src: './assets/real/konark-sun.jpg', alt: 'Real HD photograph of Konark Sun Temple, home to the 13th-century African giraffe relief' },
+  'st-konark-floating-idol': { src: './assets/real/konark-sun.jpg', alt: 'Real HD photograph of Konark Sun Temple architecture behind the legendary floating Surya idol' },
   'st-vanished-architecture': { src: './assets/jagannath-temple.jpg', alt: 'Soaring Kalinga Rekha Deula stone architecture representing lost guild engineering' },
   'st-odisha-tantra': { src: './assets/bhauma-queens.jpg', alt: 'Bhauma-Kara court symbolizing Odisha Tantra, Yogini shrines, and royal legitimation' }
 };
