@@ -88,14 +88,24 @@
             <a class="btn btn-primary" href="./wars.html">Wars &amp; Conquests</a>
             <a class="btn btn-outline" href="./vedas.html">📜 Four Vedas</a>
             <a class="btn btn-outline" href="./quiz.html">Quiz</a>
-            <a
-              class="btn-download-apk"
-              href="https://github.com/sobhanparida07-lab/kalinga-chronicle/releases/latest/download/KalingaChronicle.apk"
-              target="_blank"
-              rel="noopener"
-            >
-              ⬇ Download Android APK
-            </a>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
+              <a
+                class="btn-download-apk"
+                href="https://github.com/sobhanparida07-lab/kalinga-chronicle/releases/latest/download/KalingaChronicle.apk"
+                target="_blank"
+                rel="noopener"
+              >
+                ⬇ Download Android APK
+              </a>
+              <button
+                type="button"
+                id="btn-share-site"
+                class="btn btn-outline"
+                onclick="(async()=>{const d={title:'Kalinga Chronicle — The True Story of Odisha',text:'Free digital archive of Odisha’s history, Paika heroes, Jagannath & Lingaraj, 62 tribal communities, Four Vedas, Empire Atlas & Mishu’s Odisha Tale PDF.',url:'https://sobhanparida07-lab.github.io/kalinga-chronicle/'};if(navigator.share){try{await navigator.share(d);}catch(_){}}else if(navigator.clipboard){await navigator.clipboard.writeText(d.url);this.textContent='✓ Link Copied!';setTimeout(()=>this.textContent='↗ Share This Archive',2200);}})()"
+              >
+                ↗ Share This Archive
+              </button>
+            </div>
           </div>
 
           <div class="hero-search-box" role="search" aria-label="Search Kalinga Chronicle">
@@ -373,14 +383,24 @@
                 Install Kalinga Chronicle directly on your Android phone for instant offline access to all five heritage chapters, 10 war accounts, Paika heroes, legends, festivals, and custom artwork.
               </p>
             </div>
-            <a
-              class="btn-download-apk"
-              href="https://github.com/sobhanparida07-lab/kalinga-chronicle/releases/latest/download/KalingaChronicle.apk"
-              target="_blank"
-              rel="noopener"
-            >
-              ⬇ Download Android APK
-            </a>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;align-items:center;">
+              <a
+                class="btn-download-apk"
+                href="https://github.com/sobhanparida07-lab/kalinga-chronicle/releases/latest/download/KalingaChronicle.apk"
+                target="_blank"
+                rel="noopener"
+              >
+                ⬇ Download Android APK
+              </a>
+              <button
+                type="button"
+                id="btn-share-site-footer"
+                class="btn btn-outline"
+                onclick="(async()=>{const d={title:'Kalinga Chronicle — The True Story of Odisha',text:'Free digital archive of Odisha’s history, Paika heroes, Jagannath & Lingaraj, 62 tribal communities, Four Vedas, Empire Atlas & Mishu’s Odisha Tale PDF.',url:'https://sobhanparida07-lab.github.io/kalinga-chronicle/'};if(navigator.share){try{await navigator.share(d);}catch(_){}}else if(navigator.clipboard){await navigator.clipboard.writeText(d.url);this.textContent='✓ Link Copied!';setTimeout(()=>this.textContent='↗ Share This Archive',2200);}})()"
+              >
+                ↗ Share This Archive
+              </button>
+            </div>
           </aside>
         </div>
       </section>
