@@ -146,17 +146,29 @@
 
       <div class="legend-ribbon" id="legend-ribbon" aria-label="Glorious firsts of Odisha"></div>
 
-      <!-- DAILY DID YOU KNOW HERITAGE CARD -->
-      <section class="section" style="padding-block: 1.75rem 0;" aria-label="Did You Know Odisha Fact">
-        <div class="container">
+      <!-- DAILY DID YOU KNOW & QUOTE OF THE DAY -->
+      <section class="section" style="padding-block: 1.75rem 0;" aria-label="Daily Odisha Fact and Quote of the Day">
+        <div class="container" style="display:grid;gap:1rem;">
           <div class="mini-card reveal" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border-color:rgba(240,199,107,0.42);">
             <div style="flex:1 1 320px;">
-              <div class="eyebrow" style="margin-bottom:0.35rem;">Did You Know? · Shareable Fact</div>
-              <p id="daily-fact-text" style="margin:0;font-family:var(--font-editorial);font-size:1.22rem;line-height:1.5;color:#f5efe4;"></p>
+              <div class="eyebrow" style="margin-bottom:0.35rem;">Odia / Kalinga Quote of the Day</div>
+              <p id="daily-quote-text" style="margin:0;font-family:var(--font-editorial);font-style:italic;font-size:1.28rem;line-height:1.5;color:#f7d586;"></p>
+              <div id="daily-quote-author" style="margin-top:0.3rem;font-size:0.86rem;color:var(--text-muted);font-weight:600;"></div>
+            </div>
+            <div style="display:flex;gap:0.55rem;flex-wrap:wrap;">
+              <button type="button" id="btn-next-quote" class="btn btn-outline">↻ Next Quote</button>
+              <button type="button" id="btn-share-quote" class="btn btn-primary">↗ Share Quote</button>
+            </div>
+          </div>
+
+          <div class="mini-card reveal" style="display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;border-color:rgba(217,164,65,0.28);">
+            <div style="flex:1 1 320px;">
+              <div class="eyebrow" style="margin-bottom:0.35rem;">Did You Know? · Daily Historical Fact</div>
+              <p id="daily-fact-text" style="margin:0;font-family:var(--font-editorial);font-size:1.18rem;line-height:1.5;color:#f5efe4;"></p>
             </div>
             <div style="display:flex;gap:0.55rem;flex-wrap:wrap;">
               <button type="button" id="btn-next-fact" class="btn btn-outline">↻ Next Fact</button>
-              <button type="button" id="btn-share-fact" class="btn btn-primary">↗ Share Fact</button>
+              <button type="button" id="btn-share-fact" class="btn btn-outline">↗ Share Fact</button>
             </div>
           </div>
         </div>
@@ -495,7 +507,29 @@
           'The Odia script evolved smooth rounded curves so writers could etch letters into palm leaves (Talapatra) without splitting them.',
           'In Hindu cosmic time (Gita 8.17), one Kalpa — a single day of Brahma — equals 4.32 billion human years, remarkably close in scale to Earth’s age (~4.54B years).'
         ];
-        let fIdx = new Date().getDate() % FACTS.length;
+        const QUOTES = [
+          { q: '“Let my own life remain in hell, if only the whole world be redeemed.”', a: 'Bhakta Kavi Bhima Bhoi · Stuti Chintamani (19th c.)' },
+          { q: '“Where my body falls, let it merge into the path where humanity walks.”', a: 'Utkalmani Gopabandhu Das · Bandi-ra Atmakatha' },
+          { q: '“A king is not the absolute master — he is merely a humble servant (Routa) of the Lord and the people.”', a: 'Emperor Anangabhima Deva III · Nagari Inscription (c. 1230 CE)' },
+          { q: '“Honor all spiritual paths equally, repair the gates of your city, and serve every citizen with joy.”', a: 'Emperor Kharavela · Hathigumpha Ethos (c. 1st c. BCE)' },
+          { q: '“Love your mother tongue deeply, for a people’s dignity blooms first in its own voice.”', a: 'Swabhaba Kabi Gangadhar Meher' },
+          { q: '“True learning requires neither luxury nor grand instruments — only patience, honest observation, and humility.”', a: 'Pathani Samanta · Siddhanta Darpana (19th c.)' },
+          { q: '“Courage has no minimum age; stand firm for what is right even when you stand alone.”', a: 'Inspired by Baji Rout (Age 12, Dhenkanal, 1938)' },
+          { q: '“In unity between forest, sea, and village lies the enduring strength of Odisha.”', a: 'Kalinga Chronicle · Living Heritage Reflection' }
+        ];
+        const daySeed = Math.floor(Date.now() / 86400000);
+        let qIdx = daySeed % QUOTES.length;
+        const qTxt = document.getElementById('daily-quote-text');
+        const qAuth = document.getElementById('daily-quote-author');
+        const showQ = () => { if (qTxt) qTxt.textContent = QUOTES[qIdx].q; if (qAuth) qAuth.textContent = '— ' + QUOTES[qIdx].a; };
+        showQ();
+        document.getElementById('btn-next-quote')?.addEventListener('click', () => { qIdx = (qIdx + 1) % QUOTES.length; showQ(); });
+        document.getElementById('btn-share-quote')?.addEventListener('click', async (e) => {
+          const msg = `${QUOTES[qIdx].q} — ${QUOTES[qIdx].a} | Kalinga Chronicle: https://sobhanparida07-lab.github.io/kalinga-chronicle/`;
+          if (navigator.share) { try { await navigator.share({ title: 'Odisha Quote of the Day', text: msg, url: 'https://sobhanparida07-lab.github.io/kalinga-chronicle/' }); } catch (_) {} }
+          else if (navigator.clipboard) { await navigator.clipboard.writeText(msg); e.currentTarget.textContent = '✓ Copied!'; setTimeout(() => { e.currentTarget.textContent = '↗ Share Quote'; }, 2000); }
+        });
+        let fIdx = daySeed % FACTS.length;
         const txt = document.getElementById('daily-fact-text');
         const nextBtn = document.getElementById('btn-next-fact');
         const shareBtn = document.getElementById('btn-share-fact');
