@@ -62,6 +62,22 @@ function buildIndex() {
   return items;
 }
 
+function buildContextSnippet(text, query) {
+  const s = String(text || '');
+  if (!query) return s.length > 180 ? s.slice(0, 180) + '…' : s;
+  const idx = s.toLowerCase().indexOf(query.toLowerCase());
+  if (idx === -1) return s.length > 180 ? s.slice(0, 180) + '…' : s;
+  const start = Math.max(0, idx - 80);
+  const end = Math.min(s.length, idx + query.length + 100);
+  return (start > 0 ? '…' : '') + s.slice(start, end) + (end < s.length ? '…' : '');
+}
+
+function buildAnchorUrl(baseUrl, query) {
+  if (!query || !baseUrl) return baseUrl;
+  const cleanBase = baseUrl.split('#')[0];
+  return `${cleanBase}#:~:text=${encodeURIComponent(query.trim())}`;
+}
+
 function mountGlobalSearch() {
   const navInner = document.querySelector('.nav-inner');
   if (!navInner || document.getElementById('global-search-trigger')) return;
@@ -140,11 +156,11 @@ function mountGlobalSearch() {
     for (const m of matches.slice(0, 24)) {
       const a = document.createElement('a');
       a.className = 'search-result-item';
-      a.href = m.url;
+      a.href = q ? buildAnchorUrl(m.url, raw.trim()) : m.url;
       a.innerHTML = `<span class="search-result-tag"></span><strong></strong><p></p>`;
       a.querySelector('.search-result-tag').textContent = m.tag;
       a.querySelector('strong').textContent = m.title;
-      a.querySelector('p').textContent = m.snippet.slice(0, 150) + (m.snippet.length > 150 ? '…' : '');
+      a.querySelector('p').textContent = buildContextSnippet(m.snippet, q);
       resultsEl.append(a);
     }
   }
@@ -196,11 +212,11 @@ function mountHeroSearch() {
     for (const m of matches.slice(0, 8)) {
       const a = document.createElement('a');
       a.className = 'search-result-item';
-      a.href = m.url;
+      a.href = buildAnchorUrl(m.url, heroInput.value.trim());
       a.innerHTML = `<span class="search-result-tag"></span><strong></strong><p></p>`;
       a.querySelector('.search-result-tag').textContent = m.tag;
       a.querySelector('strong').textContent = m.title;
-      a.querySelector('p').textContent = m.snippet.slice(0, 120) + (m.snippet.length > 120 ? '…' : '');
+      a.querySelector('p').textContent = buildContextSnippet(m.snippet, q);
       heroResults.append(a);
     }
   });
