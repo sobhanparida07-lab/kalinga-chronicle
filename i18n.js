@@ -216,6 +216,7 @@ applyStaticTranslations(getCurrentLang());
 
 import './search.js';
 import './audio.js';
+import './experience.js';
 
 /* Full-Page Dynamic Content Translation via Google Translate Widget (with offline fallback) */
 function initGoogleTranslate() {
