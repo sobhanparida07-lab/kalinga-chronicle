@@ -1,9 +1,26 @@
-/* Offline-First Narrated Audio Engine (Web Speech Synthesis) — Kalinga Chronicle v4.6 */
+/* Offline-First Narrated Audio Engine (EN / ଓଡ଼ିଆ / हिन्दी / संस्कृतम्) — Kalinga Chronicle v62
+   Zero external audio downloads — keeps the site fast and agile. */
 
 import { getCurrentLang } from './i18n.js';
 
 let isSpeaking = false;
 let activeBtn = null;
+
+function listenLabel() {
+  const lang = getCurrentLang();
+  if (lang === 'or') return '🔊 ଶୁଣନ୍ତୁ';
+  if (lang === 'hi') return '🔊 सुनें';
+  if (lang === 'sa') return '🔊 शृणोतु';
+  return '🔊 Listen';
+}
+
+function stopLabel() {
+  const lang = getCurrentLang();
+  if (lang === 'or') return '⏹ ବନ୍ଦ';
+  if (lang === 'hi') return '⏹ रोकें';
+  if (lang === 'sa') return '⏹ विरमतु';
+  return '⏹ Stop';
+}
 
 function setBtnState(btn, label, pressed) {
   if (!btn) return;
@@ -19,29 +36,42 @@ export function stopNarration() {
   }
   isSpeaking = false;
   activeBtn = null;
+  const lbl = listenLabel();
   document.querySelectorAll('.listen-btn').forEach((btn) => {
-    setBtnState(btn, '🔊 Listen', false);
+    setBtnState(btn, lbl, false);
   });
+}
+
+function detectScriptLang(text, fallbackLang) {
+  if (/[\u0B00-\u0B7F]/.test(text)) return 'or-IN';
+  if (/[\u0900-\u097F]/.test(text)) return fallbackLang === 'sa' ? 'sa-IN' : 'hi-IN';
+  if (fallbackLang === 'or') return 'or-IN';
+  if (fallbackLang === 'hi') return 'hi-IN';
+  if (fallbackLang === 'sa') return 'sa-IN';
+  return 'en-IN';
 }
 
 function pickBestVoice(preferredLang) {
   const voices = window.speechSynthesis.getVoices() || [];
   if (!voices.length) return null;
 
-  const exact = voices.find((v) => v.lang && v.lang.toLowerCase() === preferredLang.toLowerCase());
-  if (exact) return exact;
+  const chain =
+    preferredLang === 'sa-IN'
+      ? ['sa-in', 'hi-in', 'en-in', 'en']
+      : preferredLang === 'or-IN'
+        ? ['or-in', 'bn-in', 'hi-in', 'en-in', 'en']
+        : preferredLang === 'hi-IN'
+          ? ['hi-in', 'en-in', 'en']
+          : ['en-in', 'en-gb', 'en-us', 'en'];
 
-  const base = preferredLang.split('-')[0].toLowerCase();
-  const sameBase = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(base));
-  if (sameBase) return sameBase;
+  for (const code of chain) {
+    const exact = voices.find((v) => v.lang && v.lang.toLowerCase() === code);
+    if (exact) return exact;
+    const prefix = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(code.split('-')[0]));
+    if (prefix) return prefix;
+  }
 
-  // Safe fallback for devices without Odia/Hindi voices installed
-  return (
-    voices.find((v) => v.lang && v.lang.toLowerCase() === 'en-in') ||
-    voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('en')) ||
-    voices.find((v) => v.default) ||
-    voices[0]
-  );
+  return voices.find((v) => v.default) || voices[0];
 }
 
 export function toggleNarration(text, triggerBtn) {
@@ -50,7 +80,6 @@ export function toggleNarration(text, triggerBtn) {
     return;
   }
 
-  // Clicking the active button stops playback
   if (isSpeaking && triggerBtn === activeBtn) {
     stopNarration();
     return;
@@ -60,62 +89,50 @@ export function toggleNarration(text, triggerBtn) {
   if (!clean) return;
 
   const lang = getCurrentLang();
-  const targetLang = lang === 'or' ? 'or-IN' : lang === 'hi' ? 'hi-IN' : lang === 'sa' ? 'sa-IN' : 'en-IN';
+  const targetLang = detectScriptLang(clean, lang);
   const voice = pickBestVoice(targetLang);
 
-  // Stop any previous speech before queuing the new one
   const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
-  if (wasBusy) {
-    stopNarration();
-  }
+  if (wasBusy) stopNarration();
 
   const utter = new SpeechSynthesisUtterance(clean);
   if (voice) {
     utter.voice = voice;
     utter.lang = voice.lang;
   } else {
-    utter.lang = 'en-IN';
+    utter.lang = targetLang;
   }
-  utter.rate = 0.96;
+  utter.rate = targetLang === 'sa-IN' ? 0.88 : 0.96;
   utter.pitch = 1.0;
   utter.volume = 1.0;
 
   isSpeaking = true;
   activeBtn = triggerBtn || null;
-  setBtnState(triggerBtn, '⏹ Stop', true);
+  setBtnState(triggerBtn, stopLabel(), true);
 
   utter.onstart = () => {
     isSpeaking = true;
-    setBtnState(triggerBtn, '⏹ Stop', true);
+    setBtnState(triggerBtn, stopLabel(), true);
   };
-
   utter.onend = () => stopNarration();
   utter.onerror = (ev) => {
-    // Ignore 'canceled' / 'interrupted' fired intentionally by stopNarration()
     if (ev && (ev.error === 'canceled' || ev.error === 'interrupted')) return;
     stopNarration();
   };
 
   const startSpeak = () => {
     try {
-      if (window.speechSynthesis.paused) {
-        window.speechSynthesis.resume();
-      }
+      if (window.speechSynthesis.paused) window.speechSynthesis.resume();
       window.speechSynthesis.speak(utter);
     } catch (_) {
       stopNarration();
     }
   };
 
-  // Chromium & Safari bug workaround: delay speak slightly after cancel()
-  if (wasBusy) {
-    setTimeout(startSpeak, 80);
-  } else {
-    startSpeak();
-  }
+  if (wasBusy) setTimeout(startSpeak, 80);
+  else startSpeak();
 }
 
-/* Auto-attach a Listen button inside any story/war/landmark detail modal */
 function mountModalListenButton() {
   const header = document.querySelector('#detail-dialog .dialog-header');
   if (!header || header.querySelector('.listen-btn')) return;
@@ -123,7 +140,7 @@ function mountModalListenButton() {
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'listen-btn';
-  btn.textContent = '🔊 Listen';
+  btn.textContent = listenLabel();
   btn.setAttribute('aria-pressed', 'false');
   btn.addEventListener('click', () => {
     const title = document.getElementById('detail-dialog-title')?.textContent || '';
@@ -132,16 +149,12 @@ function mountModalListenButton() {
   });
 
   const closeForm = header.querySelector('form');
-  if (closeForm) {
-    header.insertBefore(btn, closeForm);
-  } else {
-    header.append(btn);
-  }
+  if (closeForm) header.insertBefore(btn, closeForm);
+  else header.append(btn);
 
   document.getElementById('detail-dialog')?.addEventListener('close', stopNarration);
 }
 
-/* Auto-attach a Listen button on Hero intro */
 function mountHeroListenButton() {
   const actions = document.querySelector('.hero-actions');
   if (!actions || actions.querySelector('.listen-btn')) return;
@@ -149,7 +162,7 @@ function mountHeroListenButton() {
   const btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'btn btn-outline listen-btn';
-  btn.textContent = '🔊 Listen';
+  btn.textContent = listenLabel();
   btn.setAttribute('aria-pressed', 'false');
   btn.addEventListener('click', () => {
     const title = document.querySelector('.hero-title, .page-hero-title')?.textContent || '';
@@ -159,7 +172,10 @@ function mountHeroListenButton() {
   actions.append(btn);
 }
 
-// Pre-warm voices list (Chrome populates asynchronously)
+window.addEventListener('kalinga-lang-change', () => {
+  stopNarration();
+});
+
 if ('speechSynthesis' in window) {
   try {
     window.speechSynthesis.getVoices();
