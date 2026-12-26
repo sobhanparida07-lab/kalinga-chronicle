@@ -359,6 +359,15 @@ if (cargoGrid) {
 }
 
 /* Temples Page */
+const WONDER_REAL_PHOTOS = {
+  'Konark Sun Temple': { src: './assets/real/konark-sun.jpg', alt: 'Real photograph of Konark Sun Temple, Odisha' },
+  'Shree Jagannath Temple': { src: './assets/real/jagannath-puri.jpg', alt: 'Real full wide-view photograph of Shree Jagannath Temple, Puri' },
+  'Lingaraj Temple': { src: './assets/real/lingaraj.jpg', alt: 'Real photograph of Lingaraj Temple, Bhubaneswar' },
+  'Mukteshwar Temple': { src: './assets/real/mukteshwar.jpg', alt: 'Real photograph of Mukteshwar Temple, Bhubaneswar' },
+  'Rajarani Temple': { src: './assets/real/rajarani.jpg', alt: 'Real photograph of Rajarani Temple, Bhubaneswar' },
+  'Udayagiri & Khandagiri Caves': { src: './assets/real/udayagiri-caves.jpg', alt: 'Real photograph of Udayagiri & Khandagiri Caves (Rani Gumpha)' }
+};
+
 const archPartsGrid = document.getElementById('arch-parts-grid');
 if (archPartsGrid) {
   for (const part of TEMPLE_ARCHITECTURE_PARTS) {
@@ -375,14 +384,42 @@ if (archPartsGrid) {
 const wondersGrid = document.getElementById('monumental-wonders-grid');
 if (wondersGrid) {
   for (const w of MONUMENTAL_WONDERS) {
+    const photo = WONDER_REAL_PHOTOS[w.name];
     const card = document.createElement('article');
     card.className = 'food-card reveal';
-    card.innerHTML = `<span class="food-badge"></span><h3></h3><div class="food-origin"></div><p></p><div class="food-note"></div>`;
-    card.querySelector('.food-badge').textContent = w.period;
-    card.querySelector('h3').textContent = w.name;
-    card.querySelector('.food-origin').textContent = w.location;
-    card.querySelector('p').textContent = w.desc;
-    card.querySelector('.food-note').textContent = w.highlight;
+    card.style.overflow = 'hidden';
+
+    if (photo) {
+      const wrap = document.createElement('div');
+      wrap.className = 'story-card-visual';
+      const img = document.createElement('img');
+      img.src = photo.src;
+      img.alt = photo.alt;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      wrap.append(img);
+      card.append(wrap);
+    }
+
+    const badge = document.createElement('span');
+    badge.className = 'food-badge';
+    badge.textContent = w.period;
+
+    const h3 = document.createElement('h3');
+    h3.textContent = w.name;
+
+    const loc = document.createElement('div');
+    loc.className = 'food-origin';
+    loc.textContent = w.location;
+
+    const p = document.createElement('p');
+    p.textContent = w.desc;
+
+    const note = document.createElement('div');
+    note.className = 'food-note';
+    note.textContent = w.highlight;
+
+    card.append(badge, h3, loc, p, note);
     wondersGrid.append(card);
   }
 }
