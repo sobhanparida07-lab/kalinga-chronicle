@@ -77,11 +77,12 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v4.4.0
-          name: Kalinga Chronicle v4.4.0 — Jagannath Myth & Truth, Forgotten Heroes & Living Culture
+          tag_name: v4.5.0
+          name: Kalinga Chronicle v4.5.0 — Fixed Audio Narration, Cosmic Time & Museum-Grade Polish
           body: |
-            Install **KalingaChronicle.apk** (v4.4.0) on any Android 7.0+ phone for full offline access to:
-            - **NEW Shree Jagannath: Sacred Myth & Verified Truth (`jagannath.html`)** — Sabara origins, Indradyumna, Nabakalebara, Ananda Bazar equality, and the real coastal physics & architecture behind Puri’s famous mysteries.
-            - **NEW Forgotten Heroes of Odisha (`heroes.html`)** — Baji Rout (age 12), Laxman Nayak, Veer Surendra Sai, Parbati Giri, Chakhi Khuntia, Ranpur martyrs, Biju Patnaik & literary pioneers.
-            - **Living Culture (`culture.html`)**, **Expanded Paika Legacy (`paika.html`)**, real HD Wikimedia Commons photos (including zoomed full Konark Sun Temple), and ***Mishu’s Odisha Tale*** bundled offline!
+            Install **KalingaChronicle.apk** (v4.5.0) on any Android 7.0+ phone for full offline access to everything built across **Kalinga Chronicle**:
+            - **Fixed 🔊 Listen Audio Narration (`audio.js` v46)** — smart OS voice fallback, Chromium/Safari timing fix, and async voice pre-warming.
+            - **Museum-Grade Editorial Design Polish (`styles.css` v45)** — frosted sandstone header, gold section hairlines, *Cormorant Garamond* leads, elevated glass cards & framed HD monument vignettes.
+            - **Expanded Jagannath Chapter (`jagannath.html`)** — Satya Yuga → Kali Yuga journey, **Jagannath & Lingaraj (*Harihara*)** unity, **Hindu Cosmic Time (*Gita* 8.17 & *Brahma Samhita* 5.48)**, exact Yuga–Kalpa math table & balanced scientific perspective on time dilation.
+            - **Forgotten Heroes (`heroes.html`)**, **Living Culture (`culture.html`)**, **Expanded Paika (`paika.html`)**, all real HD Wikimedia Commons monument photos (zoomed full Konark Sun Temple), Four Vedas Library, and ***Mishu’s Odisha Tale*** bundled offline!
           files: KalingaChronicle.apk
