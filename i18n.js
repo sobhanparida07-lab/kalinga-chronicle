@@ -5,11 +5,11 @@ const LANG_KEY = 'kalinga_lang';
 const NAV_LABELS = {
   'index.html': { en: 'Home', or: 'ମୁଖ୍ୟ ପୃଷ୍ଠା', hi: 'होम', sa: 'गृहम्' },
   'history.html': { en: 'History', or: 'ଇତିହାସ', hi: 'इतिहास', sa: 'इतिहासः' },
-  'jagannath.html': { en: 'Jagannath', or: 'ଜଗନ୍ନାଥ', hi: 'जगन्नाथ', sa: 'जगन्नाथः' },
-  'gallery.html': { en: 'Gallery', or: 'ଗ୍ୟାଲେରୀ', hi: 'गैलरी', sa: 'चित्रशाला' },
+  'jagannath.html': { en: 'Jagannath', or: 'ଜଗନ୍ନାଥ', hi: 'जगन्नाथ', sa: 'श्रीजगन्नाथः' },
+  'gallery.html': { en: 'Gallery', or: 'ଗ୍ୟାଲେରୀ', hi: 'गैलरी', sa: 'चित्रवीथिका' },
   'geography.html': { en: 'Rivers & Minds', or: 'ନଦୀ ଓ ବିଦ୍ୱାନ', hi: 'नदियाँ व विद्वान', sa: 'नद्यः विद्वांसश्च' },
-  'origins.html': { en: 'Origins', or: 'ମୂଳ ଇତିହାସ', hi: 'प्राचीन जड़ें', sa: 'मूलम्' },
-  'technologies.html': { en: 'Tech', or: 'ପ୍ରଯୁକ୍ତି', hi: 'तकनीक', sa: 'प्रौद्योगिकी' },
+  'origins.html': { en: 'Origins', or: 'ମୂଳ ଇତିହାସ', hi: 'प्राचीन जड़ें', sa: 'मूलवृत्तम्' },
+  'technologies.html': { en: 'Science', or: 'ବିଜ୍ଞାନ', hi: 'विज्ञान', sa: 'विज्ञानम्' },
   'landmarks.html': { en: 'Landmarks', or: 'କୀର୍ତ୍ତିରାଜି', hi: 'धरोहर', sa: 'कीर्तिस्थलानि' },
   'atlas.html': { en: 'Atlas', or: 'ମାନଚିତ୍ର', hi: 'मानचित्र', sa: 'मानचित्रम्' },
   'wars.html': { en: 'Wars', or: 'ଯୁଦ୍ଧ', hi: 'युद्ध', sa: 'युद्धानि' },
@@ -17,8 +17,9 @@ const NAV_LABELS = {
   'maritime.html': { en: 'Maritime', or: 'ନୌବାଣିଜ୍ୟ', hi: 'समुद्री व्यापार', sa: 'नौवाणिज्यम्' },
   'temples.html': { en: 'Temples', or: 'ମନ୍ଦିର', hi: 'मंदिर', sa: 'मन्दिराणि' },
   'culture.html': { en: 'Culture', or: 'ସଂସ୍କୃତି', hi: 'संस्कृति', sa: 'संस्कृतिः' },
+  'literature.html': { en: 'Literature', or: 'ସାହିତ୍ୟ', hi: 'साहित्य', sa: 'साहित्यम्' },
   'heroes.html': { en: 'Heroes', or: 'ବୀରମାନେ', hi: 'वीर नायक', sa: 'वीरनायकाः' },
-  'arts-heritage.html': { en: 'Arts', or: 'କଳା', hi: 'कला', sa: 'कला' },
+  'arts-heritage.html': { en: 'Arts', or: 'କଳା', hi: 'कला', sa: 'कलाः' },
   'food-culture.html': { en: 'Food', or: 'ଖାଦ୍ୟ', hi: 'भोजन', sa: 'अन्नसंस्कृतिः' },
   'legends.html': { en: 'Legends', or: 'ମହାପୁରୁଷ', hi: 'महान विभूतियाँ', sa: 'महापुरुषाः' },
   'research.html': { en: 'Research', or: 'ଗବେଷଣା', hi: 'शोध', sa: 'अनुसन्धानम्' },
@@ -41,9 +42,16 @@ const PAGE_HERO_TRANSLATIONS = {
         'आधुनिक सीमाओं से पहले ओडिया साधबों ने समुद्र पार किए, कलिंग के वीरों ने साम्राज्य गढ़े और शिल्पियों ने पत्थर पर सूर्य को अमर कर दिया।'
     },
     sa: {
-      title: 'ओडिशादेशस्य <span>अजेयः आत्मा</span>',
+      title: 'ओडिशायाः <span>अजेयः आत्मा</span>',
       subtitle:
-        'आधुनिकसीमाभ्यः पूर्वं कलिंगनाविताः सागरांस्तारयन्, कलिंगवीराः साम्राज्यानि अरचयन्, शिल्पिनश्च शिलायां सूर्यममरमकुर्वन्।'
+        'आधुनिकसीमाभ्यः पूर्वं कलिङ्गनाविकाः सागरान् अतरन्, कलिङ्गवीराः साम्राज्यानि अरचयन्, शिल्पिनश्च शिलायां सूर्यम् अमरम् अकुर्वन्।'
+    }
+  },
+  'literature.html': {
+    sa: {
+      title: 'स्वर्णस्वराः : <span>ओडियाकाव्यं</span> साहित्यपरम्परा च',
+      subtitle:
+        '२०१४ तमे वर्षे शास्त्रीयभाषापदवीं प्राप्तया ओडियाभाषया रचितानि महाकाव्यानि, भक्तिकाव्यानि, आधुनिकसाहित्यं च।'
     }
   },
   'jagannath.html': {
@@ -191,7 +199,7 @@ function applyStaticTranslations(lang) {
     if (map && map[lang]) {
       link.textContent = map[lang];
     } else if (href.includes('/docs')) {
-      link.textContent = lang === 'or' ? 'ଗବେଷଣା ↗' : lang === 'hi' ? 'शोध दस्तावेज़ ↗' : lang === 'sa' ? 'शोधपत्रम् ↗' : 'PhD Docs ↗';
+      link.textContent = lang === 'or' ? 'ଗବେଷଣା ↗' : lang === 'hi' ? 'शोध दस्तावेज़ ↗' : lang === 'sa' ? 'शोधपत्राणि ↗' : 'PhD Docs ↗';
     }
   });
 
@@ -267,7 +275,7 @@ function initGoogleTranslate() {
       new window.google.translate.TranslateElement(
         {
           pageLanguage: 'en',
-          includedLanguages: 'en,or,hi,sa',
+          includedLanguages: 'en,or,hi',
           autoDisplay: false
         },
         'google_translate_element'
@@ -297,9 +305,13 @@ function triggerGoogleLang(lang) {
 
 window.addEventListener('kalinga-lang-change', (e) => {
   const lang = e.detail?.lang || 'en';
-  document.cookie = lang === 'en'
-    ? 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;'
-    : `googtrans=/en/${lang}; path=/;`;
+  // Never run automated machine translation for Sanskrit ('sa') — keep curated classical Sanskrit only!
+  if (lang === 'en' || lang === 'sa') {
+    document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+    triggerGoogleLang('en');
+    return;
+  }
+  document.cookie = `googtrans=/en/${lang}; path=/;`;
   triggerGoogleLang(lang);
 });
 

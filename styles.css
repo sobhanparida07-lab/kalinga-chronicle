@@ -2297,3 +2297,37 @@ body {
     display: none !important;
   }
 }
+
+/* Ensure language switcher (EN | ଓଡ଼ିଆ | हिन्दी | संस्कृतम्) is ALWAYS visible in header */
+.nav-inner {
+  gap: 0.75rem;
+}
+
+.site-nav {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.site-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.lang-switcher {
+  flex-shrink: 0;
+  position: relative;
+  z-index: 5;
+}
+
+@media (max-width: 1100px) {
+  .nav-inner {
+    flex-wrap: wrap;
+    padding-block: 0.45rem;
+  }
+  .site-nav {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: flex-start;
+  }
+}
