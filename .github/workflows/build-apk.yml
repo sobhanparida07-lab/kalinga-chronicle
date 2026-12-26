@@ -77,14 +77,12 @@ jobs:
       - name: Publish GitHub Release with APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v4.6.0
-          name: Kalinga Chronicle v4.6.0 — HD Before/After Gallery, Full History (→2026), Showcase & Mishu’s Activity Book
+          tag_name: v4.7.0
+          name: Kalinga Chronicle v4.7.0 — Rivers, Shakti Peethas, Great Odia Minds, Cosmic Converter & Certificate
           body: |
-            Install **KalingaChronicle.apk** (v4.6.0) on any Android 7.0+ phone for complete offline access to everything inside **Kalinga Chronicle**:
-            - **HD Monument Gallery (`gallery.html`)** — 19 real Wikimedia Commons photos + **3 interactive Before & After sliders** (*ca. 1915* Puri, Historic Konark, *1877* Bhubaneswar vs. Today HD).
-            - **Complete Kalinga History (`history.html`)** — all 7 epochs from c. 500,000 BCE to Odisha in 2026 (balanced triumphs & challenges).
-            - **Cinematic Audio Showcase (`showcase.html`)** — 12-slide auto-playing video-style tour with voice narration & ambient temple music.
-            - **Daily “Did You Know?” Shareable Fact Card** & one-tap **Share This Archive** buttons.
-            - ***Mishu’s Odisha Tale* + NEW *Mishu’s Activity Book* (`book/kids/`)** — printable picture book, first Odia words, Konark wheel tracing & Boita coloring PDFs bundled offline!
-            - **Luxury Coffee-Table Design Polish (`v49`)**, fixed Listen button (`audio.js`), Jagannath Cosmic Time, Forgotten Heroes, Living Culture & expanded Paika Legacy.
+            Install **KalingaChronicle.apk** (v4.7.0) on any Android 7.0+ phone for complete offline access to **Kalinga Chronicle**:
+            - **NEW Rivers, Shakti Peethas & Great Odia Minds (`geography.html`)** — Mahanadi, Chilika, Bhitarkanika, Simlipal, 5 Shakti Peethas, Pathani Samanta, Prof. Jogesh Pati, Prof. P.K. Parija, Dr. Trilochan Mohapatra & Sudarshan Pattnaik.
+            - **Interactive Cosmic Time Converter (`jagannath.html`)** & **Kalinga Scholar Certificate PNG (`quiz.html`)**.
+            - **Smart Search Jump (`search.js`)** — centered context snippets + Scroll-to-Text Fragment highlighting.
+            - **HD Before/After Gallery (`gallery.html`)**, **History (→2026)**, **12-Slide Audio Showcase (`showcase.html`)**, **Daily Fact Card**, ***Mishu’s Odisha Tale*** & ***Activity Book***.
           files: KalingaChronicle.apk
