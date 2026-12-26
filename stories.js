@@ -3,20 +3,20 @@ import { UNTOLD_STORIES } from './stories-data.js';
 const STORY_ART = {
   'st-shipbuilding': { src: './assets/sewn-boita.jpg', alt: 'Ancient Odia shipwrights crafting a sewn-plank Boita vessel' },
   'st-africa-trade': { src: './assets/maritime-ports.jpg', alt: 'Busy ancient Kalinga coastal port at dusk' },
-  'st-raibania': { src: './assets/raibania-fort.jpg', alt: 'Towering laterite walls of Raibania Fort in misty sunrise' },
-  'st-bhauma-queens': { src: './assets/bhauma-queens.jpg', alt: 'Regal Bhauma-Kara sovereign queen in carved sandstone court' },
+  'st-raibania': { src: './assets/real/raibania-real.jpg', alt: 'Real HD photograph of the red-laterite walls and temple of Raibania Fort, Odisha' },
+  'st-bhauma-queens': { src: './assets/real/ratnagiri.jpg', alt: 'Real HD photograph of Ratnagiri Buddhist heritage, patronized during the Bhauma-Kara era' },
   'st-kalapahad-1568': { src: './assets/paika-defense.jpg', alt: 'Defenders standing resolute on ancient Odia fortress ramparts' },
-  'st-chakhi-khuntia': { src: './assets/jagannath-temple.jpg', alt: 'Shree Jagannath Temple of Puri glowing at twilight' },
+  'st-chakhi-khuntia': { src: './assets/real/jagannath-puri.jpg', alt: 'Real HD wide-view photograph of Shree Jagannath Temple, Puri' },
   'st-koya-tama-dora': { src: './assets/paika-akhada.jpg', alt: 'Traditional Odia warriors training inside a torchlit courtyard' },
   'st-iron-metallurgy': { src: './assets/real/konark-sun.jpg', alt: 'Real HD photograph of Konark Sun Temple architecture and iron-beam engineering' },
-  'st-talapatra-science': { src: './assets/talapatra-science.jpg', alt: 'Golden turmeric-cured palm-leaf manuscripts and iron stylus' },
-  'st-pathani-bamboo': { src: './assets/talapatra-science.jpg', alt: 'Handcrafted bamboo astronomical instrument beside twilight window' },
-  'st-raghurajpur': { src: './assets/odissi-arts.jpg', alt: 'Vibrant Odissi dance and Pattachitra craft traditions of Odisha' },
+  'st-talapatra-science': { src: './assets/real/talapatra-real.jpg', alt: 'Real Odia palm-leaf (Talapatra) manuscript at Odisha State Museum, Bhubaneswar' },
+  'st-pathani-bamboo': { src: './assets/real/talapatra-real.jpg', alt: 'Real Odia palm-leaf manuscript heritage representing traditional astronomical calculation' },
+  'st-raghurajpur': { src: './assets/real/odissi-dance.jpg', alt: 'Real HD photograph of Gotipua classical dance performance in Odisha' },
   'st-balijatra-legend': { src: './assets/hero-kalinga.jpg', alt: 'Ancient Kalinga Boita fleet crossing the golden Bay of Bengal' },
   'st-konark-giraffe': { src: './assets/real/konark-sun.jpg', alt: 'Real HD photograph of Konark Sun Temple, home to the 13th-century African giraffe relief' },
   'st-konark-floating-idol': { src: './assets/real/konark-sun.jpg', alt: 'Real HD photograph of Konark Sun Temple architecture behind the legendary floating Surya idol' },
-  'st-vanished-architecture': { src: './assets/jagannath-temple.jpg', alt: 'Soaring Kalinga Rekha Deula stone architecture representing lost guild engineering' },
-  'st-odisha-tantra': { src: './assets/bhauma-queens.jpg', alt: 'Bhauma-Kara court symbolizing Odisha Tantra, Yogini shrines, and royal legitimation' }
+  'st-vanished-architecture': { src: './assets/real/jagannath-puri.jpg', alt: 'Real HD photograph of Shree Jagannath Temple Rekha Deula architecture' },
+  'st-odisha-tantra': { src: './assets/real/hirapur-yogini.jpg', alt: 'Real HD photograph of the Chausath Yogini Temple at Hirapur, Odisha' }
 };
 
 const storiesGrid = document.getElementById('stories-grid');

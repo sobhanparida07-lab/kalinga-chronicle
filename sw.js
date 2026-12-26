@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kalinga-chronicle-v34';
+const CACHE_NAME = 'kalinga-chronicle-v35';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -45,17 +45,18 @@ const PRECACHE_URLS = [
   './quiz.js',
   './manifest.webmanifest',
   './assets/hero-kalinga.jpg',
-  './assets/jagannath-temple.jpg',
+  './assets/real/jagannath-puri.jpg',
+  './assets/real/raibania-real.jpg',
+  './assets/real/odissi-dance.jpg',
+  './assets/real/talapatra-real.jpg',
+  './assets/real/hirapur-yogini.jpg',
+  './assets/real/ratnagiri.jpg',
   './assets/real/konark-sun.jpg',
   './assets/real/konark-sun-zoom.jpg',
   './assets/paika-defense.jpg',
   './assets/paika-akhada.jpg',
   './assets/odisha-cuisine.jpg',
   './assets/maritime-ports.jpg',
-  './assets/odissi-arts.jpg',
-  './assets/raibania-fort.jpg',
-  './assets/bhauma-queens.jpg',
-  './assets/talapatra-science.jpg',
   './assets/sewn-boita.jpg'
 ];
 

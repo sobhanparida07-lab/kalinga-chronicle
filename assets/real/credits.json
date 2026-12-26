@@ -50,5 +50,25 @@
   {
     "file": "hathigumpha.jpg",
     "title": "Wikipedia/Wikimedia Commons: Hathigumpha_inscription"
+  },
+  {
+    "file": "odissi-dance.jpg",
+    "label": "Gotipua classical dance performance, Odisha",
+    "source": "Wikimedia Commons (File:Gotipua_performance.jpg)"
+  },
+  {
+    "file": "talapatra-real.jpg",
+    "label": "Odia palm-leaf (Talapatra) manuscript, Odisha State Museum, Bhubaneswar",
+    "source": "Wikimedia Commons (File:Palm_leaf_manuscript_from_Odisha,_Odisha_State_Museum,_Bhubaneswar,_Odisha_02.JPG)"
+  },
+  {
+    "file": "raibania-real.jpg",
+    "label": "Raibania Fort, Balasore, Odisha",
+    "source": "Wikimedia Commons (File:Raibania_fort_25.jpg)"
+  },
+  {
+    "file": "konark-sun-zoom.jpg",
+    "label": "Konark Sun Temple (tight full-monument crop)",
+    "source": "Wikimedia Commons (derived from konark-sun.jpg)"
   }
 ]

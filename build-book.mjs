@@ -373,7 +373,7 @@ const html = `<!doctype html>
 
     <section class="chapter">
       <h2>Chapter 1 — Deep Origins &amp; the Four Ancient Lands</h2>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/talapatra-science.jpg" alt="Ancient palm-leaf manuscripts and knowledge heritage of Odisha" style="width:100%;max-height:320px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Odisha’s ancient knowledge and manuscript continuity reaching back across millennia.</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/talapatra-real.jpg" alt="Real Odia palm-leaf manuscript from Odisha State Museum, Bhubaneswar" style="width:100%;max-height:320px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Odisha’s ancient palm-leaf (Talapatra) manuscript continuity (Odisha State Museum / Wikimedia Commons).</figcaption></figure>
       ${FOUR_ANCIENT_REGIONS.map((r) => `<div class="entry"><h3>${esc(r.name)}</h3><div class="meta">${esc(r.span)}</div><p>${esc(r.note)}</p></div>`).join('')}
       ${[...DEEP_TIME_ADDITIONS, ...DEEP_ORIGINS].map((d) => `<div class="entry"><h3>${esc(d.title)}</h3><div class="meta">${esc(d.period)} · ${esc(d.site)}</div><p>${esc(d.summary)}</p>${d.details.map((p) => `<p>${esc(p)}</p>`).join('')}</div>`).join('')}
     </section>
@@ -407,15 +407,15 @@ const html = `<!doctype html>
 
     <section class="chapter">
       <h2>Chapter 6 — Sacred Landmarks of Kalinga</h2>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/jagannath-temple.jpg" alt="Shree Jagannath Temple of Puri illuminated at twilight" style="width:100%;max-height:320px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Shree Jagannath Dham in Puri — spiritual axis of eastern India.</figcaption></figure>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/raibania-fort.jpg" alt="Weathered red-laterite walls of Raibania Fort at sunrise" style="width:100%;max-height:280px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Raibania Fort — Odisha’s monumental northern laterite stronghold.</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/jagannath-puri.jpg" alt="Real HD photograph of Shree Jagannath Temple, Puri" style="width:100%;max-height:320px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Shree Jagannath Dham in Puri — spiritual axis of eastern India (Wikimedia Commons).</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/raibania-real.jpg" alt="Real HD photograph of Raibania Fort ruins in Balasore, Odisha" style="width:100%;max-height:280px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Raibania Fort — Odisha’s monumental northern laterite stronghold (Wikimedia Commons).</figcaption></figure>
       ${LANDMARKS.map((l) => `<div class="entry"><h3>${esc(l.title)}</h3><div class="meta">${esc(l.tag)} · ${esc(l.location)}</div>${l.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}<blockquote>${esc(l.highlight)}</blockquote></div>`).join('')}
     </section>
 
     <section class="chapter">
       <h2>Chapter 7 — Untold Chronicles</h2>
       <figure style="margin:0 0 1.5rem;"><img src="../assets/sewn-boita.jpg" alt="Ancient Odia shipwrights constructing a sewn-plank Boita hull" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Sewn-plank Boita shipbuilding along the Bay of Bengal estuary.</figcaption></figure>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/bhauma-queens.jpg" alt="Bhauma-Kara sovereign queen in carved sandstone court" style="width:100%;max-height:280px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Honoring the six reigning sovereign queens of the Bhauma-Kara dynasty.</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/hirapur-yogini.jpg" alt="Real HD photograph of Chausath Yogini Temple at Hirapur, Odisha" style="width:100%;max-height:280px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Sacred stone architecture of Odisha’s Bhauma-Kara and Yogini era (Wikimedia Commons).</figcaption></figure>
       <figure style="margin:0 0 1.5rem;"><img src="../assets/maritime-ports.jpg" alt="Ancient Kalinga bustling coastal port at golden dusk" style="width:100%;max-height:280px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Ancient Kalinga harbor linking India to Southeast Asia and the Indian Ocean circuit.</figcaption></figure>
       ${UNTOLD_STORIES.map((s) => `<div class="entry"><h3>${esc(s.title)}</h3><div class="meta">${esc(s.tag)} · ${esc(s.era)}</div>${s.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('')}<blockquote>${esc(s.fact)}</blockquote></div>`).join('')}
     </section>
@@ -423,7 +423,7 @@ const html = `<!doctype html>
     <section class="chapter">
       <h2>Chapter 8 — Food, Living Arts, Festivals &amp; Legends</h2>
       <figure style="margin:0 0 1.5rem;"><img src="../assets/odisha-cuisine.jpg" alt="Traditional Odisha Kansa thali with Pakhala, Dalma, Chhena Poda, and Pithas" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Odisha’s sacred and seasonal culinary traditions served in Kansa and earthen vessels.</figcaption></figure>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/odissi-arts.jpg" alt="Graceful Odissi dancer in crimson and gold Sambalpuri silk" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Odissi dance, Sambalpuri Ikat, Pattachitra, and living craftsmanship.</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/odissi-dance.jpg" alt="Real HD photograph of Gotipua classical dance performance in Odisha" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Living Odia classical dance tradition (Gotipua / Odissi lineage, Wikimedia Commons).</figcaption></figure>
       ${ODISHA_FOOD_ITEMS.map((f) => `<div class="entry"><h3>${esc(f.name)}</h3><div class="meta">${esc(f.category)} · ${esc(f.origin)}</div><p>${esc(f.description)}</p><blockquote>${esc(f.culturalNote)}</blockquote></div>`).join('')}
       ${LIVING_ARTS_LIST.map((a) => `<div class="entry"><h3>${esc(a.name)}</h3><div class="meta">${esc(a.category)} · ${esc(a.origin)}</div><p>${esc(a.desc)}</p></div>`).join('')}
       ${ODIA_LEGENDS.map((l) => `<div class="entry"><h3>${esc(l.title)}</h3><div class="meta">${esc(l.role)}</div><p>${esc(l.summary)}</p></div>`).join('')}
@@ -431,7 +431,7 @@ const html = `<!doctype html>
 
     <section class="chapter">
       <h2>Chapter 9 — Soul of Odisha: Learning, Seva &amp; Complete Kharavela</h2>
-      <figure style="margin:0 0 1.5rem;"><img src="../assets/bhauma-queens.jpg" alt="Odisha's heritage of righteous governance and compassion" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Pushpagiri University, ethical monarchy, Ananda Bazar social equality, and humanitarian Seva.</figcaption></figure>
+      <figure style="margin:0 0 1.5rem;"><img src="../assets/real/ratnagiri.jpg" alt="Real HD photograph of Ratnagiri Buddhist heritage in Odisha" style="width:100%;max-height:300px;object-fit:cover;border-radius:6px;border:1px solid #d9a441;" /><figcaption class="meta" style="margin-top:0.35rem;">Pushpagiri &amp; Ratnagiri university heritage, ethical governance, and Seva (Wikimedia Commons).</figcaption></figure>
       ${ODISHA_ETHOS_PILLARS.map((p) => `<div class="entry"><h3>${esc(p.title)}</h3><div class="meta">${esc(p.tag)}</div><p>${esc(p.text)}</p></div>`).join('')}
       <h3>Emperor Kharavela’s Complete 13-Year Hathigumpha Chronicle</h3>
       ${KHARAVELA_REGNAL_YEARS.map((y) => `<div class="entry"><h3>${esc(y.year)} — ${esc(y.title)}</h3><p>${esc(y.text)}</p></div>`).join('')}
