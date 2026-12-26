@@ -368,15 +368,44 @@ const WONDER_REAL_PHOTOS = {
   'Udayagiri & Khandagiri Caves': { src: './assets/real/udayagiri-caves.jpg', alt: 'Real photograph of Udayagiri & Khandagiri Caves (Rani Gumpha)' }
 };
 
+const ARCH_PART_PHOTOS = {
+  'Rekha Deula': { src: './assets/real/lingaraj.jpg', alt: 'Real photograph of Lingaraj Temple Rekha Deula curvilinear spire' },
+  'Pidha Deula (Jagamohana)': { src: './assets/real/konark-sun.jpg', alt: 'Real photograph of Konark Sun Temple Pidha Deula pyramid roof' },
+  'Khakhara Deula': { src: './assets/real/vaital-deula.jpg', alt: 'Real photograph of Vaital Deula barrel-vaulted Khakhara Deula shrine' },
+  'Amalaka, Kalasa & Nilachakra': { src: './assets/real/jagannath-puri.jpg', alt: 'Real photograph showing Amalaka, Kalasa and Nilachakra crowning Shree Jagannath Temple' }
+};
+
 const archPartsGrid = document.getElementById('arch-parts-grid');
 if (archPartsGrid) {
   for (const part of TEMPLE_ARCHITECTURE_PARTS) {
+    const photo = ARCH_PART_PHOTOS[part.term];
     const card = document.createElement('article');
     card.className = 'feature-card reveal';
-    card.innerHTML = `<span class="card-meta"></span><h3></h3><p></p>`;
-    card.querySelector('.card-meta').textContent = part.role;
-    card.querySelector('h3').textContent = part.term;
-    card.querySelector('p').textContent = part.detail;
+    card.style.overflow = 'hidden';
+
+    if (photo) {
+      const wrap = document.createElement('div');
+      wrap.className = 'story-card-visual';
+      const img = document.createElement('img');
+      img.src = photo.src;
+      img.alt = photo.alt;
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      wrap.append(img);
+      card.append(wrap);
+    }
+
+    const meta = document.createElement('span');
+    meta.className = 'card-meta';
+    meta.textContent = part.role;
+
+    const h3 = document.createElement('h3');
+    h3.textContent = part.term;
+
+    const p = document.createElement('p');
+    p.textContent = part.detail;
+
+    card.append(meta, h3, p);
     archPartsGrid.append(card);
   }
 }
